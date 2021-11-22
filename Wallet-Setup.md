@@ -1,1 +1,131 @@
-<div class="MuiContainer-root MuiContainer-maxWidthLg css-ajtcd4"><p class="MuiTypography-root MuiTypography-body1 css-lgdse3">In order to use Niftgen, you will need a crypto wallet compatible with the Algorand blockchain. There are three wallets that we support: My Algo, Algorand Mobile, and Algosigner. We recommend using My Algo as it serves as the HQ for all allgorand wallets. Let's go through the steps to installing each one.</p><h3 class="MuiTypography-root MuiTypography-h4 css-1hlcb9u">My Algo sign up process </h3><p class="MuiTypography-root MuiTypography-body1 css-lgdse3">Here's how to set up your MyAlgo Wallet account:: </p><ol start="1"><li>Go to <a target="_blank" href="https://wallet.myalgo.com/">Algorand Wallet (myalgo.com)</a> and click Access Now.</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img src="App/Support/WalletSetup/images/Set up MyAlgo Wallet/Screenshot 1 Access Wallet.60e6013a.png" style="max-width: 100%;"></p><ol start="2"><li>Click "Continue" to accept the Terms of Service</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img src="App/Support/WalletSetup/images/Set up MyAlgo Wallet/Screenshot 2 Disclaimer.7ff13d06.png" style="max-width: 100%;"></p><ol start="3"><li>Type in your preferred password, retype it in the Confirm Password tab below, then click "Continue".</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img src="App/Support/WalletSetup/images/Set up MyAlgo Wallet/Screenshot 3 Create and Confirm Password.5fd08edc.png" style="max-width: 100%;"></p><ol start="4"><li>Click "New Wallet" in the middle of the top row. A disclaimer will appear for review, and once you've reviewed it, click "Continue".</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img src="App/Support/WalletSetup/images/Set up MyAlgo Wallet/Screenshot 4 Add Wallet.3735e5b2.png" style="max-width: 100%;"></p><ol start="5"><li>Check out and save your 25-word Mnemonic Phrase in a secure location before clicking "Continue". Click on each of the 5 cards to reveal all of the 25 words.</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img src="App/Support/WalletSetup/images/Set up MyAlgo Wallet/Screenshot 5 Mnemonic Phrase.a6218960.png" style="max-width: 100%;"></p><ol start="6"><li>Verify your Mnemonic Phrase, than give your wallet a name, and then click "Create Wallet."</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img src="App/Support/WalletSetup/images/Set up MyAlgo Wallet/Screenshot 6 Mnemonic Cards.4564c8a4.png" style="max-width: 100%;"></p><ol start="7"><li>Enter the password you created at the beginning</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img src="App/Support/WalletSetup/images/Set up MyAlgo Wallet/Screenshot 7 Verify.d9e54ac6.png" style="max-width: 100%;"></p><ol start="8"><li>Congratulations, you now have a MyAlgo Wallet!</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img src="App/Support/WalletSetup/images/Set up MyAlgo Wallet/Screenshot 8 Create Password.96dd15c0.png" style="max-width: 100%;"></p><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img src="App/Support/WalletSetup/images/Set up MyAlgo Wallet/Screenshot 8 Dashboard.3aed9559.png" style="max-width: 100%;"></p><h3 class="MuiTypography-root MuiTypography-h4 css-1hlcb9u"> Algosigner Sign Up Process </h3><p class="MuiTypography-root MuiTypography-body1 css-lgdse3">Chrome’s open source desktop extension for Algorand Wallet. Offered by a third-party website purestake.com. Allows users to both approve as well as sign transactions that come from various Algorand applications (i.e. an NFT platform). Any Algorand dApp that integrates Algo Signer into its overall framework can ask to connect to a visitor’s wallet, send transactions for their signature, and transmit signed transactions to the Algorand TestNet or MainNet — all without needing to handle keys or secrets.</p><ol start="1"><li>To start, the user must first sign in to their Google account. Once signed in, the user needs to make sure that they can add from the Chrome web store and then go to<a target="_blank" href="https://chrome.google.com/webstore/detail/algosigner/kmmolakhbgdlpkjkcjkebenjheonagdm">AlgoSigner - Chrome Web Store (google.com)</a>(if not, please see the top of the screen in the Chrome web store, and click on the button to the right that will allow for Chrome web store extensions). Once there, click Add to Chrome to the right of the AlgoSigner title and then click on Add Extension.</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img src="App/Support/WalletSetup/images/AlgoSigner/Screen 1 - Add AlgoSigner.8014c0fc.png" style="max-width: 100%;"></p><ol start="2"><li>Once the extension is downloaded, click the AlgoSigner icon at the top right-hand corner of your Chrome browser to open up the AlgoSigner extension.</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img width="50%" src="App/Support/WalletSetup/images/AlgoSigner/Screen 2 - Get Started.87e082dc.png" style="max-width: 100%;"></p><ol start="3"><li>The extension will now ask you to create a password (the username is tied to your browser so it is automatically generated). It is recommended that you use a sentence or alphanumeric combo that is highly personalized and easy to remember (at least 8 characters in length).</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img width="50%" src="App/Support/WalletSetup/images/AlgoSigner/Screen 3 - Create Password.d9257a64.png" style="max-width: 100%;"></p><ol start="4"><li>Click on Add Account.</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img width="50%" src="App/Support/WalletSetup/images/AlgoSigner/Screen 4 - Add Account.7cefbb53.png" style="max-width: 100%;"></p><ol start="5"><li>Click on "Create New Account" and choose the Mainnet/Testnet option from the drop down menu at the top right-hand of the extension.</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img width="50%" src="App/Support/WalletSetup/images/AlgoSigner/Screen 5 - Create New Account.95020d1b.png" style="max-width: 100%;"></p><ol start="6"><li>Click on Create Account Name. You will now be asked to name your AlgoSigner account, so just type in whatever name you want the account to be known under into the box. Once done with naming the account, it is recommended that you prepare to commit the upcoming mnemonic phrase either to paper by writing it down or to copy and paste it to a secure digital location. Click Continue.</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img width="50%" src="App/Support/WalletSetup/images/AlgoSigner/Screen 6 - Create Account Name.7c577ab8.png" style="max-width: 100%;"></p><ol start="7"><li>You will now be shown both your alphanumeric public account address (no need to secure this as it is public) and your 25-word mnemonic phrase. It is imperative that you write down the mnemonic phrase on a piece of paper and/or copy and paste into a secure digital location (Pages, Google Docs, Notes, etc.) as you will lose access to your AlgoSigner account and all of the funds in it forever if you forget or lose your mnemonic phrase. Once you have your mnemonic phrase committed somewhere, check the "I've securely recorded my mnemonic" box and then click "Continue".</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img width="50%" src="App/Support/WalletSetup/images/AlgoSigner/Screen 7 - Mnemonic Phrase.1eed4927.png" style="max-width: 100%;"></p><ol start="8"><li>Confirm your mnemonic phrase by picking out its words in the buttons provided toward the bottom of the screen. Once done, click "Continue".</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img width="50%" src="App/Support/WalletSetup/images/AlgoSigner/Screen 8 - Confirm your phrase.c07099fe.png" style="max-width: 100%;"></p><ol start="9"><li>Enter your password (see step 3).</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img width="50%" src="App/Support/WalletSetup/images/AlgoSigner/Screen 9 - Confirm Password.4e5a8a61.png" style="max-width: 100%;"></p><h3 class="MuiTypography-root MuiTypography-h4 css-1hlcb9u"> Algorand Mobile Wallet Sign-up </h3><p class="MuiTypography-root MuiTypography-body1 css-lgdse3">The Official Algorand Wallet | Algorand Wallet Algorand’s default wallet. Currently, it is mobile-only (available on both the Google Play Store and the Apple Store). The initial setup is just a two-step process:</p><p class="MuiTypography-root MuiTypography-body1 css-lgdse3"><a target="_blank" href="https://algorandwallet.com">The Official Algorand Wallet | Algorand Wallet</a></p><p class="MuiTypography-root MuiTypography-body1 css-lgdse3">Algorand's default wallet. Currently, it is mobile-only (available on both the Google Play Store and the Apple Store). The initial setup is just a two-step process:</p><p class="MuiTypography-root MuiTypography-body1 css-lgdse3">1) Open up the app and press "Add Account". </p><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img width="50%" src="App/Support/WalletSetup/images/Allgorand Mobile/Initial Set up Screen 1.bfd2bf9a.png" style="max-width: 100%;"></p><p class="MuiTypography-root MuiTypography-body1 css-lgdse3">2) Pick and enter a 6-digit password.</p><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img width="50%" src="App/Support/WalletSetup/images/Allgorand Mobile/Initial Set up Screen 2.33a4672d.png" style="max-width: 100%;"></p><p class="MuiTypography-root MuiTypography-body1 css-lgdse3">The initial setup is now complete. Now, the user must create their account on Algorand Wallet, which will consist of three fundamental elements: address, back-up phrase, and assets . The address is a user's public identity and consists of a massive (over 50 characters) alphanumeric string. The backup phrase aka recovery phrase is a 25-word string that the user can input to backup or recover access to their account (similar to MyAlgo wallet's Mnemonic Phrase). Assets refers to Algos, and all other Algorand Standard Assets (ASA) such USDT, USDC, etc.</p><p class="MuiTypography-root MuiTypography-body1 css-lgdse3">To create an account on Algorand Wallet, the user must do the following:</p><ol start="1"><li>Tap the green + button at the upper right-hand corner of their screen.<p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img width="50%" src="App/Support/WalletSetup/images/Allgorand Mobile/Screen 1 - Add.aa53f0e7.png" style="max-width: 100%;"></p></li></ol>Getting Started with Coinbase<ol start="2"><li>Press "Add Account"</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img width="50%" src="App/Support/WalletSetup/images/Allgorand Mobile/Screen 2 - Add Account.efbf3c57.png" style="max-width: 100%;"></p><ol start="3"><li>Click "Create New Account"</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img width="50%" src="App/Support/WalletSetup/images/Allgorand Mobile/Screen 3 - Create New Account.ad06a854.png" style="max-width: 100%;"></p><ol start="4"><li>Tap the "I understand" button.</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img width="50%" src="App/Support/WalletSetup/images/Allgorand Mobile/Screen 4 - Back up your account using a recovery passphrase.fbe5061f.png" style="max-width: 100%;"></p><ol start="5"><li>Prepare for the 25-word recovery phrase (see Recovery Phrase safekeeping) and tap the "I'm ready to begin" button.</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img width="50%" src="App/Support/WalletSetup/images/Allgorand Mobile/Screen 5 - Prepare to writte down your recovery passphrase.a9b2144d.png" style="max-width: 100%;"></p><ol start="6"><li>Verify your recovery phrase by correctly choosing some of the key words in the phrase.</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img width="50%" src="App/Support/WalletSetup/images/Allgorand Mobile/Screen 6 - Recovery Passphrase.4c7909fe.png" style="max-width: 100%;"></p><ol start="7"><li>Type in your desired name for the account (optional) and then tap the "Finish Account Creation."</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img width="50%" src="App/Support/WalletSetup/images/Allgorand Mobile/Screen 7 - Verify Recovery passphrase.1d374f9b.png" style="max-width: 100%;"></p><ol start="8"><li>Congratulations, you now have an active Algorand mobile Wallet account and are ready to send and receive ALGOs!</li></ol><p class="MuiTypography-root MuiTypography-body1 css-1f2w5cj"><img width="50%" src="App/Support/WalletSetup/images/Allgorand Mobile/Screen 8 - Name Account.6058e5bc.png" style="max-width: 100%;"></p></div>
+In order to use Niftgen, you will need a crypto wallet compatible with the Algorand blockchain. There are three wallets that we support: My Algo, Algorand Mobile, and Algosigner. We recommend using My Algo as it serves as the HQ for all allgorand wallets. Let's go through the steps to installing each one.
+
+### My Algo sign up process
+
+Here's how to set up your MyAlgo Wallet account::
+
+1.  Go to [Algorand Wallet (myalgo.com)](https://wallet.myalgo.com/) and click Access Now.
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%201%20Access%20Wallet.60e6013a.png)
+
+2.  Click "Continue" to accept the Terms of Service
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%202%20Disclaimer.7ff13d06.png)
+
+3.  Type in your preferred password, retype it in the Confirm Password tab below, then click "Continue".
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%203%20Create%20and%20Confirm%20Password.5fd08edc.png)
+
+4.  Click "New Wallet" in the middle of the top row. A disclaimer will appear for review, and once you've reviewed it, click "Continue".
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%204%20Add%20Wallet.3735e5b2.png)
+
+5.  Check out and save your 25-word Mnemonic Phrase in a secure location before clicking "Continue". Click on each of the 5 cards to reveal all of the 25 words.
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%205%20Mnemonic%20Phrase.a6218960.png)
+
+6.  Verify your Mnemonic Phrase, than give your wallet a name, and then click "Create Wallet."
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%206%20Mnemonic%20Cards.4564c8a4.png)
+
+7.  Enter the password you created at the beginning
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%207%20Verify.d9e54ac6.png)
+
+8.  Congratulations, you now have a MyAlgo Wallet!
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%208%20Create%20Password.96dd15c0.png)%20![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%208%20Dashboard.3aed9559.png)
+
+### Algosigner Sign Up Process
+
+Chrome’s open source desktop extension for Algorand Wallet. Offered by a third-party website purestake.com. Allows users to both approve as well as sign transactions that come from various Algorand applications (i.e. an NFT platform). Any Algorand dApp that integrates Algo Signer into its overall framework can ask to connect to a visitor’s wallet, send transactions for their signature, and transmit signed transactions to the Algorand TestNet or MainNet — all without needing to handle keys or secrets.
+
+1.  To start, the user must first sign in to their Google account. Once signed in, the user needs to make sure that they can add from the Chrome web store and then go to[AlgoSigner - Chrome Web Store (google.com)](https://chrome.google.com/webstore/detail/algosigner/kmmolakhbgdlpkjkcjkebenjheonagdm)(if not, please see the top of the screen in the Chrome web store, and click on the button to the right that will allow for Chrome web store extensions). Once there, click Add to Chrome to the right of the AlgoSigner title and then click on Add Extension.
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/AlgoSigner/Screen%201%20-%20Add%20AlgoSigner.8014c0fc.png)
+
+2.  Once the extension is downloaded, click the AlgoSigner icon at the top right-hand corner of your Chrome browser to open up the AlgoSigner extension.
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/AlgoSigner/Screen%202%20-%20Get%20Started.87e082dc.png)
+
+3.  The extension will now ask you to create a password (the username is tied to your browser so it is automatically generated). It is recommended that you use a sentence or alphanumeric combo that is highly personalized and easy to remember (at least 8 characters in length).
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/AlgoSigner/Screen%203%20-%20Create%20Password.d9257a64.png)
+
+4.  Click on Add Account.
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/AlgoSigner/Screen%204%20-%20Add%20Account.7cefbb53.png)
+
+5.  Click on "Create New Account" and choose the Mainnet/Testnet option from the drop down menu at the top right-hand of the extension.
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/AlgoSigner/Screen%205%20-%20Create%20New%20Account.95020d1b.png)
+
+6.  Click on Create Account Name. You will now be asked to name your AlgoSigner account, so just type in whatever name you want the account to be known under into the box. Once done with naming the account, it is recommended that you prepare to commit the upcoming mnemonic phrase either to paper by writing it down or to copy and paste it to a secure digital location. Click Continue.
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/AlgoSigner/Screen%206%20-%20Create%20Account%20Name.7c577ab8.png)
+
+7.  You will now be shown both your alphanumeric public account address (no need to secure this as it is public) and your 25-word mnemonic phrase. It is imperative that you write down the mnemonic phrase on a piece of paper and/or copy and paste into a secure digital location (Pages, Google Docs, Notes, etc.) as you will lose access to your AlgoSigner account and all of the funds in it forever if you forget or lose your mnemonic phrase. Once you have your mnemonic phrase committed somewhere, check the "I've securely recorded my mnemonic" box and then click "Continue".
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/AlgoSigner/Screen%207%20-%20Mnemonic%20Phrase.1eed4927.png)
+
+8.  Confirm your mnemonic phrase by picking out its words in the buttons provided toward the bottom of the screen. Once done, click "Continue".
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/AlgoSigner/Screen%208%20-%20Confirm%20your%20phrase.c07099fe.png)
+
+9.  Enter your password (see step 3).
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/AlgoSigner/Screen%209%20-%20Confirm%20Password.4e5a8a61.png)
+
+### Algorand Mobile Wallet Sign-up
+
+The Official Algorand Wallet | Algorand Wallet Algorand’s default wallet. Currently, it is mobile-only (available on both the Google Play Store and the Apple Store). The initial setup is just a two-step process:
+
+[The Official Algorand Wallet | Algorand Wallet](https://algorandwallet.com)
+
+Algorand's default wallet. Currently, it is mobile-only (available on both the Google Play Store and the Apple Store). The initial setup is just a two-step process:
+
+1) Open up the app and press "Add Account".
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Allgorand%20Mobile/Initial%20Set%20up%20Screen%201.bfd2bf9a.png)
+
+2) Pick and enter a 6-digit password.
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Allgorand%20Mobile/Initial%20Set%20up%20Screen%202.33a4672d.png)
+
+The initial setup is now complete. Now, the user must create their account on Algorand Wallet, which will consist of three fundamental elements: address, back-up phrase, and assets . The address is a user's public identity and consists of a massive (over 50 characters) alphanumeric string. The backup phrase aka recovery phrase is a 25-word string that the user can input to backup or recover access to their account (similar to MyAlgo wallet's Mnemonic Phrase). Assets refers to Algos, and all other Algorand Standard Assets (ASA) such USDT, USDC, etc.
+
+To create an account on Algorand Wallet, the user must do the following:
+
+1.  Tap the green + button at the upper right-hand corner of their screen.
+    
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Allgorand Mobile/Screen 1 - Add.aa53f0e7.png)    
+
+Getting Started with Coinbase
+
+2.  Press "Add Account"
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Allgorand%20Mobile/Screen%202%20-%20Add%20Account.efbf3c57.png)
+
+3.  Click "Create New Account"
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Allgorand%20Mobile/Screen%203%20-%20Create%20New%20Account.ad06a854.png)
+
+4.  Tap the "I understand" button.
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Allgorand%20Mobile/Screen%204%20-%20Back%20up%20your%20account%20using%20a%20recovery%20passphrase.fbe5061f.png)
+
+5.  Prepare for the 25-word recovery phrase (see Recovery Phrase safekeeping) and tap the "I'm ready to begin" button.
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Allgorand%20Mobile/Screen%205%20-%20Prepare%20to%20writte%20down%20your%20recovery%20passphrase.a9b2144d.png)
+
+6.  Verify your recovery phrase by correctly choosing some of the key words in the phrase.
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Allgorand%20Mobile/Screen%206%20-%20Recovery%20Passphrase.4c7909fe.png)
+
+7.  Type in your desired name for the account (optional) and then tap the "Finish Account Creation."
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Allgorand%20Mobile/Screen%207%20-%20Verify%20Recovery%20passphrase.1d374f9b.png)
+
+8.  Congratulations, you now have an active Algorand mobile Wallet account and are ready to send and receive ALGOs!
+
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Allgorand%20Mobile/Screen%208%20-%20Name%20Account.6058e5bc.png)
