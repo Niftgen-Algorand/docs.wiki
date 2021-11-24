@@ -10,6 +10,8 @@ Coinbase is one of the top 2 cryptocurrency exchanges in the business. In fact, 
 
 1.  Log in to your Coinbase account.
 
+/Users/christiancasini/Dropbox/Blockchain/Niftgen/Algorand Documentation Images/Buying Algos/Buying Algos from Coinebase App/Screen 1 - Send:Receive
+
 2.  Once you’re on your homepage, click on the “Buy/Sell” button at the top right-hand corner of the screen.
 
 3.  In the Buy portion of the pop-up screen, select “Algorand” and then choose the amount of ALGOs you wish to buy or the total sum of money that you’re looking to spend (e.g. $10 of ALGOs)
