@@ -44,4 +44,4 @@ Another quick digression into terminology: Algorand is the whole blockchain syst
 
 Gas fees are a bit of a tricky concept. The gas cost is the amount of work that goes into something, like the number of hours of labor, whereas the gas price is like the hourly wage you pay for the work to be done. The combination of the two determines your total transaction fee.” Bottom line: you need ALGO to pay for some of your interactions with the blockchain and to pay for the items you buy.
 
-Don't worry that gas fees will break the bank, though. Most actions on Niftgen only cost a few cents if they cost anything at all.
+Don't worry that gas fees will break the bank, though. Most actions on Niftgen only cost a few cents if they cost anything at all. 
