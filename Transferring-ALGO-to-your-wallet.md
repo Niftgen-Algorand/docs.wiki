@@ -26,7 +26,9 @@ Go to [https://www.coinbase.com/](https://www.coinbase.com/) to log in and follo
 
 ![Transfering ALGOs from Coinbase Mobile/Screen 1 - Send-Receive.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile/Screen%201%20-%20Send-Receive.png)
 
-2. Choose the "Send" option 
+2. Find Algo from the list presented and than Choose the "Send" option 
+
+![Transfering ALGOs from Coinbase Mobile/Screen 2 - Select Algo-Amount.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile/Screen%202%20-%20Select%20Algo-Amount.png)
 
 ![Transfering ALGOs from Coinbase Mobile/Screen 3 - Select Send.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile/Screen%203%20-%20Select%20Send.png)
 
