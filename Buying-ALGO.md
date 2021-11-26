@@ -12,9 +12,15 @@ Coinbase is one of the top 2 cryptocurrency exchanges in the business. In fact, 
 
 2.  Once you’re on your homepage, click on the “Buy/Sell” button at the top right-hand corner of the screen.
 
+![Buying Algos from Coinbase Desktop/Screen 1 - Buy-Sell.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Buying%20Algos%20from%20Coinbase%20Desktop/Screen%201%20-%20Buy-Sell.png)
+
 3.  In the Buy portion of the pop-up screen, select “Algorand” and then choose the amount of ALGOs you wish to buy or the total sum of money that you’re looking to spend (e.g. $10 of ALGOs)
 
+![Buying Algos from Coinbase Desktop/Screen 2 - Buy Algorand.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Buying%20Algos%20from%20Coinbase%20Desktop/Screen%202%20-%20Buy%20Algorand.png)
+
 4.  Click on “Buy Now” to confirm the purchase.
+
+![Buying Algos from Coinbase Desktop/Screen 3 - Buy now.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Buying%20Algos%20from%20Coinbase%20Desktop/Screen%203%20-%20Buy%20now.png)
 
 5.  Your ALGOs should now be in your Coinbase account.
 
