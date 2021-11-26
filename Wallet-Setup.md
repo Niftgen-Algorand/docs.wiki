@@ -51,9 +51,6 @@ Chrome’s open source desktop extension for Algorand Wallet. Offered by a third
 
 ![image](https://www.niftgen.com/App/Support/WalletSetup/images/AlgoSigner/Screen%202%20-%20Get%20Started.87e082dc.png)
 
-![Set up AlgoSigner/Screen 2 - Get Started.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Set%20up%20AlgoSigner/Screen%202%20-%20Get%20Started.png)
-
-
 3.  The extension will now ask you to create a password (the username is tied to your browser so it is automatically generated). It is recommended that you use a sentence or alphanumeric combo that is highly personalized and easy to remember (at least 8 characters in length).
 
 ![image](https://www.niftgen.com/App/Support/WalletSetup/images/AlgoSigner/Screen%203%20-%20Create%20Password.d9257a64.png)
