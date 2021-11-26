@@ -37,8 +37,6 @@ Here's how to set up your MyAlgo Wallet account::
 
 8.  Congratulations, you now have a MyAlgo Wallet!
 
-[image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%208%20Dashboard.3aed9559.png)
-
 ![Set up MyAlgo Wallet/Screenshot 8 Dashboard.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Set%20up%20MyAlgo%20Wallet/Screenshot%208%20Dashboard.png)
 
 ### Algosigner Sign Up Process
