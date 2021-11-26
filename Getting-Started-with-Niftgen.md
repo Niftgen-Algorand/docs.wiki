@@ -34,7 +34,7 @@ Secret recovery phrase – Your secret recovery phrase is a list of words that c
 
 Since every blockchain is different, each has their own unique wallet. For example, to interact with applications built on the Ethereum blockchain, you need to have what is called a MetaMaks wallet. It's important to note that blockchain wallets are specific for their respective blockchain and cannot be used to interact with other applications on other blockchains. For example, the ethereum MetaMask wallet cannot be used to interact with Niftgen because it is an application built on the Algorand blockchain.
 
-For Niftgen, you will need to have the My Algo wallet. Check out this [My Algo Wallet Introduction Video](https://www.youtube.com/watch?v=7EqA0aNxs0s) to get a sense of the installation process. It only takes a few minutes to install. You can also look at the [Algorand Wallet Documentation](https://docs.google.com/document/d/1koRRK6RohsJyYzDbreFS8-TlNKho3DR_E22cLkgRU1M/edit?usp=sharing) for more details
+For Niftgen, you will need to have the My Algo wallet. Check out this [My Algo Wallet Introduction Video](https://www.youtube.com/watch?v=7EqA0aNxs0s) to get a sense of the installation process. It only takes a few minutes to install. You can also look at the "Wallet Setup" documentation for more details
 
 Once you've got your wallet set up, it's time to hook it up to Niftgen. Once you've got your wallet unlocked, you'll be able to see your assets (if you already own some) in your wallet on your Niftgen account page. Now that your wallet and Niftgen are linked, you'll need to get some ALGO to pay for gas and items.
 
