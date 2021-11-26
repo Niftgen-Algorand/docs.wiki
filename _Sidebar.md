@@ -7,3 +7,6 @@
 - [Buying ALGO](Buying-ALGO)
 - [Transferring ALGO to your wallet](Transferring-ALGO-to-your-wallet)
 - [How to purchase ALGO](How-to-purchase-ALGO)
+- [Create Accounts on Crypto Exchanges Coinbase & Kraken](Create-Accounts-on-Crypto-Exchanges-Coinbase-&-Kraken
+Edit New Page
+
