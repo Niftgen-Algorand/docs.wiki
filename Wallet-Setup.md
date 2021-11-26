@@ -28,13 +28,14 @@ Here's how to set up your MyAlgo Wallet account::
 
 ![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%206%20Mnemonic%20Cards.4564c8a4.png)
 
-7.  Enter the password you created at the beginning
 
 ![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%207%20Verify.d9e54ac6.png)
 
-8.  Congratulations, you now have a MyAlgo Wallet!
+7.  Enter the password you created at the beginning
 
 ![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%208%20Create%20Password.96dd15c0.png)%20![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%208%20Dashboard.3aed9559.png)
+
+8.  Congratulations, you now have a MyAlgo Wallet!
 
 ### Algosigner Sign Up Process
 
