@@ -96,14 +96,12 @@ Algorand's default wallet. Currently, it is mobile-only (available on both the G
 ![image](https://www.niftgen.com/App/Support/WalletSetup/images/Allgorand%20Mobile/Initial%20Set%20up%20Screen%201.bfd2bf9a.png)
 
 
-
 The initial setup is now complete. Now, the user must create their account on Algorand Wallet, which will consist of three fundamental elements: address, back-up phrase, and assets . The address is a user's public identity and consists of a massive (over 50 characters) alphanumeric string. The backup phrase aka recovery phrase is a 25-word string that the user can input to backup or recover access to their account (similar to MyAlgo wallet's Mnemonic Phrase). Assets refers to Algos, and all other Algorand Standard Assets (ASA) such USDT, USDC, etc.
 
 To create an account on Algorand Wallet, the user must do the following:
 
 1.  Tap the green + button at the upper right-hand corner of their screen.
     
-![image](https://www.niftgen.com/App/Support/WalletSetup/images/Allgorand Mobile/Screen 1 - Add.aa53f0e7.png) 
 
 ![Set up Allgorand Mobile/Screen 1 - Add.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Set%20up%20Allgorand%20Mobile/Screen%201%20-%20Add.png)   
 
