@@ -8,4 +8,4 @@ https://youtu.be/baf2dK3IZJ4
 
 Now that your account(s) is set up, see these separate documentations:
 - "Buying Algos"
-- "Transferring Algos"
+- "Transferring ALGO to your wallet"
