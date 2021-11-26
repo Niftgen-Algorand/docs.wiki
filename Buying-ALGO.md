@@ -30,11 +30,19 @@ Go to [https://www.coinbase.com](https://www.coinbase.com/) to log in and follow
 
 1.  Tap the “Send/Receive” button floating around the bottom right-hand corner of the screen
 
+![Buying Algos from Coinebase App/Screen 1 - Send-Receive.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Buying%20Algos%20from%20Coinebase%20App/Screen%201%20-%20Send-Receive.png)
+
 2.  Select Algorand for the Buy option, then type in the number of ALGOs you wish to buy (or how many dollars you’re looking to spend).
+
+![Buying Algos from Coinebase App/Screen 2 - Select Algorand.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Buying%20Algos%20from%20Coinebase%20App/Screen%202%20-%20Select%20Algorand.png)
 
 3.  Tap the “Preview Buy” button at the bottom.
 
+![Buying Algos from Coinebase App/Screen 3 - Preview Buy.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Buying%20Algos%20from%20Coinebase%20App/Screen%203%20-%20Preview%20Buy.png)
+
 4.  Press “Buy now” to complete the transaction.
+
+![Buying Algos from Coinebase App/Screen 4 - Confirm Buy.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Buying%20Algos%20from%20Coinebase%20App/Screen%204%20-%20Confirm%20Buy.png)
 
 ### Introduction to Kraken
 
