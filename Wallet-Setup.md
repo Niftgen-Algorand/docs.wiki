@@ -101,7 +101,9 @@ To create an account on Algorand Wallet, the user must do the following:
 
 1.  Tap the green + button at the upper right-hand corner of their screen.
     
-![image](https://www.niftgen.com/App/Support/WalletSetup/images/Allgorand Mobile/Screen 1 - Add.aa53f0e7.png)    
+![image](https://www.niftgen.com/App/Support/WalletSetup/images/Allgorand Mobile/Screen 1 - Add.aa53f0e7.png) 
+
+![Set up Allgorand Mobile/Screen 1 - Add.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Set%20up%20Allgorand%20Mobile/Screen%201%20-%20Add.png)   
 
 Getting Started with Coinbase
 
