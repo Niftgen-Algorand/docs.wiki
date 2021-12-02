@@ -18,7 +18,7 @@ Algorand’s consensus protocol works by selecting a block proposer and a set of
 
 We won’t get into the details in this guide, but we highly recommend checking out some of these resources:
 
-1. [Silvio explains how Algorand consensus works] (https://m.youtube.com/watch?v=NykZ-ZSKkxM ) (video, simple, longer but worth it).
+1. [Silvio explains how Algorand consensus works] (https://m.youtube.com/watch?v=NykZ-ZSKkxM ) video, simple, long, but worth it.
 2. Silvio describes Algorand’s core technology in a nutshell (blog post, simple, worth it).
 3. A simple, introductory video on Algorand’s consensus protocol (video, simple, short)
 4. Docs on Algorand consensus (technical, medium-length, somewhere in between the simple video above and the full whitepaper)
