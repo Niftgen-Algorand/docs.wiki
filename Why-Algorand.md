@@ -18,11 +18,11 @@ Algorand’s consensus protocol works by selecting a block proposer and a set of
 
 We won’t get into the details in this guide, but we highly recommend checking out some of these resources:
 
-1. [Silvio explains how Algorand consensus works] (https://m.youtube.com/watch?v=NykZ-ZSKkxM ) video, simple, long, but worth it.
-2. Silvio describes Algorand’s core technology in a nutshell (blog post, simple, worth it).
-3. A simple, introductory video on Algorand’s consensus protocol (video, simple, short)
-4. Docs on Algorand consensus (technical, medium-length, somewhere in between the simple video above and the full whitepaper)
-The official Algorand whitepaper (very technical, detailed)
+1. [Silvio explains how Algorand consensus works](https://m.youtube.com/watch?v=NykZ-ZSKkxM) (video, simple, long, but worth it).
+2. [Silvio describes Algorand’s core technology in a nutshell](https://medium.com/algorand/algorands-core-technology-in-a-nutshell-e2b824e03c77) (blog post, simple, worth it).
+3. [A simple, introductory video on Algorand’s consensus protocol](https://www.youtube.com/watch?v=gACVKaNqxPs) (video, simple, short)
+4. [Docs on Algorand consensus](https://developer.algorand.org/docs/get-details/algorand_consensus/) (technical, medium-length, somewhere in between the simple video above and the full whitepaper)
+5. [The official Algorand whitepaper](https://algorandcom.cdn.prismic.io/algorandcom%2Fece77f38-75b3-44de-bc7f-805f0e53a8d9_theoretical.pdf)(very technical, detailed)
 
 ### Proof-of-stake versus proof-of-work
 
@@ -70,13 +70,13 @@ Similarly, if all the people who are running nodes are the same company or set o
 
 On Algorand, since the protocol is open and permissionless, nodes can and do exist all over the world.
 
-See the Algorand Metrics Dashboard for a view on node decentralization.
+See the [Algorand Metrics Dashboard](https://metrics.algorand.org/) for a view on node decentralization.
 
 ### Transparency
 
 How do you know that anything that we are telling you here is true? You can check for yourself. All of the code for the core protocol is open source. Anyone can review it and contribute to it.
 
-The Algorand source code
+[The Algorand source code](https://github.com/algorand/go-algorand)
 
 ### Forking (or lack of)
 
@@ -110,7 +110,7 @@ Developers can write smart contracts in Python or Reach (a Javascript-like langu
 
 Algorand has a growing ecosystem of developer tools like IDEs, tools for monitoring, etc.
 
-Explore developer tools from the community
+[Explore developer tools from the community](https://developer.algorand.org/ecosystem-projects/)
 
 
 ### The team & ecosystem
@@ -123,4 +123,4 @@ Algorand has some of the best researchers and developers in the world actively d
 
 The Algorand Foundation, a non-profit organization that launched the Algorand MainNet, governs the Algorand network and is committed to continuing to decentralize it and put more decision-making into the hands of the Algorand community at large.
 
-Visit the Algorand Foundation website for more information.
+Visit the [Algorand Foundation website](https://algorand.foundation/governance) for more information.
