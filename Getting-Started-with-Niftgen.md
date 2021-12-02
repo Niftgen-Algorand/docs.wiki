@@ -1,4 +1,4 @@
-Welcome to Niftgen! We are a next generation NFT marketplace that empowers you to build, grow, and monetize your brand. If you want to know why Niftgen is the NFT marketplace you should be using, click here.
+Welcome to Niftgen! We are a next generation NFT marketplace that empowers you to build, grow, and monetize your brand. If you want to know why Niftgen is the NFT marketplace you should be using, look at the “Why Niftgen” documentation section. 
 
 We prepared this guide to make it easy for you to know what non-fungible tokens (NFT's) are, and how you can get started on using the platform.
 
