@@ -1,6 +1,6 @@
 ## Support
 - [What is Blockchain](What-is-Blockchain)
-- [Why Algorand ?](Why-Algorand ?)
+- [Why Algorand ](Why-Algorand)
 - [Getting Started with Niftgen](Getting-Started-with-Niftgen)
 - [What is an NFT?](What-is-an-NFT%3F)
 - [What is a crypto wallet?](What-is-a-crypto-wallet%3F)
