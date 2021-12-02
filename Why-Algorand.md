@@ -18,10 +18,10 @@ Algorand’s consensus protocol works by selecting a block proposer and a set of
 
 We won’t get into the details in this guide, but we highly recommend checking out some of these resources:
 
-Silvio explains how Algorand consensus works at a meetup in Milan (video, simple, longer but worth it).
-Silvio describes Algorand’s core technology in a nutshell (blog post, simple, worth it).
-A simple, introductory video on Algorand’s consensus protocol (video, simple, short)
-Docs on Algorand consensus (technical, medium-length, somewhere in between the simple video above and the full whitepaper)
+1. Silvio explains how Algorand consensus works at a meetup in Milan (video, simple, longer but worth it).
+2. Silvio describes Algorand’s core technology in a nutshell (blog post, simple, worth it).
+3. A simple, introductory video on Algorand’s consensus protocol (video, simple, short)
+4. Docs on Algorand consensus (technical, medium-length, somewhere in between the simple video above and the full whitepaper)
 The official Algorand whitepaper (very technical, detailed)
 
 ### Proof-of-stake versus proof-of-work
