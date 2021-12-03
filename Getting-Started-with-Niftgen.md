@@ -1,4 +1,4 @@
-Welcome to Niftgen! We are a next generation NFT marketplace that empowers you to build, grow, and monetize your brand. If you want to know why Niftgen is the NFT marketplace you should be using, look at the “Why Niftgen” documentation section. 
+Welcome to Niftgen! We are a next generation NFT marketplace that empowers content creators to build, grow, and monetize their brand. If you want to know why Niftgen is the NFT marketplace you should be using, look at the “Why Niftgen” documentation section. 
 
 We prepared this guide to make it easy for you to know what non-fungible tokens (NFT's) are, and how you can get started on using the platform.
 
@@ -8,17 +8,17 @@ Non-fungible tokens are unique, digital items with blockchain-managed ownership.
 
 Perhaps you've discovered a blockchain game you want to play, and you need some NFTs to get started. Maybe you've spotted a piece of digital art that you just can't live without. Or you want to buy virtual real state and invite your friends to see it. Maybe you just want to see what all the hype is about. Whatever your reason, we're here to help you get started on the right foot.
 
-The first thing you'll need is a wallet. In the brave new world of [web 3](https://blog.coinbase.com/understanding-web-3-a-user-controlled-internet-a39c21cf83f3), a wallet is not just a folded piece of leather where you store your credit cards and paper money. In this context, a wallet still stores your digital money, but it also handles your identity, your credentials, and more. Not only does it manage access to the items you own, it allows you to broadcast transactions to the blockchain. In other words, a wallet is a tool to interact with the blockchain.
+The first thing you'll need is a **wallet**. In the brave new world of [web 3](https://blog.coinbase.com/understanding-web-3-a-user-controlled-internet-a39c21cf83f3), a wallet is not just a folded piece of leather where you store your credit cards and paper money. In this context, a wallet still stores your digital money, but it also handles your identity, your credentials, and more. Not only does it manage access to the items you own, it allows you to broadcast transactions to the blockchain. In other words, a wallet is a tool to interact with the blockchain.
 
 Why do you need a wallet? Because Niftgen itself is another tool you use to interact with the blockchain. Niftgen provides a system for peer-to-peer exchanges. Since you'll be using Niftgen to interact directly with others on the blockchain, you'll need a wallet to help you turn your actions into transactions on the blockchain.
 
 #### A few quick Notes:
 
-A wallet is a complex tool that, among other things, helps you create and manage addresses.
+A **wallet** is a complex tool that, among other things, helps you create and manage addresses.
 
-An address is a 42-character [hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal) string that roughly corresponds to a unique location in the Algorand network. Your Algorand address serves a similar function to your email address in the PayPal context.
+An **address** is a 42-character [hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal) string that roughly corresponds to a unique location in the Algorand network. Your Algorand address serves a similar function to your email address in the PayPal context.
 
-A Niftgen account is a bundle of supplemental information, stored on Niftgen's traditional servers, attached to an address. Key takeaway: you don't store NFTs in your Niftgen account. They're owned by an address on the blockchain. You, in turn, own the address by exclusively controlling your private key or seed phrase (see paragraph below). An Niftgen account just provides a bright and cheerful lens to view the cold, binary reality of the blockchain.
+A **Niftgen account** is a bundle of supplemental information, stored on Niftgen's traditional servers, attached to an address. Key takeaway: you don't store NFTs in your Niftgen account. They're owned by an address on the blockchain. You, in turn, own the address by exclusively controlling your private key or seed phrase (see paragraph below). An Niftgen account just provides a bright and cheerful lens to view the cold, binary reality of the blockchain.
 
 #### What are your private and public keys?
 
@@ -26,9 +26,9 @@ Let's use this analogy:
 \- A private key is your Gmail password.  
 \- A public key is your email address.
 
-Everyone can see your email address (public key) and they require it to send you mail. When you send mail, they will see it has been delivered from your email address. However, only you know your Gmail password (private key). This gives you power to send emails and read emails sent to you. Email addresses and passwords exist in pairs like this (justin@fakeland.com;123456) where each email address can only have one corresponding password and vice versa. What is a secret recovery phrase?
+Everyone can see your email address (public key) and they require it to send you mail. When you send mail, they will see it has been delivered from your email address. However, only you know your Gmail password (private key). This gives you power to send emails and read emails sent to you. Email addresses and passwords exist in pairs like this (justin@fakeland.com;123456) where each email address can only have one corresponding password and vice versa. What is a **secret recovery phrase?**
 
-Secret recovery phrase – Your secret recovery phrase is a list of words that can be used to recover your crypto should you forget your password or lose access to your wallet. When you first begin trading with your wallet, find your secret recovery phrase and back it up somewhere safe, in multiple locations
+**Secret recovery phrase** – Your secret recovery phrase is a list of words that can be used to recover your crypto should you forget your password or lose access to your wallet. When you first begin trading with your wallet, find your secret recovery phrase and back it up somewhere safe, in multiple locations
 
 ### Choosing Your Wallet
 
@@ -40,8 +40,8 @@ Once you've got your wallet set up, it's time to hook it up to Niftgen. Once you
 
 ### Getting ALGO
 
-Another quick digression into terminology: Algorand is the whole blockchain system, ALGO is the native currency of the Algorand blockchain. You use ALGO as money to pay for gas. For now, you can only use ALGO to purchase items on any platform that is built on the ALGO blockchain. However, we plan to provide the option for users to purchase NFT's by simply using their credit cards.
+Another quick digression into terminology: **Algorand** is the whole blockchain system, ALGO is the native currency of the Algorand blockchain. You use ALGO as money to pay for gas. For now, you can only use ALGO to purchase items on any platform that is built on the ALGO blockchain. However, we plan to provide the option for users to purchase NFT's by simply using their credit cards.
 
-Gas fees are a bit of a tricky concept. The gas cost is the amount of work that goes into something, like the number of hours of labor, whereas the gas price is like the hourly wage you pay for the work to be done. The combination of the two determines your total transaction fee.” Bottom line: you need ALGO to pay for some of your interactions with the blockchain and to pay for the items you buy.
+**Gas fees** are a bit of a tricky concept. The gas cost is the amount of work that goes into something, like the number of hours of labor, whereas the gas price is like the hourly wage you pay for the work to be done. The combination of the two determines your total transaction fee.” Bottom line: you need ALGO to pay for some of your interactions with the blockchain and to pay for the items you buy.
 
 Don't worry that gas fees will break the bank, though. Most actions on Niftgen only cost a few cents if they cost anything at all. 
