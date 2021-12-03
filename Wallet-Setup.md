@@ -1,4 +1,4 @@
-In order to use Niftgen, you will need a crypto wallet compatible with the Algorand blockchain. There are three wallets that we support: My Algo, Algorand Mobile, and Algosigner. We recommend using My Algo as it serves as the HQ for all allgorand wallets. Let's go through the steps to installing each one.
+In order to use Niftgen, you will need a crypto wallet compatible with the Algorand blockchain. There are three wallets that we support: My Algo, Algorand Mobile, and AlgoSigner. We recommend using My Algo as it serves as the HQ for all Algorand wallets. Let's go through the steps to installing each one.
 
 ### My Algo sign up process
 
@@ -24,7 +24,7 @@ Here's how to set up your MyAlgo Wallet account:
 
 ![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%205%20Mnemonic%20Phrase.a6218960.png)
 
-6.  Verify your Mnemonic Phrase, than give your wallet a name, and then click "Create Wallet."
+6.  Verify your Mnemonic Phrase, then give your wallet a name, and then click "Create Wallet."
 
 ![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%206%20Mnemonic%20Cards.4564c8a4.png)
 
@@ -43,7 +43,7 @@ Here's how to set up your MyAlgo Wallet account:
 
 Chrome’s open source desktop extension for Algorand Wallet. Offered by a third-party website purestake.com. Allows users to both approve as well as sign transactions that come from various Algorand applications (i.e. an NFT platform). Any Algorand dApp that integrates Algo Signer into its overall framework can ask to connect to a visitor’s wallet, send transactions for their signature, and transmit signed transactions to the Algorand TestNet or MainNet — all without needing to handle keys or secrets.
 
-1.  To start, the user must first sign in to their Google account. Once signed in, the user needs to make sure that they can add from the Chrome web store and then go to[AlgoSigner - Chrome Web Store (google.com)](https://chrome.google.com/webstore/detail/algosigner/kmmolakhbgdlpkjkcjkebenjheonagdm)(if not, please see the top of the screen in the Chrome web store, and click on the button to the right that will allow for Chrome web store extensions). Once there, click Add to Chrome to the right of the AlgoSigner title and then click on Add Extension.
+1.  To start, the user must first sign in to their Google account. Once signed in, the user needs to make sure that they can add from the Chrome web store and then go to [AlgoSigner - Chrome Web Store (google.com)](https://chrome.google.com/webstore/detail/algosigner/kmmolakhbgdlpkjkcjkebenjheonagdm) (if not, please see the top of the screen in the Chrome web store, and click on the button to the right that will allow for Chrome web store extensions). Once there, click Add to Chrome to the right of the AlgoSigner title and then click on Add Extension.
 
 ![image](https://www.niftgen.com/App/Support/WalletSetup/images/AlgoSigner/Screen%201%20-%20Add%20AlgoSigner.8014c0fc.png)
 
@@ -51,7 +51,7 @@ Chrome’s open source desktop extension for Algorand Wallet. Offered by a third
 
 ![Set up AlgoSigner/7C9D9F84-6057-4365-BD15-69D9FE99797E.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Set%20up%20AlgoSigner/7C9D9F84-6057-4365-BD15-69D9FE99797E.jpeg)
 
-3.  The extension will now ask you to create a password (the username is tied to your browser so it is automatically generated). It is recommended that you use a sentence or alphanumeric combo that is highly personalized and easy to remember (at least 8 characters in length).
+3.  The extension will now ask you to create a password (the username is tied to your browser, so it is automatically generated). It is recommended that you use a sentence or alphanumeric combo that is highly personalized and easy to remember (at least 8 characters in length).
 
 ![Set up AlgoSigner/8ED8C117-8F9D-45E9-BC2B-673CB2AE5C73.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Set%20up%20AlgoSigner/8ED8C117-8F9D-45E9-BC2B-673CB2AE5C73.jpeg)
 
@@ -60,7 +60,7 @@ Chrome’s open source desktop extension for Algorand Wallet. Offered by a third
 ![Set up AlgoSigner/973AA631-C6A7-45BC-B1BE-3F9657AAE2FE.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Set%20up%20AlgoSigner/973AA631-C6A7-45BC-B1BE-3F9657AAE2FE.jpeg)
 
 
-5.  Click on "Create New Account" and choose the Mainnet/Testnet option from the drop down menu at the top right-hand of the extension.
+5.  Click on "Create New Account" and choose the Mainnet/Testnet option from the drop-down menu at the top right-hand of the extension.
 
 ![Set up AlgoSigner/96E89D06-707B-4387-BA24-57C367D09EDB.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Set%20up%20AlgoSigner/96E89D06-707B-4387-BA24-57C367D09EDB.jpeg)
 
@@ -96,7 +96,7 @@ Algorand's default wallet. Currently, it is mobile-only (available on both the G
 
 ![Set up Allgorand Mobile/C783FAC7-962F-4234-AE14-3B1A5C36CA32.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Set%20up%20Allgorand%20Mobile/C783FAC7-962F-4234-AE14-3B1A5C36CA32.jpeg)
 
-The initial setup is now complete. Now, the user must create their account on Algorand Wallet, which will consist of three fundamental elements: address, back-up phrase, and assets . The address is a user's public identity and consists of a massive (over 50 characters) alphanumeric string. The backup phrase aka recovery phrase is a 25-word string that the user can input to backup or recover access to their account (similar to MyAlgo wallet's Mnemonic Phrase). Assets refers to Algos, and all other Algorand Standard Assets (ASA) such USDT, USDC, etc.
+The initial setup is now complete. Now, the user must create their account on Algorand Wallet, which will consist of three fundamental elements: address, back-up phrase, and assets . The address is a user's public identity and consists of a massive (over 50 characters) alphanumeric string. The backup phrase aka recovery phrase is a 25-word string that the user can input to backup or recover access to their account (similar to MyAlgo wallet's Mnemonic Phrase). Assets refer to Algos, and all other Algorand Standard Assets (ASA) such USDT, USDC, etc.
 
 To create an account on Algorand Wallet, the user must do the following:
 
@@ -124,7 +124,7 @@ To create an account on Algorand Wallet, the user must do the following:
 
 ![Set up Allgorand Mobile/6DEB19D1-1933-4CF8-8142-F08084403E99.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Set%20up%20Allgorand%20Mobile/6DEB19D1-1933-4CF8-8142-F08084403E99.jpeg)
 
-7. Verify your recovery phrase by correctly choosing some of the key words in the phrase.
+7. Verify your recovery phrase by correctly choosing some of the keywords in the phrase.
 
 ![Set up Allgorand Mobile/5C77EB2B-362F-43A0-8CCA-B90E585A87F5.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Set%20up%20Allgorand%20Mobile/5C77EB2B-362F-43A0-8CCA-B90E585A87F5.jpeg)
 

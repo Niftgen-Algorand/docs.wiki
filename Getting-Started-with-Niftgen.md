@@ -1,8 +1,8 @@
 Welcome to Niftgen! We are a next generation NFT marketplace that empowers content creators to build, grow, and monetize their brand. If you want to know why Niftgen is the NFT marketplace you should be using, look at the “Why Niftgen” documentation section. 
 
-We prepared this guide to make it easy for you to know what non-fungible tokens (NFT's) are, and how you can get started on using the platform.
+We prepared this guide to make it easy for you to know what non-fungible tokens (NFTs) are, and how you can get started on using the platform.
 
-Non-fungible tokens are unique, digital items with blockchain-managed ownership. Examples include collectibles, game items, digital art, event tickets, domain names, and even ownership records for physical assets. Using Niftgen, you can create, buy, sell, and explore assets across several categories. You can also give comments and ratings to the NFT's you see to provide feedback to the owners. User interaction is a big component of this platform. By the end of this article, you'll have the knowledge and skills to effortlessly move through the world of NFT's.
+Non-fungible tokens are unique, digital items with blockchain-managed ownership. Examples include collectibles, game items, digital art, event tickets, domain names, and even ownership records for physical assets. Using Niftgen, you can create, buy, sell, and explore assets across several categories. You can also give comments and ratings to the NFTs you see to provide feedback to the owners. User interaction is a big component of this platform. By the end of this article, you'll have the knowledge and skills to effortlessly move through the world of NFTs.
 
 ### Getting Started
 
@@ -18,7 +18,7 @@ A **wallet** is a complex tool that, among other things, helps you create and ma
 
 An **address** is a 42-character [hexadecimal](https://en.wikipedia.org/wiki/Hexadecimal) string that roughly corresponds to a unique location in the Algorand network. Your Algorand address serves a similar function to your email address in the PayPal context.
 
-A **Niftgen account** is a bundle of supplemental information, stored on Niftgen's traditional servers, attached to an address. Key takeaway: you don't store NFTs in your Niftgen account. They're owned by an address on the blockchain. You, in turn, own the address by exclusively controlling your private key or seed phrase (see paragraph below). An Niftgen account just provides a bright and cheerful lens to view the cold, binary reality of the blockchain.
+A **Niftgen account** is a bundle of supplemental information, stored on Niftgen's traditional servers, attached to an address. Key takeaway: you don't store NFTs in your Niftgen account. They're owned by an address on the blockchain. You, in turn, own the address by exclusively controlling your private key or seed phrase (see paragraph below). A Niftgen account just provides a bright and cheerful lens to view the cold, binary reality of the blockchain.
 
 #### What are your private and public keys?
 
@@ -34,13 +34,13 @@ Everyone can see your email address (public key) and they require it to send you
 
 Since every blockchain is different, each has their own unique wallet. For example, to interact with applications built on the Ethereum blockchain, you need to have what is called a MetaMaks wallet. It's important to note that blockchain wallets are specific for their respective blockchain and cannot be used to interact with other applications on other blockchains. For example, the ethereum MetaMask wallet cannot be used to interact with Niftgen because it is an application built on the Algorand blockchain.
 
-For Niftgen, you will need to have the My Algo wallet. Check out this [My Algo Wallet Introduction Video](https://www.youtube.com/watch?v=7EqA0aNxs0s) to get a sense of the installation process. It only takes a few minutes to install. You can also look at the "Wallet Setup" documentation for more details
+For Niftgen, you will need to have the MyAlgo wallet. Check out this [My Algo Wallet Introduction Video](https://www.youtube.com/watch?v=7EqA0aNxs0s) to get a sense of the installation process. It only takes a few minutes to install. You can also look at the "Wallet Setup" documentation for more details
 
 Once you've got your wallet set up, it's time to hook it up to Niftgen. Once you've got your wallet unlocked, you'll be able to see your assets (if you already own some) in your wallet on your Niftgen account page. Now that your wallet and Niftgen are linked, you'll need to get some ALGO to pay for gas and items.
 
 ### Getting ALGO
 
-Another quick digression into terminology: **Algorand** is the whole blockchain system, ALGO is the native currency of the Algorand blockchain. You use ALGO as money to pay for gas. For now, you can only use ALGO to purchase items on any platform that is built on the ALGO blockchain. However, we plan to provide the option for users to purchase NFT's by simply using their credit cards.
+Another quick digression into terminology: **Algorand** is the whole blockchain system, ALGO is the native currency of the Algorand blockchain. You use ALGO as money to pay for gas. For now, you can only use ALGO to purchase items on any platform that is built on the ALGO blockchain. However, we plan to provide the option for users to purchase NFTs by simply using their credit cards.
 
 **Gas fees** are a bit of a tricky concept. The gas cost is the amount of work that goes into something, like the number of hours of labor, whereas the gas price is like the hourly wage you pay for the work to be done. The combination of the two determines your total transaction fee.” Bottom line: you need ALGO to pay for some of your interactions with the blockchain and to pay for the items you buy.
 

@@ -8,11 +8,11 @@ When you download a crypto wallet, you take control of two 42-character keys; a 
 
 ### Crypto Wallets and Niftgen?
 
-Decentralized applications, or "Dapps" as many like to call them, work differently from traditional websites like Amazon. When you purchase an item on Niftgen, the funds go straight from your crypto wallet to the sellers wallet. There's no company in the middle holding the goods while the transaction goes through
+Decentralized applications, or "Dapps" as many like to call them, work differently from traditional websites like Amazon. When you purchase an item on Niftgen, the funds go straight from your crypto wallet to the seller's wallet. There's no company in the middle holding the goods while the transaction goes through
 
 ### What wallets do we support?
 
-We currently accept 3 different wallets on Niftgen: Algorand mobile wallets, Algosigner, and Mylgo. We recommend that you use MyAlgo because it can act as the HQ for Algorand wallets. We DO NOT support exchange wallets so never use these to transfer funds. Send funds from the exchange to one of the supported wallets and then link that wallet to your Niftgen account.
+We currently accept 3 different wallets on Niftgen: Algorand mobile wallets, AlgoSigner, and MyAlgo. We recommend that you use MyAlgo because it can act as the HQ for Algorand wallets. We DO NOT support exchange wallets so never use these to transfer funds. Send funds from the exchange to one of the supported wallets and then link that wallet to your Niftgen account.
 
 ### Security: Keeping your funds safe
 

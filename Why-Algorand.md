@@ -4,7 +4,7 @@ So far, we’ve discussed blockchain technology and the benefits it brings to ap
 
 As a developer, it’s important to do your research and choose a blockchain that you can rely on for all the properties that a blockchain promises.
 
-In this section we will outline some of the main categories to evaluate against when choosing a blockchain and we’ll explain how Algorand fares in each of these categories. We are confident that by the end, you’ll determine that the Algorand blockchain is the best place to build your application!
+In this section we will outline some of the main categories to evaluate against when choosing a blockchain, and we’ll explain how Algorand fares in each of these categories. We are confident that by the end, you’ll determine that the Algorand blockchain is the best place to build your application!
 
 ### Our founding principles
 
