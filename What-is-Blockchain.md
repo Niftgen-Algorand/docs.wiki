@@ -1,6 +1,6 @@
 ![IMG_6692.PNG](https://niftgen-the-social-nft-marketplace.github.io/docs/images/IMG_6692.PNG)
 
-A blockchain is a public ledger (or file) of transactional data, distributed across multiple computers (“nodes”) in a network. All of these nodes work together, using the same set of software and rules, to verify transactions to add to the finalized ledger.
+A **blockchain** is a public ledger (or file) of transactional data, distributed across multiple computers (“nodes”) in a network. All of these nodes work together, using the same set of software and rules, to verify transactions to add to the finalized ledger.
 
 
 A woman places a bid on a house using software built on top of a decentralized blockchain (see picture directly below):
@@ -11,7 +11,7 @@ Compare this to a traditional ledger of transactional data that may live in a si
 A woman places a bid on a house using a private agency (see picture directly below):
 ![IMG_6694 2.PNG](https://niftgen-the-social-nft-marketplace.github.io/docs/images/IMG_6694%202.PNG)
 
-The “block” part of “blockchain” refers to a set of transactions that are proposed and verified by the other nodes and eventually added to the ledger. The “chain” part, refers to the fact that each block of transactions also contains proof (a cryptographic hash) of what was in the previous block. This pattern of capturing the previous block’s data in the current block continues all the way back to the start of the network (the genesis block) creating a publicly verifiable and tamperproof record of all transactions, ever.
+The **“block”** part of “blockchain” refers to a set of transactions that are proposed and verified by the other nodes and eventually added to the ledger. The “chain” part, refers to the fact that each block of transactions also contains proof (a cryptographic hash) of what was in the previous block. This pattern of capturing the previous block’s data in the current block continues all the way back to the start of the network (the genesis block) creating a publicly verifiable and tamperproof record of all transactions, ever.
 
 Blockchain diagram (see picture directly below):
 ![IMG_6695.PNG](https://niftgen-the-social-nft-marketplace.github.io/docs/images/IMG_6695.PNG)
