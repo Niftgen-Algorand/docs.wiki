@@ -103,7 +103,8 @@ To create an account on Algorand Wallet, the user must do the following:
 1.  Tap the green + button at the upper right-hand corner of their screen.  
 
 ![Set up Allgorand Mobile/36FF1384-F10B-4716-B88C-92DE8287A316.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Set%20up%20Allgorand%20Mobile/36FF1384-F10B-4716-B88C-92DE8287A316.jpeg)
-2.  ** Press "Add Account" **
+
+2.  Press "Add Account" 
 
 ![Set up Allgorand Mobile/36EB799D-7F8F-4CE0-B9E0-C280F8167FC0.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Set%20up%20Allgorand%20Mobile/36EB799D-7F8F-4CE0-B9E0-C280F8167FC0.jpeg)
 
