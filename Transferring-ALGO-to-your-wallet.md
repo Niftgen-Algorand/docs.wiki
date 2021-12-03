@@ -12,11 +12,11 @@ Now that you have purchased Algos on a crypto exchange, the last step is to tras
 
 3.  Choose Algorand for the “Pay with” part at the bottom, copy and paste your MyAlgo Wallet address, then enter the amount of Algos you want to send. Than click "continue" at the bottom of the screen.
 
-![Transferring ALGOs from Coinbase Desktop/Screen 2 - Add Amount and Select Algorand.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Desktop/Screen%202%20-%20Add%20Amount%20and%20Select%20Algorand.png)
+![Transfering ALGOs from Coinbase Mobile/9DCA4EC7-0644-4B78-9C5E-1BF853D57F8F.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile/9DCA4EC7-0644-4B78-9C5E-1BF853D57F8F.jpeg)
 
 4.  Press the “Send Now” button. The transaction is now complete and you will see the sent amount in your MyAlgo Wallet account shortly.
 
-![Transfering ALGOs from Coinbase Desktop/Screen 3 - Send Now.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Desktop/Screen%203%20-%20Send%20Now.png)
+![Transfering ALGOs from Coinbase Desktop/25CD1DFA-59DB-41B3-8467-0B391EA09333.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Desktop/25CD1DFA-59DB-41B3-8467-0B391EA09333.jpeg)
 
 ### Trasfer ALGOs to MyAlgo Wallet and Algorand Mobile from Coinbase (mobile)
 
@@ -28,17 +28,17 @@ Go to [https://www.coinbase.com/](https://www.coinbase.com/) to log in and follo
 
 2. Find Algo from the list presented and than Choose the "Send" option 
 
-![Transfering ALGOs from Coinbase Mobile/Screen 2 - Select Algo-Amount.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile/Screen%202%20-%20Select%20Algo-Amount.png)
+![119D8D69-ECD2-45D1-8A84-215950273A56.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/119D8D69-ECD2-45D1-8A84-215950273A56.jpeg)
 
-![Transfering ALGOs from Coinbase Mobile/Screen 3 - Select Send.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile/Screen%203%20-%20Select%20Send.png)
+![Transfering ALGOs from Coinbase Mobile/C4A631C6-DB6F-4978-93D2-FCE09B4191E7.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile/C4A631C6-DB6F-4978-93D2-FCE09B4191E7.jpeg)
 
 3.  Select Algorand for the “Pay With” option, copy and paste your MyAlgo Wallet address into the box labeled “To”, then type in the amount of ALGOs you wish to send. Than tap "Continue at the bottom of the screen. 
 
-![Transfering ALGOs from Coinbase Mobile/Screen 4.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile/Screen%204.png)
+![Transfering ALGOs from Coinbase Mobile/9DCA4EC7-0644-4B78-9C5E-1BF853D57F8F.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile/9DCA4EC7-0644-4B78-9C5E-1BF853D57F8F.jpeg)
 
 4.  Press “Send Now”. The transaction is now complete and you will see the sent amount in your MyAlgo Wallet account shortly.
 
-![Transfering ALGOs from Coinbase Mobile/Screen 5.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile/Screen%205.png)
+![Transfering ALGOs from Coinbase Mobile/A229D269-167F-41DE-8263-6C0E6CF4F36D.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile/A229D269-167F-41DE-8263-6C0E6CF4F36D.jpeg)
 
 ### Transfer ALGOs to Algorand Wallet and My AlgoWallet from Kraken (desktop)
 
@@ -78,36 +78,36 @@ When you are signed in the App on your phone, follow these steps:
 
 1.  Click to double arrow button on the bottom far right of the screen.
 
-![](https://www.niftgen.com/App/Support/TransferringAlgo/images/Transfering%20ALGOs%20from%20Kraken%20Mobile/Screen%201%20-%20Button%20on%20bottom%20far%20right.54346a8f.jpg)
+![Transfering ALGOs from Kraken Mobile/15228226-E45E-4EC6-B5A7-ADB225A86DE8.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile/15228226-E45E-4EC6-B5A7-ADB225A86DE8.jpeg)
 
 2.  Choose the Cryptocurrency you want to withdraw.
 
-![](https://www.niftgen.com/App/Support/TransferringAlgo/images/Transfering%20ALGOs%20from%20Kraken%20Mobile/Screen%202%20-%20Withdraw%20option%20from%20dropdown.acbe6a59.jpg)
+![Transfering ALGOs from Kraken Mobile/1E101CE9-EE08-411A-9108-38AEA3F49525.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile/1E101CE9-EE08-411A-9108-38AEA3F49525.jpeg)
 
 3.  Select Withdraw option from the drop down menu.
 
-![](https://www.niftgen.com/App/Support/TransferringAlgo/images/Transfering%20ALGOs%20from%20Kraken%20Mobile/Screen%203%20-%20Choose%20Option.16a8cf59.jpg)
+![Transfering ALGOs from Kraken Mobile/07B268F5-D538-4ECF-9B6C-49E8C485FC9C.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile/07B268F5-D538-4ECF-9B6C-49E8C485FC9C.jpeg)
 
 4.  Choose the amount you want to withdraw, then click “Withdraw to” to select the wallet. If you don't have a wallet liked, click “Enter a new address” ( if you have a linked wallet, proceed to step 9 ).
 
-![](https://www.niftgen.com/App/Support/TransferringAlgo/images/Transfering%20ALGOs%20from%20Kraken%20Mobile/Screen%204%20-%20Choose%20Amonut%20and%20enter%20new%20address.e55294ee.png)
+![Transfering ALGOs from Kraken Mobile/B98DF949-1F17-4A4C-81F0-5997A7B935DB.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile/B98DF949-1F17-4A4C-81F0-5997A7B935DB.jpeg)
 
 5.  Enter description of new address.
 
-![](https://www.niftgen.com/App/Support/TransferringAlgo/images/Transfering%20ALGOs%20from%20Kraken%20Mobile/Screen%205%20-%20Description%20of%20New%20Adress.be6a55d4.png)
+![Transfering ALGOs from Kraken Mobile/F58A1129-3835-430A-B63E-8C6CC87237A6.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile/F58A1129-3835-430A-B63E-8C6CC87237A6.jpeg)
 
 6.  Add wallet address.
 
-![](https://www.niftgen.com/App/Support/TransferringAlgo/images/Transfering%20ALGOs%20from%20Kraken%20Mobile/Screen%206%20-%20Add%20Address.efee62f0.png)
+![Transfering ALGOs from Kraken Mobile/2C8761B8-ED6E-4B7B-A3CA-3E727B26328D.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile/2C8761B8-ED6E-4B7B-A3CA-3E727B26328D.jpeg)
 
 7.  Add Memo for wallet address.
 
-![](https://www.niftgen.com/App/Support/TransferringAlgo/images/Transfering%20ALGOs%20from%20Kraken%20Mobile/Screen%207%20-%20Memo.07237873.png)
+![Transfering ALGOs from Kraken Mobile/EB9F28A3-24DE-46FF-9B9A-A1243B5CB53E.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile/EB9F28A3-24DE-46FF-9B9A-A1243B5CB53E.jpeg)
 
 8.  You will receive email to confirm Algo address
 
-![](https://www.niftgen.com/App/Support/TransferringAlgo/images/Transfering%20ALGOs%20from%20Kraken%20Mobile/Screen%208%20-%20Email%20Confimation.a887a918.png)
+![Transfering ALGOs from Kraken Mobile/6AB41137-947E-4CDC-B339-64C26D4EC172.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile/6AB41137-947E-4CDC-B339-64C26D4EC172.jpeg)
 
 9.  Swipe to confirm withdrawal
 
-![](https://www.niftgen.com/App/Support/TransferringAlgo/images/Transfering%20ALGOs%20from%20Kraken%20Mobile/Screen%209%20-%20Swipe%20to%20Confirm.686229a8.png)
+![Transfering ALGOs from Kraken Mobile/72786492-B748-42FD-B355-3E65B3B606A6.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile/72786492-B748-42FD-B355-3E65B3B606A6.jpeg)
