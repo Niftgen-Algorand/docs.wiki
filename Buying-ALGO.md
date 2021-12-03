@@ -90,6 +90,7 @@ Log in to your account on the kraken App and follow these steps:
 ![74FE6130-C39C-4D4D-84D1-A1E361F8CBB9.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/74FE6130-C39C-4D4D-84D1-A1E361F8CBB9.jpeg)
 
 4.  Select Algorand for the cryptocurrency of choice and type in the amount of ALGOs that you wish to buy, then press “Review”.
+
 ![9D9EA522-E5F3-4B2F-B8F7-EEA4BA71F343.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/9D9EA522-E5F3-4B2F-B8F7-EEA4BA71F343.jpeg)
 
 5.  Now, swipe to confirm.
