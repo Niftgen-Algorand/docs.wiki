@@ -26,15 +26,15 @@ We won’t get into the details in this guide, but we highly recommend checking 
 
 ### Proof-of-stake versus proof-of-work
 
-Most blockchains these days fall into the general categories of proof-of-stake or proof-of-work.
+Most blockchains these days fall into the general categories of **proof-of-stake** or **proof-of-work**.
 
-Simply put, a proof-of-stake blockchain gives users who have more stake (who hold more of the underlying currency in the system) more influence in proposing and validating new blocks, usually through some sort of voting mechanism.
+Simply put, a **proof-of-stake** blockchain gives users who have more stake (who hold more of the underlying currency in the system) more influence in proposing and validating new blocks, usually through some sort of voting mechanism.
 
 Concept drawing of the voting procedure in proof-of-stake protocols:
 ![IMG_6701.PNG](https://niftgen-the-social-nft-marketplace.github.io/docs/images/IMG_6701.PNG)
 
 
-In proof-of-work, nodes race to solve a challenging cryptographic puzzle and serve up their solution alongside a new block proposal (this is referred to as “mining” and these nodes are called “miners”). The winner is rewarded with some of the underlying currency of the system and their block becomes part of the chain.
+In **proof-of-work**, nodes race to solve a challenging cryptographic puzzle and serve up their solution alongside a new block proposal (this is referred to as “mining” and these nodes are called “miners”). The winner is rewarded with some of the underlying currency of the system and their block becomes part of the chain.
 
 Concept drawing of block miners in proof-of-work protocols:
 ![IMG_6700.PNG](https://niftgen-the-social-nft-marketplace.github.io/docs/images/IMG_6700.PNG)
