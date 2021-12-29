@@ -1,3 +1,6 @@
+![History of Blockchain Technology.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/History%20of%20Blockchain%20Technology.png)
+![History of Blockchain Technology.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/History%20of%20Blockchain%20Technology.png)
+
 ### Introduction:
 This paper highlights the history of blockchain technology without going too much into the technicalities of the technology. To get more details on how the technology works, see documentation [“What is blockchain.”](https://www.niftgen.com/?page=support) 
 
