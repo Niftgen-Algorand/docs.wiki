@@ -16,7 +16,7 @@ These applications have also spurred the growth of the gig economy, by enabling 
 
 Examples of Web 2.0: Social Media applications. 
 
-### Web 3: The next evolutionary step of the Web
+### Web 3.0: The next evolutionary step of the Web "read-write-excecute"
 
 While there is not a standardized definition of Web 3.0. it does have a few defining features:
 
