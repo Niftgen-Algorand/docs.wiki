@@ -27,12 +27,13 @@ To elaborate, cryptocurrencies are made by creating a blockchain that acts as th
 
 Here is a list of important events in regards to early adoption of Bitcoin:
 
-1. In 2010, programmer and early Bitcoin adopter Laszlo Hanyecz offered 10,000 Bitcoin (about $30 at the time) for two large Papa John's pizzas. Someone eventually takes him up on his offer and Hanyecz gives up his 10,000 bitcoins for two large Papa John's pizzas.
+1. In 2010, programmer and early Bitcoin adopter Laszlo Hanyecz offered 10,000 Bitcoin (about $30 at the time) for two large Papa John's  pizzas. Someone eventually takes him up on his offer and Hanyecz gives up his 10,000 bitcoins for two large Papa John's pizzas. 
 2. In 2011, WikiLeaks started accepting Bitcoin donations for the first time. 
 3. In 2012, Coinbase ( now the world's largest cryptocurrency exchange) raised $600,000 in its first round. The goal was to create an exchange where people could easily purchase cryptocurrencies.
 4. In 2013 Coinbase claims to have sold $1 million in Bitcoin over the course of a month 
 5. In 2013, The first Bitcoin ATM appeared in Vancouver, Canada. This allows users to withdraw cash from the ATM by converting their Bitcoin into Canadian dollars. 
 6. In 2013, several years after the advent of Bitcoin, a new blockchain came onto the scene. With its release, we had now officially entered a new era of blockchain technology. 
+
 
 ### Ethereum: The Second-Generation Blockchain 
 
