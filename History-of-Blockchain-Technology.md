@@ -52,7 +52,7 @@ A woman places a bid on a house using a private agency (see picture directly bel
 
  
 ### Here is a bit of analysis:
-The “block” part of “blockchain” refers to a set of transactions that are proposed and verified by the other nodes and eventually added to the ledger. The “chain” part, refers to the fact that each block of transactions also contains proof (a cryptographic hash) of what was in the previous block. This pattern of capturing the previous block’s data in the current block continues all the way back to the start of the network (the genesis block) creating a publicly verifiable and tamperproof record of all transactions, ever.
+The **“block”** part of **“blockchain”** refers to a set of transactions that are proposed and verified by the other nodes and eventually added to the ledger. The “chain” part, refers to the fact that each block of transactions also contains proof (a cryptographic hash) of what was in the previous block. This pattern of capturing the previous block’s data in the current block continues all the way back to the start of the network (the genesis block) creating a publicly verifiable and tamperproof record of all transactions, ever.
 
 ![IMG_6695.PNG](https://niftgen-the-social-nft-marketplace.github.io/docs/images/IMG_6695.PNG)
 
