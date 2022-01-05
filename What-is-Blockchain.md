@@ -1,4 +1,7 @@
+All images are from the Algorand Developer Portal
+
 ![IMG_6692.PNG](https://niftgen-the-social-nft-marketplace.github.io/docs/images/IMG_6692.PNG)
+Photo Credit: Algorand Developer Portal
 
 A **blockchain** is a public ledger (or file) of transactional data, distributed across multiple computers (“nodes”) in a network. All of these nodes work together, using the same set of software and rules, to verify transactions to add to the finalized ledger.
 
