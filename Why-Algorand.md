@@ -32,14 +32,14 @@ Simply put, a **proof-of-stake** blockchain gives users who have more stake (who
 
 Concept drawing of the voting procedure in proof-of-stake protocols:
 
-![IMG_6701.PNG](https://niftgen-the-social-nft-marketplace.github.io/docs/images/IMG_6701.PNG)
+![IMG_6701.PNG](https://niftgen-algorand.github.io/docs/images/IMG_6701.PNG)
 
 
 In **proof-of-work**, nodes race to solve a challenging cryptographic puzzle and serve up their solution alongside a new block proposal (this is referred to as “mining” and these nodes are called “miners”). The winner is rewarded with some of the underlying currency of the system and their block becomes part of the chain.
 
 Concept drawing of block miners in proof-of-work protocols:
 
-![IMG_6700.PNG](https://niftgen-the-social-nft-marketplace.github.io/docs/images/IMG_6700.PNG)
+![IMG_6700.PNG](https://niftgen-algorand.github.io/docs/images/IMG_6700.PNG)
 
 
 Because proof-of-work requires solving a cryptographic puzzle before anyone else, compute power plays a significant part in the strategy to win. This has led to many debates around energy consumption and its effects on the climate.

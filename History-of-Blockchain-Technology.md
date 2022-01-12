@@ -1,5 +1,5 @@
-![History of Blockchain Technology.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/History%20of%20Blockchain%20Technology.png)
-![History of Blockchain Adoption 2.0.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/History%20of%20Blockchain%20Adoption%202.0.png)
+![History of Blockchain Technology.png](https://niftgen-algorand.github.io/docs/images/History%20of%20Blockchain%20Technology.png)
+![History of Blockchain Adoption 2.0.png](https://niftgen-algorand.github.io/docs/images/History%20of%20Blockchain%20Adoption%202.0.png)
 ### Introduction:
 This paper highlights the history of blockchain technology without going too much into the technicalities of the technology. To get more details on how the technology works, see documentation [“What is blockchain.”](https://www.niftgen.com/?page=support) 
 
@@ -46,18 +46,18 @@ Frustrated, he began advocating for Bitcoin to become easy to change rather than
 A second-generation blockchain, Ethereum was essentially an expansion of Bitcoin. While Bitcoin was limited to just cryptocurrency when it came to recording asset transactions, Ethereum could also record loans and contracts. Ethereum was also better suited to constructing “smart contracts”, which are programs on the blockchain with predetermined conditions (contracts) that self-execute when the predetermined conditions are met (smart). See below example of a smart contract.  
 
 A woman places a bid on a house using software built on top of a decentralized blockchain (see picture directly below):
-![IMG_6693 2.PNG](https://niftgen-the-social-nft-marketplace.github.io/docs/images/IMG_6693%202.PNG)
+![IMG_6693 2.PNG](https://niftgen-algorand.github.io/docs/images/IMG_6693%202.PNG)
 
 Compare this to a traditional ledger of transactional data that may live in a single database on a few computers that only certain people have access to.
  
 A woman places a bid on a house using a private agency (see picture directly below):
-![IMG_6694 2.PNG](https://niftgen-the-social-nft-marketplace.github.io/docs/images/IMG_6694%202.PNG)
+![IMG_6694 2.PNG](https://niftgen-algorand.github.io/docs/images/IMG_6694%202.PNG)
 
  
 ### Here is a bit of analysis:
 The **“block”** part of **“blockchain”** refers to a set of transactions that are proposed and verified by the other nodes and eventually added to the ledger. The “chain” part, refers to the fact that each block of transactions also contains proof (a cryptographic hash) of what was in the previous block. This pattern of capturing the previous block’s data in the current block continues all the way back to the start of the network (the genesis block) creating a publicly verifiable and tamperproof record of all transactions, ever.
 
-![IMG_6695.PNG](https://niftgen-the-social-nft-marketplace.github.io/docs/images/IMG_6695.PNG)
+![IMG_6695.PNG](https://niftgen-algorand.github.io/docs/images/IMG_6695.PNG)
 
 Practically, this means that if you try to change even a single record, anywhere in the history of a blockchain, it will be evident and rejected by the network nodes.
  

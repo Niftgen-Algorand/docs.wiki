@@ -12,15 +12,15 @@ Go to [https://www.coinbase.com](https://www.coinbase.com/) to log in and follow
 
 1.  Once you’re on your homepage, click on the “Buy/Sell” button at the top right-hand corner of the screen.
 
-![Buying Algos from Coinbase Desktop/Screen 1 - Buy-Sell.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Buying%20Algos%20from%20Coinbase%20Desktop/Screen%201%20-%20Buy-Sell.png)
+![Buying Algos from Coinbase Desktop/Screen 1 - Buy-Sell.png](https://niftgen-algorand.github.io/docs/images/Buying%20Algos%20from%20Coinbase%20Desktop/Screen%201%20-%20Buy-Sell.png)
 
 2.  In the Buy portion of the pop-up screen, select “Algorand” and then choose the amount of ALGOs you wish to buy or the total sum of money that you’re looking to spend (e.g. $10 of ALGOs)
 	
-![1643C338-F54F-495E-88E9-3DFEB112835D.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/1643C338-F54F-495E-88E9-3DFEB112835D.jpeg)
+![1643C338-F54F-495E-88E9-3DFEB112835D.jpeg](https://niftgen-algorand.github.io/docs/images/1643C338-F54F-495E-88E9-3DFEB112835D.jpeg)
 
 3.  Click on “Buy Now” to confirm the purchase.
 
-![7FEA39B3-3521-448F-97B6-04B991992220.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/7FEA39B3-3521-448F-97B6-04B991992220.jpeg)
+![7FEA39B3-3521-448F-97B6-04B991992220.jpeg](https://niftgen-algorand.github.io/docs/images/7FEA39B3-3521-448F-97B6-04B991992220.jpeg)
 
 4.  Your ALGOs should now be in your Coinbase account.
 
@@ -30,16 +30,16 @@ Go to [https://www.coinbase.com](https://www.coinbase.com/) to log in and follow
 
 1.  Tap the “Send/Receive” button floating around the bottom right-hand corner of the screen, then select Algorand from the buy option.
 
-![Buying Algos from Coinebase App/Screen 1 - Send-Receive.png](https://niftgen-the-social-nft-marketplace.github.io/docs/images/Buying%20Algos%20from%20Coinebase%20App/Screen%201%20-%20Send-Receive.png)
+![Buying Algos from Coinebase App/Screen 1 - Send-Receive.png](https://niftgen-algorand.github.io/docs/images/Buying%20Algos%20from%20Coinebase%20App/Screen%201%20-%20Send-Receive.png)
 
 
 2.  Tap the “Preview Buy” button at the bottom.
 
-![4C768619-28E8-4D9B-95F3-95F0C2251719.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/4C768619-28E8-4D9B-95F3-95F0C2251719.jpeg)
+![4C768619-28E8-4D9B-95F3-95F0C2251719.jpeg](https://niftgen-algorand.github.io/docs/images/4C768619-28E8-4D9B-95F3-95F0C2251719.jpeg)
 
 3.  Press “Buy now” to complete the transaction.
 
-![D26C46CB-DB5E-4FE6-86E5-EA4E2D5DCB0F.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/D26C46CB-DB5E-4FE6-86E5-EA4E2D5DCB0F.jpeg)
+![D26C46CB-DB5E-4FE6-86E5-EA4E2D5DCB0F.jpeg](https://niftgen-algorand.github.io/docs/images/D26C46CB-DB5E-4FE6-86E5-EA4E2D5DCB0F.jpeg)
 
 ### Introduction to Kraken
 
@@ -83,18 +83,18 @@ Log in to your account on the kraken App and follow these steps:
 
 2.  Tap on the “Buy/Sell” button at the bottom right-hand corner of the screen.
 
-![CBE60806-0583-49C3-B218-1951EFC5D508.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/CBE60806-0583-49C3-B218-1951EFC5D508.jpeg)
+![CBE60806-0583-49C3-B218-1951EFC5D508.jpeg](https://niftgen-algorand.github.io/docs/images/CBE60806-0583-49C3-B218-1951EFC5D508.jpeg)
 
 3.  Select “Buy”.
 
-![74FE6130-C39C-4D4D-84D1-A1E361F8CBB9.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/74FE6130-C39C-4D4D-84D1-A1E361F8CBB9.jpeg)
+![74FE6130-C39C-4D4D-84D1-A1E361F8CBB9.jpeg](https://niftgen-algorand.github.io/docs/images/74FE6130-C39C-4D4D-84D1-A1E361F8CBB9.jpeg)
 
 4.  Select Algorand for the cryptocurrency of choice and type in the amount of ALGOs that you wish to buy, then press “Review”.
 
-![9D9EA522-E5F3-4B2F-B8F7-EEA4BA71F343.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/9D9EA522-E5F3-4B2F-B8F7-EEA4BA71F343.jpeg)
+![9D9EA522-E5F3-4B2F-B8F7-EEA4BA71F343.jpeg](https://niftgen-algorand.github.io/docs/images/9D9EA522-E5F3-4B2F-B8F7-EEA4BA71F343.jpeg)
 
 5.  Now, swipe to confirm.
 
-![B308453A-FED4-47C2-8E72-CC3C114F4D97.jpeg](https://niftgen-the-social-nft-marketplace.github.io/docs/images/B308453A-FED4-47C2-8E72-CC3C114F4D97.jpeg)
+![B308453A-FED4-47C2-8E72-CC3C114F4D97.jpeg](https://niftgen-algorand.github.io/docs/images/B308453A-FED4-47C2-8E72-CC3C114F4D97.jpeg)
 
 6.  You’re all set! and the ALGOs should arrive to your account shortly.
