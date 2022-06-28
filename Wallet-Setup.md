@@ -33,7 +33,7 @@ Here's how to set up your MyAlgo Wallet account:
 
 7.  Enter the password you created at the beginning
 
-![image (https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%208%20Create%20Password.96dd15c0.png)
+![image(https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%208%20Create%20Password.96dd15c0.png)
 
 8.  Congratulations, you now have a MyAlgo Wallet!
 
