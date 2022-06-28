@@ -45,6 +45,8 @@ Frustrated, he began advocating for Bitcoin to become easy to change rather than
 
 A second-generation blockchain, Ethereum was essentially an expansion of Bitcoin. While Bitcoin was limited to just cryptocurrency when it came to recording asset transactions, Ethereum could also record loans and contracts. Ethereum was also better suited to constructing “smart contracts”, which are programs on the blockchain with predetermined conditions (contracts) that self-execute when the predetermined conditions are met (smart). See below example of a smart contract.  
 
+**All images and text from the example bellow are from the Algorand Developer Portal and properties of Algorand and/or The Algorand Foundation.**
+
 A woman places a bid on a house using software built on top of a decentralized blockchain (see picture directly below):
 ![IMG_6693 2.PNG](https://niftgen-algorand.github.io/docs/images/IMG_6693%202.PNG)
 
