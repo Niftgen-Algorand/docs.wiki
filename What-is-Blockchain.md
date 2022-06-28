@@ -1,4 +1,4 @@
-All images and text are from the Algorand Developer Portal. 
+**All images and text are from the Algorand Developer Portal and properties of Algorand and/or The Algorand Foundation.**
 
 ![IMG_6692.PNG](https://niftgen-algorand.github.io/docs/images/IMG_6692.PNG)
 Photo Credit: Algorand Developer Portal
