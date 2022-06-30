@@ -6,39 +6,37 @@ Here's how to set up your MyAlgo Wallet account:
 
 1.  Go to [Algorand Wallet (myalgo.com)](https://wallet.myalgo.com/) and click Access Now.
 
-![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%201%20Access%20Wallet.60e6013a.png)
-
+![Set up MyAlgo Wallet/Screenshot 1 Access Wallet.png](https://niftgen-algorand.github.io/docs/images/Set%20up%20MyAlgo%20Wallet/Screenshot%201%20Access%20Wallet.png)
 2.  Click "Continue" to accept the Terms of Service
 
 ![Set up MyAlgo Wallet/Screenshot 2 Disclaimer.png](https://niftgen-algorand.github.io/docs/images/Set%20up%20MyAlgo%20Wallet/Screenshot%202%20Disclaimer.png)
 
 3.  Type in your preferred password, retype it in the Confirm Password tab below, then click "Continue".
 
-![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%203%20Create%20and%20Confirm%20Password.5fd08edc.png)
+![Set up MyAlgo Wallet/Screenshot 3 Create and Confirm Password.png](https://niftgen-algorand.github.io/docs/images/Set%20up%20MyAlgo%20Wallet/Screenshot%203%20Create%20and%20Confirm%20Password.png)
 
 4.  Click "New Wallet" in the middle of the top row. A disclaimer will appear for review, and once you've reviewed it, click "Continue".
 
-![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%204%20Add%20Wallet.3735e5b2.png)
+![Set up MyAlgo Wallet/Screenshot 4 Add Wallet.png](https://niftgen-algorand.github.io/docs/images/Set%20up%20MyAlgo%20Wallet/Screenshot%204%20Add%20Wallet.png)
 
 5.  Check out and save your 25-word Mnemonic Phrase in a secure location before clicking "Continue". Click on each of the 5 cards to reveal all of the 25 words.
 
-![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%205%20Mnemonic%20Phrase.a6218960.png)
+![Set up MyAlgo Wallet/Screenshot 5 Mnemonic Phrase.png](https://niftgen-algorand.github.io/docs/images/Set%20up%20MyAlgo%20Wallet/Screenshot%205%20Mnemonic%20Phrase.png)
+
+![Set up MyAlgo Wallet/Screenshot 6 Mnemonic Cards.png](https://niftgen-algorand.github.io/docs/images/Set%20up%20MyAlgo%20Wallet/Screenshot%206%20Mnemonic%20Cards.png)
 
 6.  Verify your Mnemonic Phrase, then give your wallet a name, and then click "Create Wallet."
 
-![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%206%20Mnemonic%20Cards.4564c8a4.png)
+![Set up MyAlgo Wallet/Screenshot 7 Verify.png](https://niftgen-algorand.github.io/docs/images/Set%20up%20MyAlgo%20Wallet/Screenshot%207%20Verify.png)
 
-
-![image](https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%207%20Verify.d9e54ac6.png)
 
 7.  Enter the password you created at the beginning
 
-![image(https://www.niftgen.com/App/Support/WalletSetup/images/Set%20up%20MyAlgo%20Wallet/Screenshot%208%20Create%20Password.96dd15c0.png)
+![Set up MyAlgo Wallet/Screenshot 8 Create Password.png](https://niftgen-algorand.github.io/docs/images/Set%20up%20MyAlgo%20Wallet/Screenshot%208%20Create%20Password.png)
 
 8.  Congratulations, you now have a MyAlgo Wallet!
 
 ![Set up MyAlgo Wallet/Screenshot 8 Dashboard.png](https://niftgen-algorand.github.io/docs/images/Set%20up%20MyAlgo%20Wallet/Screenshot%208%20Dashboard.png)
-
 ### Algosigner Sign Up Process
 
 Chrome’s open source desktop extension for Algorand Wallet. Offered by a third-party website purestake.com. Allows users to both approve as well as sign transactions that come from various Algorand applications (i.e. an NFT platform). Any Algorand dApp that integrates Algo Signer into its overall framework can ask to connect to a visitor’s wallet, send transactions for their signature, and transmit signed transactions to the Algorand TestNet or MainNet — all without needing to handle keys or secrets.
