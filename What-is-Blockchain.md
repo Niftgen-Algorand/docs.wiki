@@ -5,7 +5,6 @@ Photo Credit: Algorand Developer Portal
 
 A **blockchain** is a public ledger (or file) of transactional data, distributed across multiple computers (“nodes”) in a network. All of these nodes work together, using the same set of software and rules, to verify transactions to add to the finalized ledger.
 
-
 A woman places a bid on a house using software built on top of a decentralized blockchain (see picture directly below):
 
 ![IMG_6693 2.PNG](https://niftgen-algorand.github.io/docs/images/IMG_6693%202.PNG)
@@ -22,17 +21,13 @@ Blockchain diagram (see picture directly below):
 
 ![IMG_6695.PNG](https://niftgen-algorand.github.io/docs/images/IMG_6695.PNG)
 
-
 Practically, this means that if you try to change even a single record, anywhere in the history of a blockchain, it will be evident and rejected by the network nodes.
 
 A malicious user attempts to change a past blockchain record, unsuccessfully (see picture directly below):
 
 ![IMG_6696.PNG](https://niftgen-algorand.github.io/docs/images/IMG_6696.PNG)
 
-
-
 Compare this to a traditional ledger where a change in a database is entrusted to a limited group and can easily be manipulated either through malicious intent or simply error.
-
 
 Example of how a centralized system could unintentionally disqualify user participation (see picture directly below):
 

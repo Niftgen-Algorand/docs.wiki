@@ -1,4 +1,4 @@
-### Terms of Service 
+### Terms of Service
 
 Last Updated: August 22, 2022
 
@@ -6,23 +6,24 @@ Last Updated: August 22, 2022
 
 Welcome to the Niftgen website ("Niftgen", "we", "us" or "our"). These Terms of Use (these "Terms") govern your access to and use of the Niftgen website; including without limitation the creation, purchase, sale, exchange, or modification of certain digital assets; our online and/or mobile services, and software provided on or in connection with those services (collectively, the "Service").
 
-This Service also allows you to sell and purchase Crypto Assets (as defined below) via auction ("Auction"). You may only participate in the platform by linking your Algorand digital wallets, such as Algorand Mobile wallet, My Algo wallet, or supported browser extensions such as AlgoSigner. (https://chrome.google.com/webstore/detail/algosigner/kmmolakhbgdlpkjkcjkebenjheonagdm). These are all electronic wallets, which allows you to purchase, store, and engage in transactions using Algorand cryptocurrency (ALGO). 
+This Service also allows you to sell and purchase Crypto Assets (as defined below) via auction ("Auction"). You may only participate in the platform by linking your Algorand digital wallets, such as Algorand Mobile wallet, My Algo wallet, or supported browser extensions such as AlgoSigner. (https://chrome.google.com/webstore/detail/algosigner/kmmolakhbgdlpkjkcjkebenjheonagdm). These are all electronic wallets, which allows you to purchase, store, and engage in transactions using Algorand cryptocurrency (ALGO).
 
 Before putting up your unique digital asset for Auction or putting in an offer to purchase a unique digital asset from another user, we will ask you to use one of the acceptable wallets used in on the Algorand blockchain: AlgoSigner ( browser extension, works best on google chrome), My Algo wallet, Algorand Wallet ( this is the mobile app and it will be renamed to Pera wallet in the future).
 
-Once you submit an order to sell or purchase a unique digital asset, your order is passed on to the applicable extension, which completes the transaction on your behalf. Important points on the Algorand blockchain compatible wallets - AlgoSigner, MyAlgo  and Algorand Wallet ( this is a mobile wallet and will be renamed Pera Wallet in the future):
-1. We use Algorand technology to process all the payments on Niftgen, and AlgoSigner, MyAlgo, or Algorand Wallet to store Algo or NFT (Non-Fungible Token) that represents unique tradable digital items. 
-2. We are not responsible in case you lose access to your Wallet. You are fully responsible to store your mnemonic words (seed phrase) to be able to access or recover your Wallet. 
-3. We do not have responsibilities in case someone accesses your wallet and makes some transactions without your authorization. 
-4. We do not have a refund policy. When you process a payment, you are fully aware that this payment is final. 
-5. We do not provide insurance to the user to make money with their Content. 
-6. We do not have the responsibility in case Algorand loses value. We decided to use Algorand for his technology, but its native asset ALGO is potentially highly volatile. We are not responsible for the potential loss you can have in case of asset depreciation. Prices are decided by a free market and Niftgen has no control over them. 
-7. We do not promise any returns on any investment of any form. In the case of assets associated with Niftgen, they should not be regarded as an investment contract of any kind.
- 
-"Crypto Assets" refers to unique non-fungible tokens (NFTs), implemented on the Algorand blockchain (the "Algorand Platform") using smart contracts. 
+Once you submit an order to sell or purchase a unique digital asset, your order is passed on to the applicable extension, which completes the transaction on your behalf. Important points on the Algorand blockchain compatible wallets - AlgoSigner, MyAlgo and Algorand Wallet ( this is a mobile wallet and will be renamed Pera Wallet in the future):
 
-ALL TRANSACTIONS INITIATED THROUGH OUR SERVICE ARE FACILITATED AND RUN BY THIRD-PARTY ELECTRONIC WALLET EXTENSIONS, AND BY USING OUR SERVICES YOU AGREE THAT YOU ARE GOVERNED BY THE TERMS OF SERVICE AND PRIVACY POLICY FOR THE APPLICABLE EXTENSIONS. 
-Niftgen IS A PLATFORM. WE ARE NOT A BROKER, FINANCIAL INSTITUTION, OR CREDITOR. THE SERVICES ARE AN ADMINISTRATIVE PLATFORM ONLY. 
+1. We use Algorand technology to process all the payments on Niftgen, and AlgoSigner, MyAlgo, or Algorand Wallet to store Algo or NFT (Non-Fungible Token) that represents unique tradable digital items.
+2. We are not responsible in case you lose access to your Wallet. You are fully responsible to store your mnemonic words (seed phrase) to be able to access or recover your Wallet.
+3. We do not have responsibilities in case someone accesses your wallet and makes some transactions without your authorization.
+4. We do not have a refund policy. When you process a payment, you are fully aware that this payment is final.
+5. We do not provide insurance to the user to make money with their Content.
+6. We do not have the responsibility in case Algorand loses value. We decided to use Algorand for his technology, but its native asset ALGO is potentially highly volatile. We are not responsible for the potential loss you can have in case of asset depreciation. Prices are decided by a free market and Niftgen has no control over them.
+7. We do not promise any returns on any investment of any form. In the case of assets associated with Niftgen, they should not be regarded as an investment contract of any kind.
+
+"Crypto Assets" refers to unique non-fungible tokens (NFTs), implemented on the Algorand blockchain (the "Algorand Platform") using smart contracts.
+
+ALL TRANSACTIONS INITIATED THROUGH OUR SERVICE ARE FACILITATED AND RUN BY THIRD-PARTY ELECTRONIC WALLET EXTENSIONS, AND BY USING OUR SERVICES YOU AGREE THAT YOU ARE GOVERNED BY THE TERMS OF SERVICE AND PRIVACY POLICY FOR THE APPLICABLE EXTENSIONS.
+Niftgen IS A PLATFORM. WE ARE NOT A BROKER, FINANCIAL INSTITUTION, OR CREDITOR. THE SERVICES ARE AN ADMINISTRATIVE PLATFORM ONLY.
 Niftgen FACILITATES TRANSACTIONS BETWEEN THE BUYER AND SELLER IN THE AUCTION BUT IS NOT A PARTY TO ANY AGREEMENT BETWEEN THE BUYER AND SELLER OF CRYPTO ASSETS OR BETWEEN ANY USERS.
 
 YOU BEAR FULL RESPONSIBILITY FOR VERIFYING THE IDENTITY, LEGITIMACY, AND AUTHENTICITY OF ASSETS YOU PURCHASE ON Niftgen.
@@ -36,19 +37,21 @@ BY CLICKING ON THE "COMPLETE SIGN UP" BUTTON, COMPLETING THE ACCOUNT REGISTRATIO
 Niftgen reserves the right to change or modify these Terms at any time and in our sole discretion. If we make changes to these Terms, we will provide notice of such changes, such as by sending an email notification, providing notice through the Service or updating the "Last Updated" date at the beginning of these Terms. By continuing to access or use the Service, you confirm your acceptance of the revised Terms and all of the terms incorporated therein by reference. We encourage you to review the Terms frequently to ensure that you understand the terms and conditions that apply when you access or use the Service. If you do not agree to the revised Terms, you may not access or use the Service.
 
 ### 2. Privacy Policy
+
 Please refer to our Privacy Policy for information about how we collect, use and share personal information about you.
 
 ### 3. Account Registration and Communication Preferences
+
 1. If you wish to participate in an auction of Crypto Assets, you will need to register for an account on the Service ("Account"). By creating an Account, you agree to (a) provide accurate, current and complete Account information about yourself, (b) maintain and promptly update from time to time as necessary your Account information, (c) maintain the security of your password and accept all risks of unauthorized access to your Account and the information you provide to us, and (d) immediately notify us if you discover or otherwise suspect any security breaches related to the Service, or your Account. Niftgen will block multiple accounts of the same user. Also, you agree that you will not:
-create another account if we’ve disabled one you had unless you have our written permission first;
-buy, sell, rent or lease access to your Account or username unless you have our written permission first;
-share your Account password with anyone; or
-log in or try to log in to access the Service through unauthorized third party applications or clients.
+   create another account if we’ve disabled one you had unless you have our written permission first;
+   buy, sell, rent or lease access to your Account or username unless you have our written permission first;
+   share your Account password with anyone; or
+   log in or try to log in to access the Service through unauthorized third party applications or clients.
 2. Niftgen may require you to provide additional information and documents at the request of any competent authority or in case of application of any applicable law or regulation, including laws related to anti-laundering (legalization) of incomes obtained by criminal means, or for counteracting financing of terrorism. Niftgen may also require you to provide additional information and documents in cases where it has reasons to believe that:
-Your Account is being used for money laundering or for any other illegal activity;
-You have concealed or reported false identification information and other details; or
-Transactions effected via your Account were affected in breach of these Terms.
-In such cases, Niftgen, in its sole discretion, may pause or cancel your Auction transactions until such additional information and documents are reviewed by Niftgen and accepted as satisfying the requirements of applicable law. If you do not provide complete and accurate information and documents in response to such a request, Niftgen may refuse to provide the Content (defined in Section 4(A) below) to you.
+   Your Account is being used for money laundering or for any other illegal activity;
+   You have concealed or reported false identification information and other details; or
+   Transactions effected via your Account were affected in breach of these Terms.
+   In such cases, Niftgen, in its sole discretion, may pause or cancel your Auction transactions until such additional information and documents are reviewed by Niftgen and accepted as satisfying the requirements of applicable law. If you do not provide complete and accurate information and documents in response to such a request, Niftgen may refuse to provide the Content (defined in Section 4(A) below) to you.
 3. By creating an Account, you consent to receive electronic communications from Niftgen (e.g., via email or by posting notices to the Service). These communications may include notices about your Account (e.g., password changes and other transactional information) and are part of your relationship with us. You agree that any notices, agreements, disclosures or other communications that we send to you electronically will satisfy any legal communication requirements, including, but not limited to, that such communications be in writing. You should maintain copies of electronic communications from us by printing a paper copy or saving an electronic copy. We may also send you promotional communications via email, including, but not limited to, newsletters, special offers, surveys and other news and information we think will be of interest to you. You may opt out of receiving these promotional emails at any time by following the unsubscribe instructions provided therein.
 4. By submitting personal data through our Site or Services, you agree to the terms of our Privacy Policy and you expressly consent to the collection, use and disclosure of your personal data in accordance with the Privacy Policy.
 5. You must provide all equipment and software necessary to connect to the Service and services, including but not limited to, a mobile device that is suitable to connect with and use Service and services, in cases where the Service offers a mobile component. You are solely responsible for any fees, including Internet connection or mobile fees, that you incur when accessing the Service or services.
@@ -56,21 +59,27 @@ In such cases, Niftgen, in its sole discretion, may pause or cancel your Auction
 7. As stated above, your participation in the Auction is also subject to the rules available on this page, [Auction Rules](https://opensea.io/faq).
 
 ### 4. Ownership
+
 1. Unless otherwise indicated in writing by us, the Service and all content and other materials contained therein, including, without limitation, the Niftgen logo and all designs, text, graphics, pictures, information, data, software, sound files, other files and the selection and arrangement thereof (collectively, "Content") are the proprietary property of Niftgen or our affiliates, licensors or users, as applicable.
 2. Notwithstanding anything to the contrary in these Terms, the Service and Content may include software components provided by Niftgen or its affiliates or a third party that are subject to separate license terms, in which case those license terms will govern such software components.
 3. The Niftgen logo and any Niftgen product or service names, logos or slogans that may appear on the Service or Service are trademarks of Niftgen or our affiliates and may not be copied, imitated or used, in whole or in part, without our prior written permission. You may not use any metatags or other "hidden text" utilizing "Niftgen" or any other name, trademark or product or service name of Niftgen or our affiliates without our prior written permission. In addition, the look and feel of the Service and Content, including, without limitation, all page headers, custom graphics, button icons and scripts, constitute the service mark, trademark or trade dress of Niftgen and may not be copied, imitated or used, in whole or in part, without our prior written permission. All other trademarks, registered trademarks, product names and Niftgen names or logos mentioned on the Service are the property of their respective owners and may not be copied, imitated or used, in whole or in part, without the permission of the applicable trademark holder. Reference to any products, services, processes or other information by name, trademark, manufacturer, supplier or otherwise does not constitute or imply endorsement, sponsorship or recommendation by Niftgen.
 
 ### 5. License to Access and Use Our Service and Content
+
 You are hereby granted a limited, nonexclusive, non transferable, non sublicensable, and personal license to access and use the Service and Content; provided, however, that such license is subject to these Terms and does not include any right to (a) sell, resell or use commercially the Service or Content, (b) distribute, publicly perform or publicly display any Content, (c) modify or otherwise make any derivative uses of the Service or Content, or any portion thereof, (d) use any data mining, robots or similar data gathering or extraction methods, (e) download (other than page caching) any portion of the Service or Content, except as expressly permitted by us, and (f) use the Service or Content other than for their intended purposes.
 
 ### 6. Hyperlinks
+
 You are granted a limited, nonexclusive, nontransferable right to create a text hyperlink to the Service for noncommercial purposes, provided that such link does not portray Niftgen or our affiliates or any of our products or services in a false, misleading, derogatory or otherwise defamatory manner, and provided further that the linking site does not contain any adult or illegal material or any material that is offensive, harassing or otherwise objectionable. This limited right may be revoked at any time. You may not use a logo or other proprietary graphic of Niftgen to link to the Service or Content without our express written permission. Further, you may not use, frame or utilize framing techniques to enclose any Niftgen trademark, logo or other proprietary information, including the images found on the Service, the content of any text or the layout or design of any page, or form contained on a page, on the Service without our express written consent.
 
 ### 7. Third Party Services
+
 The Service may contain links to third-party websites ("Third-Party Websites") and applications ("Third-Party Applications"). When you click on a link to a Third-Party Website or Third-Party Application, we will not warn you that you have left our Service and are subject to the Terms and conditions (including privacy policies) of another website or destination. Such Third-Party Websites and Third-Party Applications and are not under the control of Niftgen. Niftgen is not responsible for any Third-Party Websites or Third-Party Applications. Niftgen provides these Third-Party Websites and Third-Party Applications only as a convenience and does not review, approve, monitor, endorse, warrant, or make any representations with respect to Third-Party Websites or Third-Party Applications, or their products or services. You use all links in Third-Party Websites, and Third-Party Applications at your own risk. When you leave our Service, our Terms and policies no longer govern. You should review all applicable agreements and policies, including privacy and data gathering practices, of any Third-Party Websites or Third-Party Applications, and should make whatever investigation you feel necessary or appropriate before proceeding with any transaction with any third party.
 
 ### 8. User Conduct
+
 You agree that you will not violate any law, contract, intellectual property or other third party right, and that you are solely responsible for your conduct, while accessing or using the Service or participating in the Auction. You agree that you will abide by these Terms and will not:
+
 1. Provide false or misleading information to Niftgen;
 2. Use or attempt to use another user’s Account without authorization from such user and Niftgen;
 3. Create or list counterfeit items;
@@ -91,7 +100,7 @@ You agree that you will not violate any law, contract, intellectual property or 
 18. Engage in behaviors that have the intention or the effect of artificially increasing view counts, favorites, volume, or other metrics that Niftgen might use to sort search results;
 19. Use the Service to carry out any financial activities subject to registration or licensing, including but not limited to creating, listing, or buying securities, commodities, options, real estate, or debt instruments;
 20. Use the Service from a country sanctioned by the government of the United States; or
-21. Use the Service to participate in fundraising for a business, protocol, or platform, including but not limited to creating, listing, or buying assets that are redeemable for financial instruments, assets that give owners rights to participate in an ICO or any securities offering, or assets that entitle owners to financial rewards, including but not limited to, DeFi yield bonuses, stacking bonuses, and burn discounts. 
+21. Use the Service to participate in fundraising for a business, protocol, or platform, including but not limited to creating, listing, or buying assets that are redeemable for financial instruments, assets that give owners rights to participate in an ICO or any securities offering, or assets that entitle owners to financial rewards, including but not limited to, DeFi yield bonuses, stacking bonuses, and burn discounts.
 
 Niftgen facilitates trade among a diverse community of buyers and sellers. Openness is one of our most prized values, and we're committed to providing a platform for the exchange of a wide range of content, including controversial content. These policies ensure that our marketplace offers the widest selection of assets possible while promoting trust and respect, as well as adherence to the law.
 Niftgen has always exercised judgment in allowing or disallowing certain assets, listings, smart contracts, and collections consistent with the spirit of openness in a worldwide community of users of a radical new technology. We carefully consider the complete situation and all its details in light of our policies before deciding to remove inappropriate assets, listings, smart contracts, and collections when we discover them or they're brought to our attention.
@@ -110,7 +119,7 @@ If you have reason to believe that an asset listed on Niftgen was illegally obta
 We require all users to be 18 years old or older. If you are under 18, you may use a parent or guardian's Niftgen account, but only with the involvement of the account holder. However, the account holder is responsible for everything done with that account.
 At Niftgen, we do not allow NSFW or obscene content. This includes text, images, or links featuring nudity, sex, hard violence, profanity, political incorectens, or other graphically disturbing content. This also includes profile pictures and nicknames.
 Do not create or list illegal or offensive content, such as products that depict graphic sexual acts and images that depict children under the age of 18 in a sexually suggestive manner. Do not use profanity or graphic language in any content you list or create on Niftgen.
-Bottom line about NSFW content: It's prohibited on Niftgen, if you try to post NSFW content, Niftgen reserves the right to remove the content, and potentially remove the user from the platform. 
+Bottom line about NSFW content: It's prohibited on Niftgen, if you try to post NSFW content, Niftgen reserves the right to remove the content, and potentially remove the user from the platform.
 
 If you become aware of the creation, listing, or buying of assets in violation of any of the terms specified in this section, you shall contact us at niftgen@gmail.com to report it. Creators bear special responsibility for informing Niftgen of the existence of their collections, contracts, and assets that violate these terms.
 
@@ -131,14 +140,16 @@ If you have reason to believe that an asset listed on Niftgen was illegally obta
 We require all users to be 18 years old or older. If you are under 18, you may use a parent or guardian's Niftgen account, but only with the involvement of the account holder. However, the account holder is responsible for everything done with that account.
 
 ### 9. User Information and Copyright
+
 You are solely responsible for your use of the Services and for any User Information you provide, including compliance with applicable laws, rules, and regulations. We take no responsibility for the User Information posted or listed via the Services You retain your rights to any User Information you submit, post, or display using the Services. By submitting, posting or displaying User Information on or through the Services, you grant us a worldwide, non-exclusive, sublicensable, royalty-free license to use, copy, modify, and display any text, content, files, communications, comments, feedback, suggestions, ideas, concepts, questions, data or other content that you submit or post on or through the Services or through tools or applications we provide for posting or sharing such content (collectively "User Information") for our lawful business purposes, including to provide, promote, and improve the Services. Niftgen does not claim that submitting, posting or displaying User Information on or through the Services gives Niftgen any ownership or resale rights in your User Information. We're not saying we own it or will resell it. We're just saying we might show it off a bit.
 
 You represent and warrant that you have, or have obtained, all rights, licenses, consents, permissions, power and/or authority necessary to grant the rights granted herein for any User Information that you submit, post or display on or through the Services. You agree that such User Information will not contain material subject to copyright or other proprietary rights, unless you have necessary permission or are otherwise legally entitled to post the material and to grant Niftgen the license described above.
 
 Niftgen reserves the right to remove content without prior notice. Niftgen will take down works in response to formal infringement claims and will terminate a user's access to the Services if the user is determined to be a repeat infringer.
 
-If you believe that your content has been copied in a way that constitutes copyright infringement, please report this by contacting us by Email at  copyright@Niftgen.com
+If you believe that your content has been copied in a way that constitutes copyright infringement, please report this by contacting us by Email at copyright@Niftgen.com
 Formal infringement claims regarding content on the Services must include:
+
 1. A written communication delivered to the agent designated above;
 2. A physical or electronic signature of someone authorized to act on behalf of the copyright owner;
 3. Identification of the copyrighted work(s) allegedly infringed;
@@ -150,6 +161,7 @@ Formal infringement claims regarding content on the Services must include:
 If you believe that your likeness has been used in a way that violates your personality rights, please report this by contacting us at niftgen@gmail.com
 
 Formal claims regarding content on the Services must include:
+
 1. A written communication delivered to the agent designated above;
 2. A physical or electronic signature of someone authorized to act on behalf of the person or the estate affected;
 3. Identification of material claimed to be violating, reasonably sufficient to permit Company to locate the material;
@@ -158,11 +170,13 @@ Formal claims regarding content on the Services must include:
 6. A statement that the information in the notice is accurate and, under penalty of perjury, that the complaining party is authorized to act on behalf of the person or the estate.
 
 ### 10. Indemnification
-To the fullest extent permitted by applicable law, you agree to indemnify, defend and hold harmless Niftgen, and our respective past, present and future employees, officers, directors, contractors, consultants, equity holders, suppliers, vendors, service providers, parent companies, subsidiaries, affiliates, agents, representatives, predecessors, successors and assigns (individually and collectively, the "Niftgen Parties"), from and against all actual or alleged third party claims, damages, awards, judgments, losses, liabilities, obligations, penalties, interest, fees, expenses (including, without limitation, attorneys’ fees and expenses) and costs (including, without limitation, court costs, costs of settlement and costs of pursuing indemnification and insurance), of every kind and nature whatsoever, whether known or unknown, foreseen or unforeseen, matured or unmatured, or suspected or unsuspected, in law or equity, whether in tort, contract or otherwise (collectively, "Claims"), including, but not limited to, damages to property or personal injury, that are caused by, arise out of or are related to (a) your use or misuse of the Service, User Information or Crypto Assets, (b) any feedback you provide, (c) your violation of these Terms, and (d) your violation of the rights of a third party, including another user or MetaMask. You agree to promptly notify Niftgen of any third party Claims and cooperate with the Niftgen Parties in defending such Claims. You further agree that the Niftgen Parties shall have control of the defense or settlement of any third party Claims. 
+
+To the fullest extent permitted by applicable law, you agree to indemnify, defend and hold harmless Niftgen, and our respective past, present and future employees, officers, directors, contractors, consultants, equity holders, suppliers, vendors, service providers, parent companies, subsidiaries, affiliates, agents, representatives, predecessors, successors and assigns (individually and collectively, the "Niftgen Parties"), from and against all actual or alleged third party claims, damages, awards, judgments, losses, liabilities, obligations, penalties, interest, fees, expenses (including, without limitation, attorneys’ fees and expenses) and costs (including, without limitation, court costs, costs of settlement and costs of pursuing indemnification and insurance), of every kind and nature whatsoever, whether known or unknown, foreseen or unforeseen, matured or unmatured, or suspected or unsuspected, in law or equity, whether in tort, contract or otherwise (collectively, "Claims"), including, but not limited to, damages to property or personal injury, that are caused by, arise out of or are related to (a) your use or misuse of the Service, User Information or Crypto Assets, (b) any feedback you provide, (c) your violation of these Terms, and (d) your violation of the rights of a third party, including another user or MetaMask. You agree to promptly notify Niftgen of any third party Claims and cooperate with the Niftgen Parties in defending such Claims. You further agree that the Niftgen Parties shall have control of the defense or settlement of any third party Claims.
 
 THIS INDEMNITY IS IN ADDITION TO, AND NOT IN LIEU OF, ANY OTHER INDEMNITIES SET FORTH IN A WRITTEN AGREEMENT BETWEEN YOU AND Niftgen.
 
 ### 11. Disclaimers
+
 EXCEPT AS EXPRESSLY PROVIDED TO THE CONTRARY IN A WRITING BY Niftgen, THE SERVICE, CONTENT CONTAINED THEREIN, AND CRYPTO ASSETS LISTED THEREIN ARE PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED. Niftgen (AND ITS SUPPLIERS) MAKE NO WARRANTY THAT THE SERVICE: (A) WILL MEET YOUR REQUIREMENTS; (B) WILL BE AVAILABLE ON AN UNINTERRUPTED, TIMELY, SECURE, OR ERROR-FREE BASIS; OR (C) WILL BE ACCURATE, RELIABLE, COMPLETE, LEGAL, OR SAFE. Niftgen DISCLAIMS ALL OTHER WARRANTIES OR CONDITIONS, EXPRESS OR IMPLIED, INCLUDING, WITHOUT LIMITATION, IMPLIED WARRANTIES OR CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT AS TO THE SERVICE, CONTENT CONTAINED THEREIN. Niftgen DOES NOT REPRESENT OR WARRANT THAT CONTENT ON THE SERVICE IS ACCURATE, COMPLETE, RELIABLE, CURRENT OR ERROR-FREE. WE WILL NOT BE LIABLE FOR ANY LOSS OF ANY KIND FROM ANY ACTION TAKEN OR TAKEN IN RELIANCE ON MATERIAL OR INFORMATION, CONTAINED ON THE SERVICE. WHILE Niftgen ATTEMPTS TO MAKE YOUR ACCESS TO AND USE OF THE SERVICE AND CONTENT SAFE, Niftgen CANNOT AND DOES NOT REPRESENT OR WARRANT THAT THE SERVICE, CONTENT, ANY CRYPTO ASSETS LISTED ON OUR SERVICE OR OUR SERVERS ARE FREE OF VIRUSES OR OTHER HARMFUL COMPONENTS. WE CANNOT GUARANTEE THE SECURITY OF ANY DATA THAT YOU DISCLOSE ONLINE. YOU ACCEPT THE INHERENT SECURITY RISKS OF PROVIDING INFORMATION AND DEALING ONLINE OVER THE INTERNET AND WILL NOT HOLD US RESPONSIBLE FOR ANY BREACH OF SECURITY UNLESS IT IS DUE TO OUR GROSS NEGLIGENCE.
 
 WE WILL NOT BE RESPONSIBLE OR LIABLE TO YOU FOR ANY LOSS AND TAKE NO RESPONSIBILITY FOR, AND WILL NOT BE LIABLE TO YOU FOR, ANY USE OF CRYPTO ASSETS, INCLUDING BUT NOT LIMITED TO ANY LOSSES, DAMAGES OR CLAIMS ARISING FROM: (A) USER ERROR SUCH AS FORGOTTEN PASSWORDS, INCORRECTLY CONSTRUCTED TRANSACTIONS, OR MISTYPED ADDRESSES; (B) SERVER FAILURE OR DATA LOSS; (C) CORRUPTED WALLET FILES; (D) UNAUTHORIZED ACCESS TO APPLICATIONS; (E) ANY UNAUTHORIZED THIRD PARTY ACTIVITIES, INCLUDING WITHOUT LIMITATION THE USE OF VIRUSES, PHISHING, BRUTEFORCING OR OTHER MEANS OF ATTACK AGAINST THE SERVICE OR CRYPTO ASSETS.
@@ -176,7 +190,9 @@ Nothing in these Terms shall exclude or limit liability of either party for frau
 SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF IMPLIED WARRANTIES IN CONTRACTS WITH CONSUMERS, SO THE ABOVE EXCLUSION MAY NOT APPLY TO YOU.
 
 ### 12. Assumption of Risk
+
 You accept and acknowledge:
+
 1. The prices of blockchain assets are extremely volatile. Fluctuations in the price of other digital assets could materially and adversely affect the Crypto Assets, which may also be subject to significant price volatility. We cannot guarantee that any purchasers of Crypto Assets will not lose money.
 2. You are solely responsible for determining what, if any, taxes apply to your Crypto Assets transactions. Neither Niftgen nor any other Niftgen Party is responsible for determining the taxes that apply to Crypto Assets transactions.
 3. Our Service does not store, send, or receive Crypto Assets. This is because Crypto Assets exist only by virtue of the ownership record maintained on its supporting blockchain. Any transfer of Crypto Assets occurs within the supporting blockchain and not on this Service.
@@ -187,6 +203,7 @@ You accept and acknowledge:
 8. There are risks associated with purchasing user generated content, including but not limited to, the risk of purchasing counterfeit assets, mislabeled assets, assets that are vulnerable to metadata decay, assets on smart contracts with bugs, and assets that may become untransferable. Niftgen reserves the right to hide collections, contracts, and assets affected by any of these issues or by other issues. Assets you purchase may become inaccessible on Niftgen. Under no circumstances shall the inability to view your assets on Niftgen serve as grounds for a claim against Niftgen.
 
 ### 13. Limitation of Liability
+
 TO THE FULLEST EXTENT PERMITTED BY LAW, IN NO EVENT WILL Niftgen BE LIABLE TO YOU OR ANY THIRD PARTY FOR ANY LOST PROFIT OR ANY INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL OR PUNITIVE DAMAGES ARISING FROM THESE TERMS, THE SERVICE, PRODUCTS OR THIRD PARTY SITES AND PRODUCTS, OR FOR ANY DAMAGES RELATED TO LOSS OF REVENUE, LOSS OF PROFITS, LOSS OF BUSINESS OR ANTICIPATED SAVINGS, LOSS OF USE, LOSS OF GOODWILL, OR LOSS OF DATA, AND WHETHER CAUSED BY TORT (INCLUDING NEGLIGENCE), BREACH OF CONTRACT, OR OTHERWISE, EVEN IF FORESEEABLE AND EVEN IF Niftgen HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. ACCESS TO, AND USE OF, THE SERVICES, PRODUCTS OR THIRD PARTY SITES AND PRODUCTS ARE AT YOUR OWN DISCRETION AND RISK, AND YOU WILL BE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER SYSTEM OR MOBILE DEVICE OR LOSS OF DATA RESULTING THEREFROM.
 
 NOTWITHSTANDING ANYTHING TO THE CONTRARY CONTAINED HEREIN, IN NO EVENT SHALL THE MAXIMUM AGGREGATE LIABILITY OF Niftgen ARISING OUT OF OR IN ANY WAY RELATED TO THESE TERMS, THE ACCESS TO AND USE OF THE SERVICE, CONTENT, CRYPTO ASSETS, OR ANY PRODUCTS OR SERVICES PURCHASED ON THE SERVICE EXCEED THE GREATER OF (A) $100 OR (B) THE AMOUNT RECEIVED BY Niftgen FROM THE SALE OF CRYPTO ASSETS THAT ARE THE SUBJECT OF THE CLAIM.
@@ -194,9 +211,11 @@ THE FOREGOING LIMITATIONS OF LIABILITY SHALL NOT APPLY TO LIABILITY OF Niftgen F
 Some jurisdictions do not allow the exclusion or limitation of incidental or consequential damages, so the above limitation or exclusion may not apply to you. Some jurisdictions also limit disclaimers or limitations of liability for personal injury from consumer products, so this limitation may not apply to personal injury claims.
 
 ### 14. Modifications to the Service
-We reserve the right in our sole discretion to modify, suspend or discontinue, temporarily or permanently, the Services (or any features or parts thereof)  or suspend or discontinue the Auction at any time and without liability therefore.\
+
+We reserve the right in our sole discretion to modify, suspend or discontinue, temporarily or permanently, the Services (or any features or parts thereof) or suspend or discontinue the Auction at any time and without liability therefore.\
 
 ### 15. GOVERNING LAW; DISPUTE RESOLUTION
+
 **Governing law**. These Terms shall be governed by and construed and interpreted in accordance with the laws of the state of Delaware irrespective of the choice of laws principles of the state of Delaware, as to all matters, including matters of validity, construction, effect, enforceability, performance and remedies. Although the Offerings may be available in other jurisdictions, each User hereby acknowledges and agrees that such availability shall not be deemed to give rise to general or specific personal jurisdiction over Niftgen Company in any forum outside the State of Delaware.
 
 **Settlement Negotiations.** If a User has a potential legal dispute, claim or cause of action against Niftgen Company, the User shall first (prior to initiating any litigation proceedings) contact Niftgen Company by sending an email to dispute@Niftgen.com describing the nature of the potential dispute, claim or cause of action and providing all relevant documentation and evidence thereof. If so elected by Niftgen Company, User shall use commercially reasonable efforts to negotiate a settlement of any such legal dispute, claim or cause of action within 60 days of the delivery of such email. Any such dispute, claim or cause of action that is not finally resolved by a binding, written settlement agreement within such 60 days shall be brought and resolved exclusively in accordance with the following provisions of this Section 10.
@@ -220,14 +239,18 @@ We reserve the right in our sole discretion to modify, suspend or discontinue, t
 ### 16. Severability. In the event that any provision of these Terms, or the application of any such provision to any person or set of circumstances, shall be determined by an arbitrator or court of competent jurisdiction to be invalid, unlawful, void or unenforceable to any extent: (a) the remainder of these Terms, and the application of such provision to persons or circumstances other than those as to which it is determined to be invalid, unlawful, void or unenforceable, shall not be impaired or otherwise affected and shall continue to be valid and enforceable to the fullest extent permitted by law; and (b) Rarible Company shall have the right to modify these Terms so as to effect the original intent of the parties as closely as possible in an acceptable manner in order that the transactions contemplated hereby be consumed as originally contemplated to the fullest extent possible.
 
 ### 17. Termination
+
 Notwithstanding anything contained in these Terms, we reserve the right, without notice and in our sole discretion, to terminate your right to access or use the Service at any time and for any or no reason, and you acknowledge and agree that we shall have no liability or obligation to you in such event and that you will not be entitled to a refund of any amounts that you have already paid to us, to the fullest extent permitted by applicable law.
 
 ### 18. Miscellaneous
+
 These Terms along with the Auction Rules constitute the entire agreement between you and OpenSea relating to your access to and use of the Services and Content. These Terms, and any rights and licenses granted hereunder, may not be transferred or assigned by you without the prior written consent of Niftgen prior, concurrent, or subsequent circumstance, and Niftgen’s failure to assert any right or provision under these Terms shall not constitute a waiver of such right or provision. Except as otherwise provided herein, these Terms are intended solely for the benefit of the parties and are not intended to confer third party beneficiary rights upon any other person or entity.
 
 ### 19. NFT LISTING POLICY
+
 This notice describes Niftgen’s NFT (non-fungible token) listing policy. By signing up for Niftgen and using its infrastructure and tools, you agree to the practices described in this NFT Listing Policy.
 This Platform allows users to create and list NFTs. All users must comply with our policy for listing NFTs. Users are solely responsible for the NFTs that they list. When using the Platform, users must NOT list any photo, image, graphic, audio, video, file, or material that:
+
 1. contains a virus or malicious content that could harm the Websites, server, or any files;
 2. contains any pornographic, obscene, or indecent content;
 3. contains any unlawful content or violates any law or regulation;
@@ -239,20 +262,20 @@ This Platform allows users to create and list NFTs. All users must comply with o
 9. promotes hatred or prejudice against any individual, organization, or group based on age, race, religion, ethnicity, sex, gender identity, sexual preference, disability, or national origin;
 10. Exceeds the maximum allowable file size, as indicated on each of the Websites;
 11. Is not the appropriate file type (e.g. PDF, jpg, jpeg, .png or gif);
-contains information that is malicious, libelous, false, or inaccurate.
+    contains information that is malicious, libelous, false, or inaccurate.
 
-User promises not to post, upload, publish, submit or transmit any Content that: 
-(i) infringes, misappropriates or violates a third party’s patent, copyright, trademark, trade secret, moral rights or other intellectual property rights, or rights of publicity or privacy; 
-(ii) violates, or encourages any conduct that would violate, any applicable law or regulation or would give rise to civil liability; 
-(iii) is fraudulent, knowingly false, misleading or deceptive; 
-(iv) is defamatory, obscene, pornographic, vulgar or offensive; 
-(v) promotes discrimination, bigotry, racism, hatred, harassment or harm against any individual or group; 
-(vi) is violent or threatening or promotes violence or actions that are threatening to any person or entity; or 
-(vii) promotes illegal or harmful activities or substances; or 
+User promises not to post, upload, publish, submit or transmit any Content that:
+(i) infringes, misappropriates or violates a third party’s patent, copyright, trademark, trade secret, moral rights or other intellectual property rights, or rights of publicity or privacy;
+(ii) violates, or encourages any conduct that would violate, any applicable law or regulation or would give rise to civil liability;
+(iii) is fraudulent, knowingly false, misleading or deceptive;
+(iv) is defamatory, obscene, pornographic, vulgar or offensive;
+(v) promotes discrimination, bigotry, racism, hatred, harassment or harm against any individual or group;
+(vi) is violent or threatening or promotes violence or actions that are threatening to any person or entity; or
+(vii) promotes illegal or harmful activities or substances; or
 (viii) discloses information that you do not have the right to disclose (such as confidential information of others (including your employer);
 
 Niftgen does not claim any ownership or copyright for the NFTs that users create and list for sale.
-You acknowledge and agree that you are solely responsible for all the NFTs that you list on Niftgen. 
+You acknowledge and agree that you are solely responsible for all the NFTs that you list on Niftgen.
 Users who suggest links to third-party content to Niftgen do not confer any rights to any content other than the link itself, unless they state it.
 
 Failure to abide by these terms constitutes a misuse of this policy and the Platform’s Terms of Use, and will result in a warning. The user’s failure to heed the warning within one week from the day it was sent, will result in termination of the user's account.

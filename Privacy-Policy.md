@@ -1,4 +1,4 @@
-# Privacy Policy 
+# Privacy Policy
 
 Last Revised August 22, 2022
 
@@ -7,6 +7,7 @@ Niftgen ("Niftgen", "we" or "us") is committed to protecting your privacy. We ha
 **Types of Data We Collect**. "Personal Data" means data that allows someone to identify or contact you, including, for example, your name, address, telephone number, e-mail address, as well as any other non-public information about you that is associated with or linked to any of the foregoing data. "Anonymous Data" means data, including aggregated and de-identified data, that is not associated with or linked to your Personal Data; Anonymous Data does not, by itself, permit the identification of individual persons. We collect Personal Data and Anonymous Data, as described below.
 
 **Information You Provide Us**
+
 1. We may collect Personal Data from you, such as your first and last name, e-mail and mailing addresses, Algorand wallet address, and Niftgen password when you create an account to log in to our network ("Account").
 2. If you use our Services on your mobile device, we may collect your phone number and the unique device id number.
 3. Our Service lets you store preferences like how your content is displayed, your location, safe search settings, notification settings, and favorite widgets. We may associate these choices with your ID, browser or mobile device, and you can edit these preferences at any time.
@@ -18,7 +19,8 @@ Niftgen ("Niftgen", "we" or "us") is committed to protecting your privacy. We ha
 
 **Information Collected via Technology**
 As you navigate through and interact with our Service, we may use automatic data collection technologies to collect certain information about your equipment, browsing actions and patterns, including:
-1. Information Collected by Our Servers__. To make our Service more useful to you, our servers (which may be hosted by a third party service provider) collect information from you, including your browser type, operating system, Internet Protocol ("IP") address (a number that is automatically assigned to your computer when you use the Internet, which may vary from session to session), domain name, Algorand address, wallet type, and/or a date/time stamp for your visit.
+
+1. Information Collected by Our Servers\_\_. To make our Service more useful to you, our servers (which may be hosted by a third party service provider) collect information from you, including your browser type, operating system, Internet Protocol ("IP") address (a number that is automatically assigned to your computer when you use the Internet, which may vary from session to session), domain name, Algorand address, wallet type, and/or a date/time stamp for your visit.
 2. Log Files. As is true of most websites, we gather certain information automatically and store it in log files. This information includes IP addresses, browser type, Internet service provider ("ISP"), referring/exit pages, operating system, date/time stamp, and clickstream data. We use this information to analyze trends, administer the Service, track users’ movements around the Service, gather demographic information about our user base as a whole, and better tailor our Services to our users’ needs. For example, some of the information may be collected so that when you visit the Service, it will recognize you and the information could then be used to serve advertisements and other information appropriate to your interests.
 3. Cookies. Like many online services, we use cookies to collect information. "Cookies" are small pieces of information that a website sends to your computer’s hard drive while you are viewing the website. We may use both session Cookies (which expire once you close your web browser) and persistent Cookies (which stay on your computer until you delete them) to provide you with a more personal and interactive experience on our Service. This type of information is collected to make the Service more useful to you and to tailor the experience with us to meet your special interests and needs.
 4. Pixel Tag. In addition, we may use "Pixel Tags" (also referred to as clear Gifs, Web beacons, or Web bugs). Pixel Tags are tiny graphic images with a unique identifier, similar in function to Cookies, that are used to track online movements of Web users. In contrast to Cookies, which are stored on a user’s computer hard drive, Pixel Tags are embedded invisibly in Web pages. Pixel Tags also allow us to send e-mail messages in a format users can read, and they tell us whether emails have been opened to ensure that we are sending only messages that are of interest to our users. We may use this information to reduce or eliminate messages sent to a user. We do not tie the information gathered by Pixel Tags to our users’ Personal Data.
@@ -26,12 +28,13 @@ As you navigate through and interact with our Service, we may use automatic data
 6. Analytics Services. In addition to the tracking technologies we place, other companies may set their own cookies or similar tools when you visit our Service. This includes third party analytics services, including but not limited to Data Analytics ("Analytics Services") that we engage to help analyze how users use the Service. We may receive reports based on these parties’ use of these tools on an individual or aggregate basis. We use the information we get from Analytics Services only to improve our Service. The information generated by the Cookies or other technologies about your use of our Service (the "Analytics Information") is transmitted to the Analytics Services. The Analytics Services use Analytics Information to compile reports on user activity. The Analytics Services may also transfer information to third parties where required to do so by law, or where such third parties process Analytics Information on their behalf. Each Analytics Services’ ability to use and share Analytics Information is restricted by such Analytics Services’ Terms of Use and Privacy Policy. By using our Service, you consent to the processing of data about you by Analytics Services in the manner and for the purposes set out above. For a full list of Analytics Services, please contact us at the address given in paragraph (1).
 
 **Information Collected from Third Party Companies**
-We may receive Personal and/or Anonymous Data about you from companies that provide our Services by way of a co-branded or private-labeled website or companies that offer their products and/or services on our Service. In particular, Algorand mobile wallets, AlgoSigner, and My Algo wallets will  provide us with your wallet address and other information you choose to share. These third party companies may supply us with Personal Data. We may add this to the information we have already collected from you via our Service in order to improve it. We do not collect Personal Data automatically, but we may tie the information that we collect automatically to Personal Data about you that we collect from other sources or that you provide to us.
+We may receive Personal and/or Anonymous Data about you from companies that provide our Services by way of a co-branded or private-labeled website or companies that offer their products and/or services on our Service. In particular, Algorand mobile wallets, AlgoSigner, and My Algo wallets will provide us with your wallet address and other information you choose to share. These third party companies may supply us with Personal Data. We may add this to the information we have already collected from you via our Service in order to improve it. We do not collect Personal Data automatically, but we may tie the information that we collect automatically to Personal Data about you that we collect from other sources or that you provide to us.
 
 ### Use of Your Personal Data
 
 **General Use**
 In general, Personal Data you submit to us is used either to respond to requests that you make, or to aid us in serving you better. We use your Personal Data in the following ways:
+
 1. facilitate the creation of and secure your Account on our network;
 2. identify/verify you as a user in our system;
 3. provide improved administration of our Service;
@@ -55,24 +58,24 @@ Anonymous Data. We may create Anonymous Data records from Personal Data by exclu
 We disclose your Personal Data as described below and as described elsewhere in this Privacy Policy.
 
 **Third Party Service Providers**
-We may share your Personal Data with third party service providers to: 
-1. provide you with the Services that we offer you through our Service; to conduct quality assurance testing; 
-2. to facilitate creation of accounts; 
-3. to provide technical support; 
+We may share your Personal Data with third party service providers to:
+
+1. provide you with the Services that we offer you through our Service; to conduct quality assurance testing;
+2. to facilitate creation of accounts;
+3. to provide technical support;
 4. and/or to provide other services to the Niftgen.
 
 **Affiliates**
 We may share some or all of your Personal Data with our parent company, subsidiaries, joint ventures, or other companies under a common control ("Affiliates"), in which case we will require our Affiliates to honor this Privacy Policy.
 
-
 **Corporate Restructuring**
 We may share some or all of your Personal Data in connection with or during negotiation of any merger, financing, acquisition or dissolution transaction or proceeding involving sale, transfer, divestiture, or disclosure of all or a portion of our business or assets. In the event of an insolvency, bankruptcy, or receivership, Personal Data may also be transferred as a business asset. If another company acquires our company, business, or assets, that company will possess the Personal Data collected by us and will assume the rights and obligations regarding your Personal Data as described in this Privacy Policy.
 
 **As Legally Required**
-Regardless of any choices you make regarding your Personal Data (as described below), Niftgen may disclose Personal Data if it believes in good faith that such disclosure is necessary 
-(a) in connection with any legal investigation; 
-(b) to comply with relevant laws or to respond to subpoenas or warrants served on Niftgen; 
-(c) to protect or defend the rights or property of Niftgen or users of the Service; and/or 
+Regardless of any choices you make regarding your Personal Data (as described below), Niftgen may disclose Personal Data if it believes in good faith that such disclosure is necessary
+(a) in connection with any legal investigation;
+(b) to comply with relevant laws or to respond to subpoenas or warrants served on Niftgen;
+(c) to protect or defend the rights or property of Niftgen or users of the Service; and/or
 (d) to investigate or assist in preventing any violation or potential violation of the law, this Privacy Policy, or our Terms of Use.
 
 **Other Disclosures**
@@ -86,12 +89,13 @@ For conducting cryptocurrency transactions we use third-party electronic wallet 
 
 **Your Choices Regarding Information**
 You have several choices regarding the use of information on our Services:
+
 1. Email Communications. We will periodically send you free, opt-in newsletters and e-mails that directly promote the use of our Service. When you receive newsletters or promotional communications from us, you may indicate a preference to stop receiving further communications from us and you will have the opportunity to "opt-out" by following the unsubscribe instructions provided in the email you receive or by contacting us directly (please see contact information in paragraph (1)). Despite your indicated e-mail preferences, we may send you occasional service related communications, including notices of updates to our Terms of Use or Privacy Policy.
 2. If you decide at any time that you no longer wish to accept Cookies from our Service for any of the purposes described above, then you can instruct your browser, by changing its settings, to stop accepting Cookies or to prompt you before accepting a Cookie from the websites you visit. Consult your browser’s technical information. If you do not accept Cookies, however, you may not be able to use all portions of the Service or all functionality of the Service. If you have any questions about how to disable or modify Cookies, please let us know at the address given in paragraph (1).
 
-
 **Data Access and Control**
 You can view, access, edit, or delete your personal data for many aspects of the Service via your account settings page. You can also make choices about Niftgen's use of your data. You can always choose whether you want to receive marketing communications from us. You can also opt out from receiving marketing communications from us by using the opt-out link on the communication, or by visiting your account settings page. We may retain an archived copy of your records as required by law or for legitimate business purposes.
+
 1. Data Access: You can access your Personal Data on your account settings page.
 2. Data Portability: You can request a copy of your Personal Data by contacting us and including "Please send me my Personal Data" in the subject line. Niftgen will verify your ability to access that email, then send you a digital export of the data we hold that is associated with your email address. We will use reasonable efforts to respond to your request within 7 days, but in all events within 28 days of our receipt of the request.
 3. Data Erasure: You can delete your Personal Data on your account settings page. Alternatively, you may request that Niftgen delete your personal data by contacting us and including "Please delete my Personal Data" in the subject line. Niftgen will verify your ability to access that email, then delete the Personal Data associated with your email address. We will use reasonable efforts to respond to your request within 7 days, but in all events within 28 days of our receipt of the request.
@@ -113,4 +117,4 @@ If you are a non-U.S. user of the Service, by visiting the Service and providing
 This Privacy Policy may be updated from time to time for any reason. We will notify you of any changes to our Privacy Policy by posting the new Privacy Policy. The date the Privacy Policy was last revised is identified at the beginning of this Privacy Policy. You are responsible for ensuring we have an up-to-date active and deliverable email address for you, and for periodically visiting our Service and this Privacy Policy to check for any changes.
 
 **Questions; Contacting Niftgen; Reporting Violations**
- If you have any questions or concerns or complaints about our Privacy Policy or our data collection or processing practices, or if you want to report any security violations to us, please contact us at niftgen@gmail.com
+If you have any questions or concerns or complaints about our Privacy Policy or our data collection or processing practices, or if you want to report any security violations to us, please contact us at niftgen@gmail.com

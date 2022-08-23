@@ -22,17 +22,17 @@ Now that you have purchased Algos on a crypto exchange, the last step is to tran
 
 Go to [https://www.coinbase.com/](https://www.coinbase.com/) to log in and follow these steps:
 
-1.  Tap the “Send/Receive” button floating around the bottom right-hand corner of the screen. 
+1.  Tap the “Send/Receive” button floating around the bottom right-hand corner of the screen.
 
 ![Transfering ALGOs from Coinbase Mobile/Screen 1 - Send-Receive.png](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile/Screen%201%20-%20Send-Receive.png)
 
-2. Find Algo from the list presented and than Choose the "Send" option 
+2. Find Algo from the list presented and than Choose the "Send" option
 
 ![119D8D69-ECD2-45D1-8A84-215950273A56.jpeg](https://niftgen-algorand.github.io/docs/images/119D8D69-ECD2-45D1-8A84-215950273A56.jpeg)
 
 ![Transfering ALGOs from Coinbase Mobile/C4A631C6-DB6F-4978-93D2-FCE09B4191E7.jpeg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile/C4A631C6-DB6F-4978-93D2-FCE09B4191E7.jpeg)
 
-3.  Select Algorand for the “Pay With” option, copy and paste your MyAlgo Wallet address into the box labeled “To”, then type in the amount of ALGOs you wish to send. Then tap "Continue" at the bottom of the screen. 
+3.  Select Algorand for the “Pay With” option, copy and paste your MyAlgo Wallet address into the box labeled “To”, then type in the amount of ALGOs you wish to send. Then tap "Continue" at the bottom of the screen.
 
 ![Transfering ALGOs from Coinbase Mobile/9DCA4EC7-0644-4B78-9C5E-1BF853D57F8F.jpeg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile/9DCA4EC7-0644-4B78-9C5E-1BF853D57F8F.jpeg)
 

@@ -7,7 +7,8 @@ Here's how to set up your MyAlgo Wallet account:
 1.  Go to [Algorand Wallet (myalgo.com)](https://wallet.myalgo.com/) and click Access Now.
 
 ![Set up MyAlgo Wallet/Screenshot 1 Access Wallet.png](https://niftgen-algorand.github.io/docs/images/Set%20up%20MyAlgo%20Wallet/Screenshot%201%20Access%20Wallet.png)
-2.  Click "Continue" to accept the Terms of Service
+
+2. Click "Continue" to accept the Terms of Service
 
 ![Set up MyAlgo Wallet/Screenshot 2 Disclaimer.png](https://niftgen-algorand.github.io/docs/images/Set%20up%20MyAlgo%20Wallet/Screenshot%202%20Disclaimer.png)
 
@@ -29,7 +30,6 @@ Here's how to set up your MyAlgo Wallet account:
 
 ![Set up MyAlgo Wallet/Screenshot 7 Verify.png](https://niftgen-algorand.github.io/docs/images/Set%20up%20MyAlgo%20Wallet/Screenshot%207%20Verify.png)
 
-
 7.  Enter the password you created at the beginning
 
 ![Set up MyAlgo Wallet/Screenshot 8 Create Password.png](https://niftgen-algorand.github.io/docs/images/Set%20up%20MyAlgo%20Wallet/Screenshot%208%20Create%20Password.png)
@@ -37,6 +37,7 @@ Here's how to set up your MyAlgo Wallet account:
 8.  Congratulations, you now have a MyAlgo Wallet!
 
 ![Set up MyAlgo Wallet/Screenshot 8 Dashboard.png](https://niftgen-algorand.github.io/docs/images/Set%20up%20MyAlgo%20Wallet/Screenshot%208%20Dashboard.png)
+
 ### AlgoSigner Sign Up Process
 
 Chrome’s open source desktop extension for Algorand Wallet. Offered by a third-party website purestake.com. Allows users to both approve as well as sign transactions that come from various Algorand applications (i.e. an NFT platform). Any Algorand dApp that integrates Algo Signer into its overall framework can ask to connect to a visitor’s wallet, send transactions for their signature, and transmit signed transactions to the Algorand TestNet or MainNet — all without needing to handle keys or secrets.
@@ -56,7 +57,6 @@ Chrome’s open source desktop extension for Algorand Wallet. Offered by a third
 4.  Click on Add Account.
 
 ![Set up AlgoSigner/973AA631-C6A7-45BC-B1BE-3F9657AAE2FE.jpeg](https://niftgen-algorand.github.io/docs/images/Set%20up%20AlgoSigner/973AA631-C6A7-45BC-B1BE-3F9657AAE2FE.jpeg)
-
 
 5.  Click on "Create New Account" and choose the Mainnet/Testnet option from the drop-down menu at the top right-hand of the extension.
 
@@ -86,11 +86,11 @@ The Official Algorand Wallet | Algorand Wallet Algorand’s default wallet. Curr
 
 Algorand's default wallet. Currently, it is mobile-only (available on both the Google Play Store and the Apple Store). The initial setup is just a two-step process:
 
-1) Open up the app and press "Add Account".
+1. Open up the app and press "Add Account".
 
 ![Set up Algorand Mobile/33AB7709-4B22-479E-A8BF-4587F7736937.jpeg](https://niftgen-algorand.github.io/docs/images/Set%20up%20Allgorand%20Mobile/33AB7709-4B22-479E-A8BF-4587F7736937.jpeg)
 
-2) Pick and enter a 6-digit passcode.
+2. Pick and enter a 6-digit passcode.
 
 ![Set up Algorand Mobile/C783FAC7-962F-4234-AE14-3B1A5C36CA32.jpeg](https://niftgen-algorand.github.io/docs/images/Set%20up%20Allgorand%20Mobile/C783FAC7-962F-4234-AE14-3B1A5C36CA32.jpeg)
 
@@ -98,11 +98,11 @@ The initial setup is now complete. Now, the user must create their account on Al
 
 To create an account on Algorand Wallet, the user must do the following:
 
-1.  Tap the green + button at the upper right-hand corner of their screen.  
+1.  Tap the green + button at the upper right-hand corner of their screen.
 
 ![Set up Algorand Mobile/36FF1384-F10B-4716-B88C-92DE8287A316.jpeg](https://niftgen-algorand.github.io/docs/images/Set%20up%20Allgorand%20Mobile/36FF1384-F10B-4716-B88C-92DE8287A316.jpeg)
 
-2.  Press "Add Account" 
+2.  Press "Add Account"
 
 ![Set up Algorand Mobile/36EB799D-7F8F-4CE0-B9E0-C280F8167FC0.jpeg](https://niftgen-algorand.github.io/docs/images/Set%20up%20Allgorand%20Mobile/36EB799D-7F8F-4CE0-B9E0-C280F8167FC0.jpeg)
 
@@ -118,7 +118,7 @@ To create an account on Algorand Wallet, the user must do the following:
 
 ![Set up Algorand Mobile/7AF58F12-2F93-4224-9099-F388705B2B78.jpeg](https://niftgen-algorand.github.io/docs/images/Set%20up%20Allgorand%20Mobile/7AF58F12-2F93-4224-9099-F388705B2B78.jpeg)
 
-6.  You will see 25 words for the recovery phrase. For this example, the words have been erased for security purposes. 
+6.  You will see 25 words for the recovery phrase. For this example, the words have been erased for security purposes.
 
 ![Set up Algorand Mobile/6DEB19D1-1933-4CF8-8142-F08084403E99.jpeg](https://niftgen-algorand.github.io/docs/images/Set%20up%20Allgorand%20Mobile/6DEB19D1-1933-4CF8-8142-F08084403E99.jpeg)
 

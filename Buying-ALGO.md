@@ -8,14 +8,14 @@ Coinbase is one of the top 2 cryptocurrency exchanges in the business. In fact, 
 
 ### How you can buy ALGOs on Coinbase (desktop):
 
-Go to [https://www.coinbase.com](https://www.coinbase.com/) to log in and follow these steps: 
+Go to [https://www.coinbase.com](https://www.coinbase.com/) to log in and follow these steps:
 
 1.  Once you’re on your homepage, click on the “Buy/Sell” button at the top right-hand corner of the screen.
 
 ![Buying Algos from Coinbase Desktop/Screen 1 - Buy-Sell.png](https://niftgen-algorand.github.io/docs/images/Buying%20Algos%20from%20Coinbase%20Desktop/Screen%201%20-%20Buy-Sell.png)
 
 2.  In the Buy portion of the pop-up screen, select “Algorand” and then choose the amount of ALGOs you wish to buy or the total sum of money that you’re looking to spend (e.g. $10 of ALGOs)
-	
+
 ![1643C338-F54F-495E-88E9-3DFEB112835D.jpeg](https://niftgen-algorand.github.io/docs/images/1643C338-F54F-495E-88E9-3DFEB112835D.jpeg)
 
 3.  Click on “Buy Now” to confirm the purchase.
@@ -26,12 +26,11 @@ Go to [https://www.coinbase.com](https://www.coinbase.com/) to log in and follow
 
 ### How you can buy ALGOs on Coinbase (mobile)
 
-Go to [https://www.coinbase.com](https://www.coinbase.com/) to log in and follow these steps: 
+Go to [https://www.coinbase.com](https://www.coinbase.com/) to log in and follow these steps:
 
 1.  Tap the “Send/Receive” button floating around the bottom right-hand corner of the screen, then select Algorand from the buy option.
 
 ![Buying Algos from Coinebase App/Screen 1 - Send-Receive.png](https://niftgen-algorand.github.io/docs/images/Buying%20Algos%20from%20Coinebase%20App/Screen%201%20-%20Send-Receive.png)
-
 
 2.  Tap the “Preview Buy” button at the bottom.
 
