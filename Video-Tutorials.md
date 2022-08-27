@@ -12,4 +12,4 @@
 
 [Comments, Ratings, Direct Messages, Profiles, notifiocations](https://www.dropbox.com/s/0zgy07e4gx3e6t9/Comments%2C%20Ratings%2C%20Direct%20Messages%2C%20Profiles%2C%20notifiocations%20Aug%2027%202022.MOV?dl=0)
 
-Please also refer to other documents in the resource section where you will also find text versions of tutorials 
+Please also refer to other documents in the resource section where you will find text versions of tutorials 
