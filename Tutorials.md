@@ -2,7 +2,7 @@
 
 [Create an Account on Niftgen ](https://www.dropbox.com/s/osysqrfayyxrexa/Create%20Account%20on%20Niftgen%20Aug%2027%202022.MOV?dl=0)
 
-[How to create, mint, list, sell, and buy NFT](https://www.dropbox.com/s/8simqpctlzo8l5w/Create%2C%20Mint%2C%20List%2C%20De-List%2C%20and%20Buy%20NFTs.mp4?dl=0)
+[How to create, mint, list, sell, and buy NFT](https://www.dropbox.com/s/953jfb5u6sel4qw/Create%2C%20Mint%2C%20List%2C%20De-List%2C%20and%20Buy%20NFTs%20Aug%2027%202022.MOV?dl=0)
 
 [How to do Auctions on Niftgen ](https://www.dropbox.com/s/5gf11pabn4p5r0g/Niftgen%20auction%20with%20royalties%20Aug%203%202022.mp4?dl=0)
 
