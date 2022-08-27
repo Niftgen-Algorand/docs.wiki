@@ -8,7 +8,7 @@
 
 [MyAlgo Wallet Setup](https://www.dropbox.com/s/3ah3pg69coug736/MyAlgo%20Wallet%20Setup%20Aug%2027%202022.MOV?dl=0)
 
-[AlgoSigner Wallet Setup](https://www.dropbox.com/s/j6aflicja2kkiag/AlgoSigner%20Wallet%20.mp4?dl=0)
+[AlgoSigner Wallet Setup](https://www.dropbox.com/s/q9t1abmd2tfv77w/AlgoSigner%20Wallet%20Setup%20Aug%2027%202022.MOV?dl=0)
 
 [Comments, Ratings, Direct Messages, Profiles, notifiocations](https://www.dropbox.com/s/76e1gnw3hnb2jpu/Comments%2C%20Ratings%2C%20Direct%20Messages%2C%20Profiles%2C%20notifiocations%20.mp4?dl=0)
 
