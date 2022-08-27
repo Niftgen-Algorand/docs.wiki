@@ -6,7 +6,7 @@
 
 [How to do Auctions on Niftgen ](https://www.dropbox.com/s/bwnkt9eu2f4xywv/How%20to%20do%20Auctions%20with%20Royalties%20Aug%2027%202022.MOV?dl=0)
 
-[MyAlgo Wallet Setup]( https://www.dropbox.com/s/57p8rw8n2yucqbv/MyAlgo%20Wallet%20Setup.mp4?dl=0)
+[MyAlgo Wallet Setup](https://www.dropbox.com/s/3ah3pg69coug736/MyAlgo%20Wallet%20Setup%20Aug%2027%202022.MOV?dl=0)
 
 [AlgoSigner Wallet Setup](https://www.dropbox.com/s/j6aflicja2kkiag/AlgoSigner%20Wallet%20.mp4?dl=0)
 
