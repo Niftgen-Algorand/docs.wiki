@@ -1,6 +1,6 @@
 ## Tutorial Links:
 
-[Create an Account on Niftgen ](https://www.dropbox.com/s/1dpq7kxedjebrbr/Creating%20Account%20on%20Niftgen.mp4?dl=0)
+[Create an Account on Niftgen ](https://www.dropbox.com/s/osysqrfayyxrexa/Create%20Account%20on%20Niftgen%20Aug%2027%202022.MOV?dl=0)
 
 [How to create, mint, list, sell, and buy NFT](https://www.dropbox.com/s/8simqpctlzo8l5w/Create%2C%20Mint%2C%20List%2C%20De-List%2C%20and%20Buy%20NFTs.mp4?dl=0)
 
