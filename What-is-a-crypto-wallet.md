@@ -1,6 +1,6 @@
 ### Introduction
 
-A crypto wallet is an application or hardware device that allows you to store and transfer different cryptocurrencies and NFTs. This guide breaks down the crypto wallet basics that you'll need to know before creating and trading items on Niftgen. Please also see the Algorand Wallet Set up for an in-depth walkthrough on how to set up your wallet.
+A crypto wallet is an application or hardware device that allows you to store and transfer different cryptocurrencies and assets. This guide breaks down the crypto wallet basics that you'll need to know before creating and trading items on Niftgen. Please also see the Algorand Wallet Set up for an in-depth walkthrough on how to set up your wallet.
 
 ### How do crypto wallets work?
 
