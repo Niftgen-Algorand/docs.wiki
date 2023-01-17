@@ -3,7 +3,7 @@
 
 Perhaps you've discovered a blockchain game you want to play, and you need some NFTs to get started. Maybe you've spotted a piece of digital art that you just can't live without. Or you want to buy virtual real state and invite your friends to see it. Maybe you just want to see what all the hype is about. Whatever your reason, we're here to help you get started on the right foot.
 
-The first thing you'll need is a **wallet**. In the brave new world of [web 3](https://blog.coinbase.com/understanding-web-3-a-user-controlled-internet-a39c21cf83f3), a wallet is not just a folded piece of leather where you store your credit cards and paper money. In this context, a wallet still stores your digital money, but it also handles your identity, your credentials, and more. Not only does it manage access to the items you own, it allows you to broadcast transactions to the blockchain. In other words, a wallet is a tool to interact with the blockchain.
+The first thing you'll need is a ** crypto wallet**. In web 3, a wallet is not just a folded piece of leather where you store your credit cards and paper money. In this context, the wallet still stores your digital money, but it also handles your identity, credentials, and more. Not only does it manage access to the items you own, it allows you to broadcast transactions to the blockchain. In other words, a wallet is a tool to interact with the blockchain.
 
 Why do you need a wallet? Because Niftgen itself is another tool you use to interact with the blockchain. Niftgen provides a system for peer-to-peer exchanges. Since you'll be using Niftgen to interact directly with others on the blockchain, you'll need a wallet to help you turn your actions into transactions on the blockchain.
 
