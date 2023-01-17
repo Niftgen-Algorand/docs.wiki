@@ -77,4 +77,9 @@ Here's how to set up your MyAlgo Wallet account:
 ![Pera Wallet 30x20/Pera Wallet - 9 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%209%20(30x20).jpg)
 
 9.1. Here I chorused to give it a veery specific name 
+
 ![Pera Wallet 30x20/Pera Wallet - 9.1 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%209.1%20(30x20).jpg)
+
+10. This is the last step, click "continue" and you are done !
+
+![Pera Wallet Set up/Pera Wallet - 10.jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20Set%20up/Pera%20Wallet%20-%2010.jpg)
