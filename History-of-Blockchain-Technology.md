@@ -104,12 +104,17 @@ In 2017:
 1. Walmart launches a Hyperledger-based supply chain system
 
 2020:
-
 1. Deloitte's 2020 Global Blockchain Survey reveals that almost 40% of companies surveyed had used blockchain in production and 55% viewed blockchain as a top strategic priority
 
 2021:
-
 1. First Bitcoin ETF goes live
 2. Beeple sells his "Everydays: The First 5000 Days" as an NFT for $69 million, setting a record
 3. El Salvador officially adopts Bitcoin as legal tender
 4. 6 leading cryptocurrency executives appear before the House Financial Services Committee advocating for light regulation of the industry
+
+2022:
+1. February -  "Crypto Bowl" - The Super Bowl in the U.S., watched by an [estimated](https://www.nfl.com/news/super-bowl-lvi-total-viewing-audience-estimated-at-over-208-million) 200 million viewers on Feb. 14, saw crypto firms such as Coinbase, FTX, Crypto.com and eToro dominate advertisements.
+2. May - Terra LUNA Crashes - The Terra network collapses. This was one of the first "algorithmic" stable coins 
+3. July - Celsius Crashes - The crypto landing company files for chapter 11 bankruptcy. 
+4. September - Ethereum Merge - The network became 99.99% more energy efficient by transitioning from the proof-of-work consensus mechanism to proof-of-stake.
+5. November - FTX Crashes - The popular crypto exchange collapses. 
