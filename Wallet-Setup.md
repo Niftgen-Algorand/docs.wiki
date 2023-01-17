@@ -51,3 +51,11 @@ Here's how to set up your MyAlgo Wallet account:
 3. Click on "I want to create an account". 
  
 ![Pera Wallet 30x20/Pera Wallet - 3 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%203%20(30x20).jpg)
+
+4. Click on "I understand". On the next page you will be give your seed phrase
+
+![Pera Wallet 30x20/Pera Wallet - 4 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%204%20(30x20).jpg)
+
+5. Here you have your seed phrase. Make sure to never lose it and never show it to anyone. Which that phrase, someone can access your wallet and steal all of your crypto. 
+
+![Pera Wallet 30x20/Pera Wallet - 5 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%205%20(30x20).jpg)
