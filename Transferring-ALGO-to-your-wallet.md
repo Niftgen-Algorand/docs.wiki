@@ -2,9 +2,22 @@
 
 Now that you have purchased Algos on a crypto exchange, the last step is to transfer the Algos to your wallet(s).We will cover the steps to transfer Algos to your wallets from both the desktop and mobile version of Coinbase and Kraken.
 
+### Transfer ALGOs to MyAlgo Wallet and Pera Wallet from Coinbase (Desktop)
+
+1. Go to your profile and click the button "Send/Receive" on the top left corner. 
+
+![Transfering Algos from Coinbase Desktop/Transfering Algos from Coinbase Desktop 1.png](https://niftgen-algorand.github.io/docs/images/Transfering%20Algos%20from%20Coinbase%20Desktop/Transfering%20Algos%20from%20Coinbase%20Desktop%201.png)
+
+2. Choose how much you want to transfer, the crypto you want to transfer, and the wallet you was to transfer your crypto to. 
+
+![Transfering Algos from Coinbase Desktop/Transfering Algos from Coinbase Desktop 2.png](https://niftgen-algorand.github.io/docs/images/Transfering%20Algos%20from%20Coinbase%20Desktop/Transfering%20Algos%20from%20Coinbase%20Desktop%202.png)
+
+3. Review and click "Send Now"
+
+![Transfering Algos from Coinbase Desktop/Transfering Algos from Coinbase Desktop 3.png](https://niftgen-algorand.github.io/docs/images/Transfering%20Algos%20from%20Coinbase%20Desktop/Transfering%20Algos%20from%20Coinbase%20Desktop%203.png)
 
 
-### Trasfer ALGOs to MyAlgo Wallet and Algorand Mobile from Coinbase (Mobile App)
+### Trasfer ALGOs to MyAlgo Wallet and Pera Wallet from Coinbase (Mobile App)
 
 Open the Coinbase mobile App 
 
