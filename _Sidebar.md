@@ -5,6 +5,7 @@
 - [What is an NFT?](What-is-an-NFT)
 - [What is a crypto wallet?](What-is-a-crypto-wallet)
 - [What is Niftgen](What-is-Niftgen)
+- [Why Should Video Creators Use Niftgen]
 - [Wallet Setup](Wallet-Setup)
 - [How to Create Accounts on Crypto Exchanges Coinbase & Kraken](Create-Accounts-on-Crypto-Exchanges-Coinbase-&-Kraken)
 - [Buying ALGO](Buying-ALGO)
