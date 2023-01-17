@@ -4,7 +4,7 @@ A crypto wallet is an application or hardware device that allows you to store an
 
 ### How do crypto wallets work?
 
-When you download a crypto wallet, you take control of two 42-character keys; a public key, known as your wallet address, and a private key. You can think of your public key as your shareable email address, so you can copy and paste it in when people ask for your email address. Your private key works like the password to access your email account and should remain private.
+When you create a crypto wallet, you have both a **public key** (wallet address) and a **private key** (seed phrase). You can think of your public key as your shareable email address, so you can copy and paste it in when people ask for your email address. Your private key works like the password to access your email account and should remain private.
 
 ### Crypto Wallets and Niftgen?
 
