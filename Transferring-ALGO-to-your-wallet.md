@@ -20,11 +20,11 @@ Open the Coinbase mobile App
  
 ![Transfering ALGOs from Coinbase Mobile Reduced/4(30x20).jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile%20Reduced/4(30x20).jpg)
 
-4. Choose the amount you want tot transfer 
+4. Choose the amount you want tot transfer, then click "Preview". 
 
 ![Transfering ALGOs from Coinbase Mobile Reduced/2(30x20).jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile%20Reduced/2(30x20).jpg)
 
-5. Click on "Send Now"
+5. Click on "Send Now". 
 
 ![Transfering ALGOs from Coinbase Mobile Reduced/1 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile%20Reduced/1%20(30x20).jpg)
 
