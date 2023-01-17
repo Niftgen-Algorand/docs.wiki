@@ -1,6 +1,4 @@
-### Introduction
-
-Niftgen is a hub for video creators to better monetize their content. It's an ecosystem where users are actually rewarded for their engagement. 
+**Niftgen** is a hub for video creators to better monetize their content. It's an ecosystem where users are actually rewarded for their engagement. 
 
 Video creators primarily rely on Web 2.0 platforms such as YouTube and Twitch to monetize their content.On these platforms, creators make money through ad revenue and brand sponsorships  (YouTube) and/or subscription fees (Twitch). On YouTube, creators need to consistently increase their subscriber base and engagement to fully monetize their content. On Twitch, creators need to constantly keep their fans engaged to at least retain their subscriber base. If they want more revenue, then they need to produce even more and better content, not to mention spending many hours on sales and marketing.  
 
