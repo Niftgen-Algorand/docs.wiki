@@ -4,7 +4,6 @@
 - [Web 1.0 vs Web 2.0 vs Web 3.0](Web-1.0-vs-Web-2.0-vs-Web-3.0)
 - [What is an NFT?](What-is-an-NFT)
 - [What is a crypto wallet?](What-is-a-crypto-wallet)
-- [Why Use Niftgen](Why-use-Niftgen)
 - [What is Niftgen](What-is-Niftgen)
 - [Wallet Setup](Wallet-Setup)
 - [How to Create Accounts on Crypto Exchanges Coinbase & Kraken](Create-Accounts-on-Crypto-Exchanges-Coinbase-&-Kraken)
