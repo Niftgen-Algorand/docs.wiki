@@ -2,7 +2,7 @@
 
 - [What is Niftgen](What-is-Niftgen)
 - [Why Should Video Creators Use Niftgen](Why-Should-Video-Creators-Use-Niftgen)
-- [Problems with YouTube, Twitch, Patreon, and web 3 video platforms(Problems-with-YouTube-Twitch-Patreon-and-web-3-video-platforms)
+- [Problems with YouTube, Twitch, Patreon, and web 3 video platforms](Problems-with-YouTube-Twitch-Patreon-and-web-3-video-platforms)
 - [What is Blockchain](What-is-Blockchain)
 - [Web 1.0 vs Web 2.0 vs Web 3.0](Web-1.0-vs-Web-2.0-vs-Web-3.0)
 - [What is an NFT?](What-is-an-NFT)
