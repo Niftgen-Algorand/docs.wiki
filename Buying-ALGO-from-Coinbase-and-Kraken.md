@@ -6,7 +6,27 @@ Now that your wallet(s) is set up, you will need to buy Algos. To get Algos, you
 
 Coinbase is one of the top 2 cryptocurrency exchanges in the business. In fact, most people who want to convert fiat currency such as the U.S. dollar into cryptocurrency use Coinbase. Coinbase supports ALGOs, so if you have a Coinbase or Coinbase Pro account, you can buy ALGOs through it, both on the desktop and mobile versions of the platform.
 
-### How you can buy ALGOs on Coinbase (mobile)
+## How you can buy ALGOs on Coinbase (Desktop)
+
+1. Click on the Buy/Sell button on the tope left side pf the screen 
+![Buying Algos on Coinbase Desktop/Buying Algos on Coinbase Desktop Step 1.png](https://niftgen-algorand.github.io/docs/images/Buying%20Algos%20on%20Coinbase%20Desktop/Buying%20Algos%20on%20Coinbase%20Desktop%20Step%201.png)
+
+2. Here you need to select the crypto currency you want to buy and with what bank account you want to buy it with. Click on the Bitcoin symbol to be redirected to the next screen. 
+
+![Buying Algos on Coinbase Desktop/Buying Algos on Coinbase Desktop Step 2.png](https://niftgen-algorand.github.io/docs/images/Buying%20Algos%20on%20Coinbase%20Desktop/Buying%20Algos%20on%20Coinbase%20Desktop%20Step%202.png)
+
+3. here is where you will choose the crypto currency you want to purchase. In our case, we want to purchase Algo. 
+ 
+![Buying Algos on Coinbase Desktop/Buying Algos on Coinbase Desktop Step 3 .png](https://niftgen-algorand.github.io/docs/images/Buying%20Algos%20on%20Coinbase%20Desktop/Buying%20Algos%20on%20Coinbase%20Desktop%20Step%203%20.png)
+
+4. Here you will lxhose the amount of Algos you want to purchase. Remember to also link your bank account to Coinbase. If you have not, follow the prompt provided. Then Click "Preview Buy"
+![Buying Algos on Coinbase Desktop/Buying Algos on Coinbase Desktop Step 4 .png](https://niftgen-algorand.github.io/docs/images/Buying%20Algos%20on%20Coinbase%20Desktop/Buying%20Algos%20on%20Coinbase%20Desktop%20Step%204%20.png)
+
+5. Last step, click on "Buy Now"
+![Buying Algos on Coinbase Desktop/Buying Algos on Coinbase Desktop Step 5.png](https://niftgen-algorand.github.io/docs/images/Buying%20Algos%20on%20Coinbase%20Desktop/Buying%20Algos%20on%20Coinbase%20Desktop%20Step%205.png)
+
+
+## How you can buy ALGOs on Coinbase (Mobile App)
 
 1. Open the mobile App, then click the "+" sing at the top right corner 
 
@@ -27,6 +47,8 @@ Coinbase is one of the top 2 cryptocurrency exchanges in the business. In fact, 
 5. Last step, click "Buy Now". 
 
 ![Buy Algos with Coinbase Mobile 30x20=/5 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Buy%20Algos%20with%20Coinbase%20Mobile%2030x20=/5%20(30x20).jpg)
+
+
 
 ### Introduction to Kraken
 
