@@ -37,22 +37,11 @@ Kraken is the second biggest cryptocurrency exchange in the business and Coinbas
 
 Log in to your account on the kraken App and follow these steps:
 
-1.  Open up your Kraken app and log in.
+1.  Click on the double arrow icon on the bottom right hand side of the screen
+ 
+![How to Buy Algos on Kraken Mobile Reduced/1 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/How%20to%20Buy%20Algos%20on%20Kraken%20Mobile%20Reduced/1%20(30x20).jpg)
+
 
 2.  Tap on the “Buy/Sell” button at the bottom right-hand corner of the screen.
 
-![CBE60806-0583-49C3-B218-1951EFC5D508.jpeg](https://niftgen-algorand.github.io/docs/images/CBE60806-0583-49C3-B218-1951EFC5D508.jpeg)
 
-3.  Select “Buy”.
-
-![74FE6130-C39C-4D4D-84D1-A1E361F8CBB9.jpeg](https://niftgen-algorand.github.io/docs/images/74FE6130-C39C-4D4D-84D1-A1E361F8CBB9.jpeg)
-
-4.  Select Algorand for the cryptocurrency of choice and type in the amount of ALGOs that you wish to buy, then press “Review”.
-
-![9D9EA522-E5F3-4B2F-B8F7-EEA4BA71F343.jpeg](https://niftgen-algorand.github.io/docs/images/9D9EA522-E5F3-4B2F-B8F7-EEA4BA71F343.jpeg)
-
-5.  Now, swipe to confirm.
-
-![B308453A-FED4-47C2-8E72-CC3C114F4D97.jpeg](https://niftgen-algorand.github.io/docs/images/B308453A-FED4-47C2-8E72-CC3C114F4D97.jpeg)
-
-6.  You’re all set! and the ALGOs should arrive to your account shortly.
