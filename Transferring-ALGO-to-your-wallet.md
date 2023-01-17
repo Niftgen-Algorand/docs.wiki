@@ -17,9 +17,8 @@ Now that you have purchased Algos on a crypto exchange, the last step is to tran
 ![Transfering Algos from Coinbase Desktop/Transfering Algos from Coinbase Desktop 3.png](https://niftgen-algorand.github.io/docs/images/Transfering%20Algos%20from%20Coinbase%20Desktop/Transfering%20Algos%20from%20Coinbase%20Desktop%203.png)
 
 
-### Trasfer ALGOs to MyAlgo Wallet and Pera Wallet from Coinbase (Mobile App)
+### Trasfer ALGOs to MyAlgo Wallet or Pera Wallet from Coinbase (Mobile App)
 
-Open the Coinbase mobile App 
 
 1. Click on the "Send" Icon 
 
@@ -41,7 +40,26 @@ Open the Coinbase mobile App
 
 ![Transfering ALGOs from Coinbase Mobile Reduced/1 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile%20Reduced/1%20(30x20).jpg)
 
-### Transferring ALGOs to Algorand Wallet and My AlgoWallet from Kraken (Mobile App)
+Transferring ALGOs to Pera Wallet and MyAlgo Wallet from Kraken ( Desktop )
+
+1. Click on the withdraw button 
+
+![Transfering ALGOs from Kraken Desktop/Screen 1 Funding-Withdraw.png](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Desktop/Screen%201%20Funding-Withdraw.png)
+
+2. Choose the crypto currency you want to transfer 
+
+![Transfering ALGOs from Kraken Desktop/Screen 2 Choose Crypto to withdraw.png](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Desktop/Screen%202%20Choose%20Crypto%20to%20withdraw.png)
+
+3. Choose which wallet you want to withdraw to 
+
+![Transfering ALGOs from Kraken Desktop/Screen 3 Add Withdrawal Address.png](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Desktop/Screen%203%20Add%20Withdrawal%20Address.png)
+
+4. After you follow the prompt, you will be taken to final screen 
+
+![Transfering ALGOs from Kraken Desktop/Screen 7 Withdrawal.png](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Desktop/Screen%207%20Withdrawal.png)
+
+
+### Transferring ALGOs to Pera Wallet and MyAlgo Wallet from Kraken (Mobile App)
 
 When you are signed in the App on your phone, follow these steps:
 
