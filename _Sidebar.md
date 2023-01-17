@@ -1,7 +1,6 @@
 ## Support
 
 - [What is Blockchain](What-is-Blockchain)
-- [History of Blockchain Technology](History-of-Blockchain-Technology)
 - [Web 1.0 vs Web 2.0 vs Web 3.0](Web-1.0-vs-Web-2.0-vs-Web-3.0)
 - [What is an NFT?](What-is-an-NFT)
 - [What is a crypto wallet?](What-is-a-crypto-wallet)
