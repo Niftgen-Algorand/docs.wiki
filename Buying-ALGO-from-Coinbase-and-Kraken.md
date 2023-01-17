@@ -58,6 +58,29 @@ Coinbase is one of the top 2 cryptocurrency exchanges in the business. In fact, 
 Kraken is the second biggest cryptocurrency exchange in the business and Coinbase’s main competitor. Many users use it to convert their fiat currency to cryptocurrency. Kraken also supports ALGOs, so if you have a Kraken account, you can also buy ALGOs through it, both on the desktop and mobile versions of the platform. Below, we have laid out the entire process to get Algos and how to transfer them to your wallets.
 
 
+### How to buy ALGOa on Kraken ( Desktop )
+
+1. Log in and click the "Buy" button. 
+
+![Buying ALGOs from Kraken Desktop/Screen 1 - Buy Crypto.png](https://niftgen-algorand.github.io/docs/images/Buying%20ALGOs%20from%20Kraken%20Desktop/Screen%201%20-%20Buy%20Crypto.png)
+
+2. Chose the crypto currency you want tp purchase.
+
+![Buying ALGOs from Kraken Desktop/Screen 2 - Select Cyptocurency.png](https://niftgen-algorand.github.io/docs/images/Buying%20ALGOs%20from%20Kraken%20Desktop/Screen%202%20-%20Select%20Cyptocurency.png)
+
+3. Choose the amount you want to purchase. 
+
+![Buying ALGOs from Kraken Desktop/Screen 3 - Choose amount and payment option.png](https://niftgen-algorand.github.io/docs/images/Buying%20ALGOs%20from%20Kraken%20Desktop/Screen%203%20-%20Choose%20amount%20and%20payment%20option.png)
+
+4. Choose the account you want to use to purchase crypto.
+
+![Buying ALGOs from Kraken Desktop/Screen 4 - Add Bank Account.png](https://niftgen-algorand.github.io/docs/images/Buying%20ALGOs%20from%20Kraken%20Desktop/Screen%204%20-%20Add%20Bank%20Account.png)
+
+5. Click confirm to purchase 
+
+![Buying ALGOs from Kraken Desktop/Screen 6 - Confirm.png](https://niftgen-algorand.github.io/docs/images/Buying%20ALGOs%20from%20Kraken%20Desktop/Screen%206%20-%20Confirm.png)
+
+
 ### How to buy ALGOs on Kraken (Mobile App)
 
 Log in to your account on the kraken App and follow these steps:
@@ -70,6 +93,7 @@ Log in to your account on the kraken App and follow these steps:
 2.  Tap on the “Buy” button. 
 
 ![How to Buy Algos on Kraken Mobile Reduced/2 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/How%20to%20Buy%20Algos%20on%20Kraken%20Mobile%20Reduced/2%20(30x20).jpg)
+
 
 3. Search for the type of Crypto currency you want to purchase. 
 
