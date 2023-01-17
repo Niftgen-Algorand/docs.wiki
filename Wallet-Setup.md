@@ -46,4 +46,8 @@ Here's how to set up your MyAlgo Wallet account:
 
 2. While you are on the wallet, you have to click on the "+" symbol to add an actual wallet address. 
  
-![Pera Wallet - 2(30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20-%202(30x20).jpg)
+![Pera Wallet 30x20/Pera Wallet - 2 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%202%20(30x20).jpg). 
+
+3. Click on "I want to create an account". 
+ 
+![Pera Wallet 30x20/Pera Wallet - 3 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%203%20(30x20).jpg)
