@@ -8,7 +8,7 @@ Coinbase is one of the top 2 cryptocurrency exchanges in the business. In fact, 
 
 ## How you can buy ALGOs on Coinbase (Desktop)
 
-1. Click on the Buy/Sell button on the tope left side pf the screen 
+1. Click on the Buy/Sell button on the top left side of the screen 
 ![Buying Algos on Coinbase Desktop/Buying Algos on Coinbase Desktop Step 1.png](https://niftgen-algorand.github.io/docs/images/Buying%20Algos%20on%20Coinbase%20Desktop/Buying%20Algos%20on%20Coinbase%20Desktop%20Step%201.png)
 
 2. Here you need to select the crypto currency you want to buy and with what bank account you want to buy it with. Click on the Bitcoin symbol to be redirected to the next screen. 
