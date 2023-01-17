@@ -106,7 +106,7 @@ In 2017:
 2020:
 1. Deloitte's 2020 Global Blockchain Survey reveals that almost 40% of companies surveyed had used blockchain in production and 55% viewed blockchain as a top strategic priority
 
-2021:
+**2021:**
 1. First Bitcoin ETF goes live
 2. Beeple sells his "Everydays: The First 5000 Days" as an NFT for $69 million, setting a record
 3. El Salvador officially adopts Bitcoin as legal tender
