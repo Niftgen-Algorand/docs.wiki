@@ -42,6 +42,19 @@ Log in to your account on the kraken App and follow these steps:
 ![How to Buy Algos on Kraken Mobile Reduced/1 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/How%20to%20Buy%20Algos%20on%20Kraken%20Mobile%20Reduced/1%20(30x20).jpg)
 
 
-2.  Tap on the “Buy/Sell” button at the bottom right-hand corner of the screen.
+2.  Tap on the “Buy” button
 
+![How to Buy Algos on Kraken Mobile Reduced/2 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/How%20to%20Buy%20Algos%20on%20Kraken%20Mobile%20Reduced/2%20(30x20).jpg)
+
+3. Search for the type of Crypto currency you want to purchase 
+![How to Buy Algos on Kraken Mobile Reduced/3 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/How%20to%20Buy%20Algos%20on%20Kraken%20Mobile%20Reduced/3%20(30x20).jpg)
+
+4. Enter the amount you want to purchase. Then click "Next"
+![How to Buy Algos on Kraken Mobile Reduced/4 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/How%20to%20Buy%20Algos%20on%20Kraken%20Mobile%20Reduced/4%20(30x20).jpg)
+
+5. Choose your payment method. 
+![How to Buy Algos on Kraken Mobile Reduced/5 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/How%20to%20Buy%20Algos%20on%20Kraken%20Mobile%20Reduced/5%20(30x20).jpg)
+
+6. Swipe to confirm
+![How to Buy Algos on Kraken Mobile Reduced/6 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/How%20to%20Buy%20Algos%20on%20Kraken%20Mobile%20Reduced/6%20(30x20).jpg)
 
