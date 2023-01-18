@@ -9,6 +9,7 @@
 - [What is a crypto wallet?](What-is-a-crypto-wallet)
 - [Wallet Setup](Wallet-Setup)
 - [Buying Algos directly from Pera Wallet](Buying-Algos-directly-from-Pera-Wallet)
+- [Buying Algos directly from MyAlgo Wallet](Buying-Algos-directly-from-MyAlgo-Wallet)
 - [How to Create Accounts on Crypto Exchanges Coinbase & Kraken](Create-Accounts-on-Crypto-Exchanges-Coinbase-&-Kraken)
 - [Buying ALGO from Coinbase and Kraken](Buying-ALGO-from-Coinbase-and-Kraken)
 - [Transferring ALGO to your wallet](Transferring-ALGO-to-your-wallet)
