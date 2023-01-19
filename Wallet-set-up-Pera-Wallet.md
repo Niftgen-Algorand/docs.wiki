@@ -50,41 +50,40 @@ Pera wallet is both a mobile application and a web site. We will show how to fir
 
 ### Setting up Pera wallet on the website 
 
-Step 1. Go to [Pera wallet website](https://perawallet.app/) and click on the "Pera Web" button on the top right side of the screen. 
+**Step 1. Go to [Pera wallet website](https://perawallet.app/) and click on the "Pera Web" button on the top right side of the screen.**
 
 ![Pera Wallet Web/Pera Web 0.png](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20Web/Pera%20Web%200.png)
 
-Step 2. Go to "Import form Pera Mobile"
+**Step 2. Go to "Import form Pera Mobile"**
 
 ![Pera Wallet Web/Pera Web 1.png](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20Web/Pera%20Web%201.png)
 
-Step 3. Create a passcode, this is the password that you will use to access Pera from the web/desktop. 
+**Step 3. Create a passcode, this is the password that you will use to access Pera from the web/desktop.**
 
 ![Pera Wallet Web/Pera Web 2.png](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20Web/Pera%20Web%202.png)
 
-Step 4. Here you will be advised to import from Pera mobile 
+**Step 4. Here you will be advised to import from Pera mobile.**
 
 ![Pera Wallet Web/Pera Web 3.png](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20Web/Pera%20Web%203.png)
 
-Step 5. Enter the passcode you created in step 3 
+**Step 5. Enter the passcode you created in step 3.**
 
 ![Pera Wallet Web/Pera Web 4.png](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20Web/Pera%20Web%204.png)
 
-Step 6. You will see a QR code. This is the code that you need to scan with your **mobile** Pera wallet app. 
+**Step 6. You will see a QR code. This is the code that you need to scan with your **mobile** Pera wallet app.**
 
 ![Pera Wallet Web/Pera Web 5.png](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20Web/Pera%20Web%205.png)
 
-Step 7. Open your Pera wallet **mobile app**. Find the botton "Scan QR" on the home screen 
+**Step 7. Open your Pera wallet **mobile app**. Find the botton "Scan QR" on the home screen.** 
 
 ![Pera Wallet Web/Pera Web - phone 1.jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20Web/Pera%20Web%20-%20phone%201.jpg)
 
-Step 8. Choose which accounts you want to import. 
+**Step 8. Choose which accounts you want to import.**
 
 ![Pera Wallet Web/Pera Web - phone 2.jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20Web/Pera%20Web%20-%20phone%202.jpg)
 
-Step 9. Make sure you write the correct URL in the field. This is to make sure that your wallet is correctly imported. Once you click continue, you are finished !
+**Step 9. Make sure you write the correct URL in the field. This is to make sure that your wallet is correctly imported. Once you click continue, you are finished!**
 
 ![Pera Wallet Web/Pera Web - phone 4.jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20Web/Pera%20Web%20-%20phone%204.jpg)
-
 
 
