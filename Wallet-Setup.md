@@ -38,7 +38,7 @@ Here's how to set up your MyAlgo Wallet account:
 
 ![Set up MyAlgo Wallet/Screenshot 8 Dashboard.png](https://niftgen-algorand.github.io/docs/images/Set%20up%20MyAlgo%20Wallet/Screenshot%208%20Dashboard.png)
 
-### Pera Wallet Sign up Process 
+### Pera Wallet Sign up Process on Mobile. 
 
 1. Go to either the Apple Store or Google Play Store to download the Perra Wallet App
 
@@ -83,3 +83,4 @@ Here's how to set up your MyAlgo Wallet account:
 10. This is the last step, click "continue" and you are done !
 
 ![Pera Wallet Set up/Pera Wallet - 10.jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20Set%20up/Pera%20Wallet%20-%2010.jpg)
+
