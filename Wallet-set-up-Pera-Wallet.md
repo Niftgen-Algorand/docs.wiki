@@ -50,5 +50,8 @@ Pera wallet is both a mobile application and a web site. We will show how to fir
 
 ### Setting up Pera wallet on the website 
 
-Step 1. Go to [Pera wallet website](https://perawallet.app/) and click on the "Pera Web" button on the top right side of the screen 
-[Algorand Wallet (myalgo.com)](https://wallet.myalgo.com/) and click Access Now.
+Step 1. Go to [Pera wallet website](https://perawallet.app/) and click on the "Pera Web" button on the top right side of the screen. 
+
+![Pera Wallet Web/Pera Web 0.png](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20Web/Pera%20Web%200.png)
+
+Step 2. 
