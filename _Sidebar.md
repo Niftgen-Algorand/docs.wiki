@@ -13,4 +13,4 @@
 - [How to Create Accounts on Crypto Exchanges Coinbase & Kraken](Create-Accounts-on-Crypto-Exchanges-Coinbase-&-Kraken)
 - [Buying ALGO from Coinbase and Kraken](Buying-ALGO-from-Coinbase-and-Kraken)
 - [Transferring ALGO to your wallet](Transferring-ALGO-to-your-wallet)
-- [Wallet set up: MyAlgo Wallet](Wallet-set-up:-MyAlgo-Wallet)
+- [Wallet set up: MyAlgo Wallet](Wallet-set-up-MyAlgo-Wallet)
