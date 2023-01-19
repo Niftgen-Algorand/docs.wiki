@@ -1,4 +1,4 @@
-##Introduction. 
+## Introduction. 
 
 MyAlgo wallet works in your web browser ( it's a web site). You can use it both on your phone and desktop device. Since the process looks very similar for both mobile and desktop, we will focus on desktop.
 
