@@ -10,7 +10,7 @@ Here's how to set up your MyAlgo Wallet account:
 
     ![Set up MyAlgo Wallet/Screenshot 1 Access Wallet.png](https://niftgen-algorand.github.io/docs/images/Set%20up%20MyAlgo%20Wallet/Screenshot%201%20Access%20Wallet.png)
 
-2. Click "Continue" to accept the Terms of Service
+2.  Click "Continue" to accept the Terms of Service
 
     ![Set up MyAlgo Wallet/Screenshot 2 Disclaimer.png](https://niftgen-algorand.github.io/docs/images/Set%20up%20MyAlgo%20Wallet/Screenshot%202%20Disclaimer.png)
 
