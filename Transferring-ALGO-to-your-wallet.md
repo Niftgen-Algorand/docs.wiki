@@ -20,23 +20,23 @@ Now that you have purchased Algos on a crypto exchange, the last step is to tran
 
 1. Click on the "Send" Icon
 
-    ![Transfering ALGOs from Coinbase Mobile Reduced/6(30x20).jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile%20Reduced/6(30x20).jpg)
+    ![Transfering ALGOs from Coinbase Mobile Reduced/6.jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile%20Reduced/6.jpg)
 
 2. Search for the crypto currency you want to transfer
 
-    ![Transfering ALGOs from Coinbase Mobile Reduced/5(30x20).jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile%20Reduced/5(30x20).jpg)
+    ![Transfering ALGOs from Coinbase Mobile Reduced/5.jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile%20Reduced/5.jpg)
 
 3. Choose to which wallet you want to transfer it to. This is where you write/paste either your MyAlgo wallet or your Pera Wallet.
 
-    ![Transfering ALGOs from Coinbase Mobile Reduced/4(30x20).jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile%20Reduced/4(30x20).jpg)
+    ![Transfering ALGOs from Coinbase Mobile Reduced/4.jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile%20Reduced/4.jpg)
 
 4. Choose the amount you want tot transfer, then click "Preview".
 
-    ![Transfering ALGOs from Coinbase Mobile Reduced/2(30x20).jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile%20Reduced/2(30x20).jpg)
+    ![Transfering ALGOs from Coinbase Mobile Reduced/2.jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile%20Reduced/2.jpg)
 
 5. Click on "Send Now".
 
-    ![Transfering ALGOs from Coinbase Mobile Reduced/1 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile%20Reduced/1%20(30x20).jpg)
+    ![Transfering ALGOs from Coinbase Mobile Reduced/1.jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Coinbase%20Mobile%20Reduced/1.jpg)
 
 Transferring ALGOs to Pera Wallet and MyAlgo Wallet from Kraken ( Desktop )
 
@@ -62,20 +62,20 @@ When you are signed in the App on your phone, follow these steps:
 
 1.  Click to double arrow button on the bottom far right of the screen.
 
-    ![Transfering ALGOs from Kraken Mobile reduced/1 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile%20reduced/1%20(30x20).jpg)
+    ![Transfering ALGOs from Kraken Mobile reduced/1.jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile%20reduced/1.jpg)
 
 2.  Choose the withdraw option.
 
-    ![Transfering ALGOs from Kraken Mobile reduced/2 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile%20reduced/2%20(30x20).jpg)
+    ![Transfering ALGOs from Kraken Mobile reduced/2.jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile%20reduced/2.jpg)
 
 3.  Select cryptocurrency you want to withdraw.
 
-    ![Transfering ALGOs from Kraken Mobile reduced/3 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile%20reduced/3%20(30x20).jpg)
+    ![Transfering ALGOs from Kraken Mobile reduced/3.jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile%20reduced/3.jpg)
 
 4.  Choose the amount you want to withdraw, then click “Withdraw to” to select the wallet. If you don't have a wallet liked, click “Enter a new address”
 
-    ![Transfering ALGOs from Kraken Mobile reduced/5 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile%20reduced/5%20(30x20).jpg)
+    ![Transfering ALGOs from Kraken Mobile reduced/5.jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile%20reduced/5.jpg)
 
 5.  Swipe to confirm
 
-    ![Transfering ALGOs from Kraken Mobile reduced/6 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile%20reduced/6%20(30x20).jpg)
+    ![Transfering ALGOs from Kraken Mobile reduced/6.jpg](https://niftgen-algorand.github.io/docs/images/Transfering%20ALGOs%20from%20Kraken%20Mobile%20reduced/6.jpg)

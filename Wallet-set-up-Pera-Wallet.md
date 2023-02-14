@@ -6,47 +6,47 @@ Pera wallet is both a mobile application and a web site. We will show how to fir
 
 **Step 1. Go to either the Apple Store or Google Play Store to download the Perra Wallet App.**
 
-![Pera Wallet - 1 (30x20) .jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20-%201%20(30x20)%20.jpg).
+![Pera Wallet - 1.jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20-%201.jpg).
 
 **Step 2. While you are on the wallet, you have to click on the "+" symbol to add an actual wallet address.**
 
-![Pera Wallet 30x20/Pera Wallet - 2 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%202%20(30x20).jpg).
+![Pera Wallet/Pera Wallet - 2.jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet/2.jpg).
 
 **Step 3. Click on "I want to create an account".**
 
-![Pera Wallet 30x20/Pera Wallet - 3 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%203%20(30x20).jpg)
+![Pera Wallet/Pera Wallet - 3.jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet/3.jpg)
 
 **Step 4. Click on "I understand".**
 
-![Pera Wallet 30x20/Pera Wallet - 4 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%204%20(30x20).jpg)
+![Pera Wallet/Pera Wallet - 4.jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet/4.jpg)
 
 **Step 5. Click " I'm ready to begin".**
 
-![Pera Wallet 30x20/Pera Wallet - 5 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%205%20(30x20).jpg)
+![Pera Wallet/Pera Wallet - 5.jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet/5.jpg)
 
 **Step 6. Here you have your seed phrase. Make sure to never lose it and never show it to anyone. Which that phrase, someone can access your wallet and steal all of your crypto. Make sure to store it somewhere safe. You will need it for the next step.**
 
-![Pera Wallet 30x20/Pera Wallet - 6 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%206%20(30x20).jpg)
+![Pera Wallet/Pera Wallet - 6.jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet/6.jpg)
 
 **Step 7. Here you will need to verify your seed phrase.**
 
-![Pera Wallet 30x20/Pera Wallet - 7 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%207%20(30x20).jpg)
+![Pera Wallet/Pera Wallet - 7.jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet/7.jpg)
 
 **Step 8. After you have verified your seed phrase, click on "Next".**
 
-![Pera Wallet 30x20/Pera Wallet - 8 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%208%20(30x20).jpg)
+![Pera Wallet/Pera Wallet - 8.jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet/8.jpg)
 
 **Step 9. You will be given a wallet address. You can leave it like its given, or you can change it.**
 
-![Pera Wallet 30x20/Pera Wallet - 9 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%209%20(30x20).jpg)
+![Pera Wallet/Pera Wallet - 9.jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet/9.jpg)
 
 **Step 9.1. Here I chorused to give it a veery specific name.**
 
-![Pera Wallet 30x20/Pera Wallet - 9.1 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%209.1%20(30x20).jpg)
+![Pera Wallet/Pera Wallet - 9.1.jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet/9.1.jpg)
 
 **Step 10. This is the last step, click "continue" and you are done!**
 
-![Pera Wallet 30x20/Pera Wallet - 10 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%2010%20(30x20).jpg)
+![Pera Wallet/Pera Wallet - 10.jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet/10.jpg)
 
 ### Setting up Pera wallet on the website
 
