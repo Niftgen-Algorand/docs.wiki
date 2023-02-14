@@ -1,4 +1,3 @@
-
 ### Getting Started
 
 Perhaps you've discovered a blockchain game you want to play, and you need some NFTs to get started. Maybe you've spotted a piece of digital art that you just can't live without. Or you want to buy virtual real state and invite your friends to see it. Maybe you just want to see what all the hype is about. Whatever your reason, we're here to help you get started on the right foot.
@@ -37,5 +36,4 @@ Once you've got your wallet set up, it's time to hook it up to Niftgen. Once you
 
 Another quick digression into terminology: **Algorand** is the whole blockchain system, ALGO is the native currency of the Algorand blockchain. You use ALGO as money to pay for gas. For now, you can only use ALGO to purchase items on any platform that is built on the ALGO blockchain. However, we plan to provide the option for users to purchase NFTs by simply using their credit cards.
 
-**Gas fees** are a bit of a tricky concept. The gas cost is the amount of work that goes into something, like the number of hours of labor, whereas the gas price is like the hourly wage you pay for the work to be done. The combination of the two determines your total transaction fee.” Bottom line: you need ALGO to pay for some of your interactions with the blockchain and to pay for the items you buy. Thankfully, Algorand gas fees are all under 1 penny ( less than $0.001). 
-
+**Gas fees** are a bit of a tricky concept. The gas cost is the amount of work that goes into something, like the number of hours of labor, whereas the gas price is like the hourly wage you pay for the work to be done. The combination of the two determines your total transaction fee.” Bottom line: you need ALGO to pay for some of your interactions with the blockchain and to pay for the items you buy. Thankfully, Algorand gas fees are all under 1 penny ( less than $0.001).

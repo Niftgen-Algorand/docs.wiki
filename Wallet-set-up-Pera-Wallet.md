@@ -1,22 +1,22 @@
-## Introduction 
+## Introduction
 
-Pera wallet is both a mobile application and a web site. We will show how to first set up your Pera wallet account on the mobile app, and then we will show how to set the Pera wallet on the website.  
+Pera wallet is both a mobile application and a web site. We will show how to first set up your Pera wallet account on the mobile app, and then we will show how to set the Pera wallet on the website.
 
-### Pera Wallet Sign up Process on Mobile. 
+### Pera Wallet Sign up Process on Mobile.
 
 **Step 1. Go to either the Apple Store or Google Play Store to download the Perra Wallet App.**
 
-![Pera Wallet - 1 (30x20) .jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20-%201%20(30x20)%20.jpg). 
+![Pera Wallet - 1 (30x20) .jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20-%201%20(30x20)%20.jpg).
 
 **Step 2. While you are on the wallet, you have to click on the "+" symbol to add an actual wallet address.**
- 
-![Pera Wallet 30x20/Pera Wallet - 2 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%202%20(30x20).jpg). 
+
+![Pera Wallet 30x20/Pera Wallet - 2 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%202%20(30x20).jpg).
 
 **Step 3. Click on "I want to create an account".**
- 
+
 ![Pera Wallet 30x20/Pera Wallet - 3 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%203%20(30x20).jpg)
 
-**Step 4. Click on "I understand".** 
+**Step 4. Click on "I understand".**
 
 ![Pera Wallet 30x20/Pera Wallet - 4 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%204%20(30x20).jpg)
 
@@ -48,7 +48,7 @@ Pera wallet is both a mobile application and a web site. We will show how to fir
 
 ![Pera Wallet 30x20/Pera Wallet - 10 (30x20).jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%2030x20/Pera%20Wallet%20-%2010%20(30x20).jpg)
 
-### Setting up Pera wallet on the website 
+### Setting up Pera wallet on the website
 
 **Step 1. Go to [Pera wallet website](https://perawallet.app/) and click on the "Pera Web" button on the top right side of the screen.**
 
@@ -74,7 +74,7 @@ Pera wallet is both a mobile application and a web site. We will show how to fir
 
 ![Pera Wallet Web/Pera Web 5.png](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20Web/Pera%20Web%205.png)
 
-**Step 7. Open your Pera wallet **mobile app**. Find the botton "Scan QR" on the home screen.** 
+**Step 7. Open your Pera wallet **mobile app**. Find the botton "Scan QR" on the home screen.**
 
 ![Pera Wallet Web/Pera Web - phone 1.jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20Web/Pera%20Web%20-%20phone%201.jpg)
 
@@ -85,5 +85,3 @@ Pera wallet is both a mobile application and a web site. We will show how to fir
 **Step 9. Make sure you write the correct URL in the field. This is to make sure that your wallet is correctly imported. Once you click continue, you are finished!**
 
 ![Pera Wallet Web/Pera Web - phone 4.jpg](https://niftgen-algorand.github.io/docs/images/Pera%20Wallet%20Web/Pera%20Web%20-%20phone%204.jpg)
-
-

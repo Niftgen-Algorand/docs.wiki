@@ -1,4 +1,3 @@
-
 ### Introduction:
 
 This section highlights the history of blockchain technology without going too much into the technicalities of the technology. To get more details on how the technology works, see documentation [“What is blockchain.”](https://www.niftgen.com/?page=support)
@@ -49,11 +48,13 @@ A second-generation blockchain, Ethereum was essentially an expansion of Bitcoin
 **All images and text from the example bellow are from the Algorand Developer Portal and properties of Algorand and/or The Algorand Foundation.**
 
 A woman places a bid on a house using software built on top of a decentralized blockchain (see picture directly below):
+
 ![IMG_6693 2.PNG](https://niftgen-algorand.github.io/docs/images/IMG_6693%202.PNG)
 
 Compare this to a traditional ledger of transactional data that may live in a single database on a few computers that only certain people have access to.
 
 A woman places a bid on a house using a private agency (see picture directly below):
+
 ![IMG_6694 2.PNG](https://niftgen-algorand.github.io/docs/images/IMG_6694%202.PNG)
 
 ### Here is a bit of analysis:
@@ -104,17 +105,20 @@ While these 3rd generation blockchains started emerging, there was even more blo
 1. Walmart launches a Hyperledger-based supply chain system
 
 **2020:**
+
 1. Deloitte's 2020 Global Blockchain Survey reveals that almost 40% of companies surveyed had used blockchain in production and 55% viewed blockchain as a top strategic priority
 
 **2021:**
+
 1. First Bitcoin ETF goes live
 2. Beeple sells his "Everydays: The First 5000 Days" as an NFT for $69 million, setting a record
 3. El Salvador officially adopts Bitcoin as legal tender
 4. 6 leading cryptocurrency executives appear before the House Financial Services Committee advocating for light regulation of the industry
 
 **2022:**
-1. February -  "Crypto Bowl" - The Super Bowl in the U.S., watched by an [estimated](https://www.nfl.com/news/super-bowl-lvi-total-viewing-audience-estimated-at-over-208-million) 200 million viewers on Feb. 14, saw crypto firms such as Coinbase, FTX, Crypto.com and eToro dominate advertisements.
-2. May - Terra LUNA Crashes - The Terra network collapses. This was one of the first "algorithmic" stable coins 
-3. July - Celsius Crashes - The crypto landing company files for chapter 11 bankruptcy. 
+
+1. February - "Crypto Bowl" - The Super Bowl in the U.S., watched by an [estimated](https://www.nfl.com/news/super-bowl-lvi-total-viewing-audience-estimated-at-over-208-million) 200 million viewers on Feb. 14, saw crypto firms such as Coinbase, FTX, Crypto.com and eToro dominate advertisements.
+2. May - Terra LUNA Crashes - The Terra network collapses. This was one of the first "algorithmic" stable coins
+3. July - Celsius Crashes - The crypto landing company files for chapter 11 bankruptcy.
 4. September - Ethereum Merge - The network became 99.99% more energy efficient by transitioning from the proof-of-work consensus mechanism to proof-of-stake.
-5. November - FTX Crashes - The popular crypto exchange collapses. 
+5. November - FTX Crashes - The popular crypto exchange collapses.
