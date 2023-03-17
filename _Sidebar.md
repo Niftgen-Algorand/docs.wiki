@@ -13,4 +13,5 @@
 - [Transferring ALGO to your wallet](Transferring-ALGO-to-your-wallet)
 - [Wallet set up: MyAlgo Wallet](Wallet-set-up-MyAlgo-Wallet)
 - [Wallet set up: Pera Wallet](Wallet-set-up-Pera-Wallet)
+- [How to create an account](How-to-create-an-account)
 
