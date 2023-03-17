@@ -8,6 +8,7 @@ Getting Started
 - [What is the Niftgen engagement token?](What-is-the-Niftgen-engagement-token?)
 
 How to make the must of your brand:
+- [Why do creators use Niftgen](Why-do-creators-use-Niftgen)
 
 
 Other Stuff: 
