@@ -10,6 +10,8 @@ Getting Started
 How to make the must of your brand:
 - [Why do creators use Niftgen](Why-do-creators-use-Niftgen)
 - [How to become a creator on Niftgen](How-to-become-a-creator-on-Niftgen)
+- [Type of content creators post on Niftgen](Type-of-content-creators-post-on-Niftgen)
+
 
 
 Other Stuff: 
