@@ -1,7 +1,7 @@
 ### Introduction
 
 **What is Niftgen:** 
-- Hub for video creators to better monetize their content. It's an ecosystem where users are rewarded for their engagement.
+Hub for video creators to better monetize their content. It's an ecosystem where users are rewarded for their engagement.
 
 **What Problem are we solving:** 
 98% of 65+ million video creators earn less than $12,000 annually (below the US poverty line). Most of these creators spend between 500 to over 1,000 per year producing video content. The root cause of the problem is low engagement rates.
