@@ -1,6 +1,14 @@
-## Main Point
+## Main Points
 
-98% of video creators earn less than $12,000/year (below the US poverty line). And the other 2% that make more still need to be adequately compensated for their efforts. It costs video creators nothing to try Niftgen. And it will be a much better monetization tool than YouTube or Twitch. Niftgen can be the platform where they produce more exclusive/ high-quality content. 
+### Struggles with YouTube/Twitch 
+
+There are over 65+ million creators on YouTube/Twitch. 98% earn less than $12,000/year (below the US poverty line). Most of these creators spend between 500 to over 1,000 a year producing video content.
+
+### Why use Niftgen
+
+Video creators can use YouTube/Twitch with Niftgen simultaneously. Creators can use YouTube/Twitch to get exposure. Then, they can direct their fans to Niftgen to access exclusive content. This is similar to what creators use Patreon for. The difference is that on Niftgen, users are rewarded for their engagement. And on Niftgen, some features allow creators to discover who their supper fans are.  
+
+It costs nothing to try Niftgen. And it will be a much better monetization tool than YouTube or Twitch. Niftgen is the platform where they produce more exclusive/ high-quality content. 
 
 ## Specific Benefits
 
@@ -40,7 +48,7 @@ The creator pool will strongly incentivize creators to support their community. 
 Niftgen helps creators earn more by doing less. Creators will make more for each piece of content. Therefore, the focus will be on quality rather than quantity.
 Here are some of the benefits for creators.
 
-- 1:1 sessions with subscribers. Not allowed on YouTube through the channel membership option and is not something done much on Twitch.
+- 1:1 sessions with subscribers. Not allowed on YouTube through the channel membership option and needs to be done more on Twitch.
 - Creators can host live events where fans can only join with an NFT ticket.
 - Ask me anything (AMAs): Tutorials can be an example.
 - Ask us anything (AUAs): Same as AMAs but with collaboration with other creators.
