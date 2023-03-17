@@ -17,6 +17,6 @@ Other Documentation:
 - [What is Blockchain](What-is-Blockchain)
 - [What is an NFT?](What-is-an-NFT)
 - [What is a crypto wallet?](What-is-a-crypto-wallet)
-- [Web 1.0 vs Web 2.0 vs Web 3.0](Web-1.0-vs-Web-2.0-vs-Web-3.0)
+- [The evolution of the internet](The-evolution-of-the-internet)
 
 
