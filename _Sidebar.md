@@ -2,6 +2,10 @@
 
 Getting Started
 - [What is Niftgen](What-is-Niftgen)
+- [How to create an account](How-to-create-an-account)
+
+
+Other Stuff: 
 - [Why Should Video Creators Use Niftgen](Why-Should-Video-Creators-Use-Niftgen)
 - [What is Blockchain](What-is-Blockchain)
 - [Web 1.0 vs Web 2.0 vs Web 3.0](Web-1.0-vs-Web-2.0-vs-Web-3.0)
@@ -14,5 +18,4 @@ Getting Started
 - [Transferring ALGO to your wallet](Transferring-ALGO-to-your-wallet)
 - [Wallet set up: MyAlgo Wallet](Wallet-set-up-MyAlgo-Wallet)
 - [Wallet set up: Pera Wallet](Wallet-set-up-Pera-Wallet)
-- [How to create an account](How-to-create-an-account)
 
