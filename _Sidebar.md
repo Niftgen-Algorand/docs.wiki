@@ -3,6 +3,7 @@
 Getting Started
 - [What is Niftgen](What-is-Niftgen)
 - [How to create an account](How-to-create-an-account)
+- [Benefits of Subscribing](Benefits-of-Subscribing)
 
 
 Other Stuff: 
