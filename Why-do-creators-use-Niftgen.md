@@ -1,12 +1,14 @@
 ## Main Point
 
-98% of video creators earn less than $12,000/year ( bellow US poverty line). And the other 2% that make more are still not properly compensated for their efforts. It doesn't cost video creators anything to try Niftgen. And we argue, it will be a much better monetization tool than YouTube or Twitch. Niftgen can be the platform where they produce more exclusive/ high-quality content.
+98% of video creators earn less than $12,000/year ( bellow US poverty line). And the other 2% that make more are still not properly compensated for their efforts. It doesn't cost video creators anything to try Niftgen. And we argue, it will be a much better monetization tool than YouTube or Twitch. Niftgen can be the platform where they produce more exclusive/ high-quality content. 
 
 ## Specific Benefits
 
 ### Engaged Users:
 
-Users will be rewarded for their engagement with Niftgen tokens. Creators will be able to establish an engaged fanbase. Creators will also be able to form stronger bonds with their fans thought the utilities of the
+Users will be rewarded for their engagement with Niftgen tokens. These tokens will be used to access features on the platform, such as (1) book a call with your favorite creator and (2) vote for what content a creator should produce in real-time during a live stream. These features will help creators and their fans form deeper connections with each other. 
+
+Creators will be able to establish an engaged fanbase. Creators will form stronger bonds with their fans. 
 
 ### Subscription Revenue model:
 
