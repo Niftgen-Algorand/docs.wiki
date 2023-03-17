@@ -16,7 +16,7 @@ How to make the must of your brand:
 Other Documentation: 
 - [What is Blockchain](What-is-Blockchain)
 - [The evolution of the internet](The-evolution-of-the-internet)
-- [What is an NFT?](What-is-an-NFT)
 - [What is a crypto wallet?](What-is-a-crypto-wallet)
+- [What are NFTs](What-are-NFTs)
 
 
