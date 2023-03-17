@@ -4,6 +4,8 @@ Getting Started
 - [What is Niftgen](What-is-Niftgen)
 - [How to create an account](How-to-create-an-account)
 - [Benefits of Subscribing](Benefits-of-Subscribing)
+- [How to pay for subscriptions](How-to-pay-for-subscriptions)
+
 
 
 Other Stuff: 
