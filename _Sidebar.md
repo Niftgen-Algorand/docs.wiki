@@ -1,5 +1,6 @@
 ## Support
 
+Getting Started
 - [What is Niftgen](What-is-Niftgen)
 - [Why Should Video Creators Use Niftgen](Why-Should-Video-Creators-Use-Niftgen)
 - [What is Blockchain](What-is-Blockchain)
